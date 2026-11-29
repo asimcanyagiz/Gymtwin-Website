@@ -6,19 +6,10 @@ named, no review counts are quoted, the page explains the problem in general and
 
 Every fact about the app here is also on the home page or the support page (same rule as tools/guides.py); change them together.
 """
-import pathlib, struct
-from layout import e, head, navbar, footer, store_badge, breadcrumbs, SITE
+from layout import e, head, navbar, footer, store_badge, breadcrumbs, frames, SITE
 from guides import faq_ld, TWIN, PAGES as GUIDES
 
-ROOT = pathlib.Path(__file__).resolve().parent.parent
 PUBLISHED = "2026-11-29"
-
-
-def frames(sheet):
-    """Frames in a sprite sheet: the sheets are one row of 64 px square frames, so the PNG width says how many there are."""
-    with open(ROOT / "Assets" / "sprites" / f"{sheet}.png", "rb") as f:
-        width = struct.unpack(">I", f.read(24)[16:20])[0]
-    return width // 64
 
 
 ARTICLES = [
