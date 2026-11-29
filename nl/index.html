@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="google-site-verification" content="JJLfurtb8m7eNZBECvVjCWsq-p-lQZnkD-hgf3qh7qY" />
+    <meta name="theme-color" content="#FFFFFF">
+    <meta name="description" content="Gym Twins is een reeks-tracker en traininglog voor iPhone. Log elke dag een training of een rustdag-check-in en je pixeltwin groeit. Binnenkort beschikbaar.">
+    <meta name="keywords" content="sportreeks-tracker, trainingstracker, sportschool-app, traininglog, fitnessreeks, AI-fitnesscoach, caloriemeter, trainingsschema, pixelart, motivatie sportschool, iphone trainingsapp">
+    <meta name="author" content="Asım Can Yağız">
+
+    <!-- Canonical -->
+    <link rel="canonical" href="https://gymtwins.com/nl/">
+    <!-- i18n-head:start (tools/build.py) -->
+    <link rel="alternate" hreflang="en" href="https://gymtwins.com/">
+    <link rel="alternate" hreflang="de" href="https://gymtwins.com/de/">
+    <link rel="alternate" hreflang="fr" href="https://gymtwins.com/fr/">
+    <link rel="alternate" hreflang="ja" href="https://gymtwins.com/ja/">
+    <link rel="alternate" hreflang="ko" href="https://gymtwins.com/ko/">
+    <link rel="alternate" hreflang="pt-BR" href="https://gymtwins.com/pt-br/">
+    <link rel="alternate" hreflang="es" href="https://gymtwins.com/es/">
+    <link rel="alternate" hreflang="it" href="https://gymtwins.com/it/">
+    <link rel="alternate" hreflang="nl" href="https://gymtwins.com/nl/">
+    <link rel="alternate" hreflang="x-default" href="https://gymtwins.com/">
+    <meta property="og:locale" content="nl_NL">
+    <meta property="og:locale:alternate" content="en_US">
+    <meta property="og:locale:alternate" content="de_DE">
+    <meta property="og:locale:alternate" content="fr_FR">
+    <meta property="og:locale:alternate" content="ja_JP">
+    <meta property="og:locale:alternate" content="ko_KR">
+    <meta property="og:locale:alternate" content="pt_BR">
+    <meta property="og:locale:alternate" content="es_ES">
+    <meta property="og:locale:alternate" content="it_IT">
+    <!-- i18n-head:end -->
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Gym Twins">
+    <meta property="og:url" content="https://gymtwins.com/nl/">
+    <meta property="og:title" content="Gym Twins: kom opdagen en je twin groeit">
+    <meta property="og:description" content="Een sportreeks-tracker met een pixelart-twin die groeit van Beginner tot Beestmodus als je traint en moe wordt als je overslaat. Binnenkort in de App Store.">
+    <meta property="og:image" content="https://gymtwins.com/Assets/og-image.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Gym Twins: kom opdagen en je twin groeit">
+    <meta name="twitter:description" content="Een sportreeks-tracker met een pixelart-twin die groeit als je traint en moe wordt als je overslaat. Binnenkort in de App Store.">
+    <meta name="twitter:image" content="https://gymtwins.com/Assets/og-image.png">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="/Assets/favicon.png">
+    <link rel="apple-touch-icon" href="/Assets/apple-touch-icon.png">
+
+    <!-- Font: Nunito (the web stand-in for the app's SF Pro Rounded) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800;900&display=swap" rel="stylesheet">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="/css/style.css">
+
+    <title>Gym Twins: sportreeks-tracker met een pixeltwin voor iPhone</title>
+
+    <!-- Structured data: who publishes the site and what the app is -->
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://gymtwins.com/#org","name":"Gym Twins","url":"https://gymtwins.com/","logo":"https://gymtwins.com/Assets/icon.png"},{"@type":"WebSite","@id":"https://gymtwins.com/#site","name":"Gym Twins","url":"https://gymtwins.com/","publisher":{"@id":"https://gymtwins.com/#org"}},{"@type":"MobileApplication","name":"Gym Twins","operatingSystem":"iOS 17 or later","applicationCategory":"HealthApplication","description":"Een reeks-tracker en traininglog voor iPhone. Log een training op sportdagen of een check-in op rustdagen en een pixelart-twin groeit door vijf levels.","image":"https://gymtwins.com/Assets/icon.png","url":"https://gymtwins.com/","publisher":{"@id":"https://gymtwins.com/#org"}}]}</script>
+</head>
+<body>
+    <!-- Skip link for keyboard users -->
+    <a href="#main" class="skip-link">Naar de inhoud</a>
+
+    <!-- Navigation Bar: brand + menu + CTA -->
+    <nav class="navbar" aria-label="Hoofdmenu">
+        <div class="container navbar-container">
+            <a href="/nl/" class="navbar-brand" aria-label="Gym Twins home">
+                <img src="/Assets/icon.png" alt="" class="navbar-logo" width="38" height="38">
+                <span class="navbar-name">Gym Twins</span>
+            </a>
+            <div class="navbar-menu" id="navbarMenu">
+                <a href="#levels" class="navbar-link">Levels</a>
+                <a href="#streak" class="navbar-link">Zo werkt het</a>
+                <a href="#features" class="navbar-link">Functies</a>
+                <a href="/nl/oefeningen/" class="navbar-link">Oefeningen</a>
+                <a href="/nl/trainingsschemas/" class="navbar-link">Trainingsschema's</a>
+                <a href="/nl/contact/" class="navbar-link">Support</a>
+                <a href="#get" class="navbar-cta">Binnenkort</a>
+            </div>
+            <button class="navbar-toggle" id="navbarToggle" aria-label="Menu openen" aria-expanded="false" aria-controls="navbarMenu">
+                <span class="navbar-toggle-icon"></span>
+            </button>
+        </div>
+    </nav>
+
+    <main id="main">
+    <!-- ============================= HERO ============================= -->
+    <section class="hero">
+        <div class="container hero-content">
+            <div class="hero-text">
+                <span class="hero-eyebrow"><span aria-hidden="true">🔥</span> Sportreeks-tracker voor iPhone</span>
+                <h1 class="hero-title">Kom opdagen.<br><span class="highlight">Je twin groeit.</span></h1>
+                <p class="hero-subtitle">
+                    Gym Twins maakt van je trainingsschema een dagelijkse reeks. Log een training op sportdagen, check in op rustdagen en je pixeltwin gaat van Beginner naar Beestmodus. Sla te vaak over en hij raakt moe en krimpt weer. <strong>Een paar tikken per dag houden hem sterk.</strong>
+                </p>
+                <div class="hero-cta">
+                    <!-- Store badge placeholder: js/main.js turns it into Apple's badge once APP_STORE_URL is set -->
+                    <a class="store-badge" data-store-badge>
+                        <img src="/Assets/icon.png" alt="" class="store-badge__icon" width="40" height="40"> <span class="store-badge__text"><small>Binnenkort</small><strong>in de App Store</strong></span>
+                    </a>
+                    <span class="hero-note">Voor iPhone · Abonnement</span>
+                </div>
+            </div>
+
+            <!-- Twin demo: a small copy of the app's home screen you can play with -->
+            <div class="demo card" id="twinDemo" role="group" aria-labelledby="demoTitle">
+                <h2 id="demoTitle" class="sr-only">Probeer de reeks</h2>
+                <div class="demo-top">
+                    <span class="chip chip--level" data-demo="level">Lv 1 · Beginner</span>
+                    <span class="chip chip--tired" data-demo="tired" hidden></span>
+                    <span class="chip chip--streak" data-demo="streak">🔥 0</span>
+                </div>
+
+                <div class="stage">
+                    <span class="stage-tag">Jouw twin</span>
+                    <span class="stage-zzz" aria-hidden="true">💤</span>
+                    <div class="stage-twin">
+                        <div class="sprite" role="img" aria-label="Je twin op level 1, Beginner"
+                             style="background-image: url('/Assets/sprites/twin-lv1-idle.png'); --frames: 6;"></div>
+                    </div>
+                    <span class="stage-flash" aria-hidden="true"></span>
+                </div>
+
+                <div class="xp">
+                    <div class="xp-row"><span>XP</span><span data-demo="xp-label">Volgende: Startpomp</span></div>
+                    <div class="xp-bar" role="progressbar" aria-label="XP tot het volgende level" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+                        <span class="xp-fill"></span>
+                    </div>
+                </div>
+
+                <!-- Week strip: 💪 gym day, 🌙 rest day -->
+                <ul class="week" aria-label="Deze week">
+                    <li translate="no"><span class="day-letter">M</span><span class="dot" aria-hidden="true">💪</span></li>
+                    <li translate="no"><span class="day-letter">T</span><span class="dot" aria-hidden="true">🌙</span></li>
+                    <li translate="no"><span class="day-letter">W</span><span class="dot" aria-hidden="true">💪</span></li>
+                    <li translate="no"><span class="day-letter">T</span><span class="dot" aria-hidden="true">🌙</span></li>
+                    <li translate="no"><span class="day-letter">F</span><span class="dot" aria-hidden="true">💪</span></li>
+                    <li translate="no"><span class="day-letter">S</span><span class="dot" aria-hidden="true">💪</span></li>
+                    <li translate="no"><span class="day-letter">S</span><span class="dot" aria-hidden="true">🌙</span></li>
+                </ul>
+
+                <p class="demo-day" data-demo="day">Vandaag: <strong>maandag</strong> · sportdag</p>
+
+                <div class="demo-actions">
+                    <button type="button" class="btn btn--primary btn--block" data-action="checkin" hidden>Rustdag-check-in</button>
+                    <button type="button" class="btn btn--primary btn--block" data-action="workout">Training loggen</button>
+                    <div class="demo-actions-row">
+                        <button type="button" class="btn btn--secondary" data-action="skip">Vandaag overslaan</button>
+                    </div>
+                </div>
+
+                <p class="demo-status" data-demo="status" aria-live="polite">Log een training om je reeks te starten.</p>
+                <p class="demo-caption">Een vereenvoudigde preview van de echte reeksregels.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================= LEVELS ============================= -->
+    <section class="section levels" id="levels">
+        <div class="container">
+            <header class="section-head">
+                <span class="section-kicker">Vijf levels</span>
+                <h2 class="section-title">Eén twin. Vijf vormen.</h2>
+                <p class="section-subtitle">
+                    Trainingen leveren XP op voor de minuten die je traint. Vul de balk en je twin evolueert in een scène op volledig scherm. Ervaren sporters kunnen een of twee levels hoger beginnen.
+                </p>
+            </header>
+
+            <ol class="ladder">
+                <li class="ladder-item">
+                    <div class="sprite" role="img" aria-label="Twin van level 1, Beginner"
+                         style="background-image: url('/Assets/sprites/twin-lv1-idle.png'); --frames: 6;"></div>
+                    <div class="ladder-step">
+                        <span class="ladder-lv">Lv 1</span>
+                        <h3>Beginner</h3>
+                        <p>Dag één. Iedereen begint ergens.</p>
+                    </div>
+                </li>
+                <li class="ladder-item">
+                    <div class="sprite" role="img" aria-label="Twin van level 2, Startpomp"
+                         style="background-image: url('/Assets/sprites/twin-lv2-idle.png'); --frames: 7;"></div>
+                    <div class="ladder-step">
+                        <span class="ladder-lv">Lv 2</span>
+                        <h3>Startpomp</h3>
+                        <p>Na de eerste weken begint het opdagen zichtbaar te worden.</p>
+                    </div>
+                </li>
+                <li class="ladder-item">
+                    <div class="sprite" role="img" aria-label="Twin van level 3, Constante doorzetter"
+                         style="background-image: url('/Assets/sprites/twin-lv3-idle.png'); --frames: 6;"></div>
+                    <div class="ladder-step">
+                        <span class="ladder-lv">Lv 3</span>
+                        <h3>Constante doorzetter</h3>
+                        <p>Trainen is nu een gewoonte.</p>
+                    </div>
+                </li>
+                <li class="ladder-item">
+                    <div class="sprite" role="img" aria-label="Twin van level 4, IJzermodus"
+                         style="background-image: url('/Assets/sprites/twin-lv4-idle.png'); --frames: 8;"></div>
+                    <div class="ladder-step">
+                        <span class="ladder-lv">Lv 4</span>
+                        <h3>IJzermodus</h3>
+                        <p>Maanden van gestaag werk.</p>
+                    </div>
+                </li>
+                <li class="ladder-item ladder-item--top">
+                    <div class="sprite" role="img" aria-label="Twin van level 5, Beestmodus"
+                         style="background-image: url('/Assets/sprites/twin-lv5-idle.png'); --frames: 6;"></div>
+                    <div class="ladder-step">
+                        <span class="ladder-lv">Lv 5</span>
+                        <h3>Beestmodus</h3>
+                        <p>Het lange spel, helemaal uitbetaald.</p>
+                    </div>
+                </li>
+            </ol>
+            <p class="levels-note">Elk level brengt zes nieuwe bewegingen waarmee je twin kan pronken.</p>
+        </div>
+    </section>
+
+    <!-- ============================= STREAK RULES ============================= -->
+    <section class="section" id="streak">
+        <div class="container">
+            <header class="section-head">
+                <span class="section-kicker">Zo werkt de reeks</span>
+                <h2 class="section-title">Elke dag telt. Rustdagen ook.</h2>
+                <p class="section-subtitle">Plan je trainingsdagen één keer. Gym Twins vertelt wat vandaag nodig is.</p>
+            </header>
+
+            <div class="rules-grid">
+                <article class="rule card">
+                    <span class="rule-icon" aria-hidden="true">💪</span>
+                    <h3>Sportdagen</h3>
+                    <p>Kies de dagen waarop je traint. Log op die dagen een training van minstens 10 minuten.</p>
+                </article>
+                <article class="rule rule--rest card">
+                    <span class="rule-icon" aria-hidden="true">🌙</span>
+                    <h3>Rustdagen</h3>
+                    <p>Op je andere dagen houdt een snelle rustdag-check-in de reeks in leven. Een training telt ook mee.</p>
+                </article>
+                <article class="rule card">
+                    <span class="rule-icon" aria-hidden="true">🕒</span>
+                    <h3>Je dag eindigt om 03:00 uur</h3>
+                    <p>Een late sessie telt voor de dag waarop hij begon en de dag sluit pas om 03:00 uur.</p>
+                </article>
+            </div>
+
+            <!-- What happens after a missed day: tired, then one of two outcomes -->
+            <div class="miss">
+                <h3 class="miss-title">Een dag gemist?</h3>
+                <div class="miss-flow">
+                    <div class="miss-step miss-step--tired card">
+                        <div class="sprite" role="img" aria-label="Een moe, grijs geworden twin"
+                             style="background-image: url('/Assets/sprites/twin-lv3-idle.png'); --frames: 6;"></div>
+                        <div>
+                            <h4>Je twin raakt moe</h4>
+                            <p>De reeks begint opnieuw en je hebt 3 dagen om terug te komen.</p>
+                        </div>
+                    </div>
+                    <span class="miss-arrow" aria-hidden="true">→</span>
+                    <div class="miss-outcomes">
+                        <div class="miss-step card">
+                            <div class="sprite" role="img" aria-label="De twin weer in volle kleur"
+                                 style="background-image: url('/Assets/sprites/twin-lv3-idle.png'); --frames: 6;"></div>
+                            <div>
+                                <h4>Train binnen 3 dagen</h4>
+                                <p>Je twin herstelt en houdt zijn level.</p>
+                            </div>
+                        </div>
+                        <div class="miss-step miss-step--shrink card">
+                            <div class="sprite" role="img" aria-label="De twin een level kleiner"
+                                 style="background-image: url('/Assets/sprites/twin-lv2-idle.png'); --frames: 7;"></div>
+                            <div>
+                                <h4>Geen training in 3 dagen</h4>
+                                <p>Je twin zakt een level terug. Beginners kunnen niet verder zakken.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================= FEATURES ============================= -->
+    <section class="section" id="features">
+        <div class="container">
+            <header class="section-head">
+                <span class="section-kicker">In de app</span>
+                <h2 class="section-title">Gemaakt voor de dagelijkse gewoonte</h2>
+                <p class="section-subtitle">Train, check in en laat je twin groeien. Voeg een coach, vrienden en wat inzet toe als je wilt.</p>
+            </header>
+
+            <div class="features-grid">
+                <article class="feature card">
+                    <div class="feature-icon" aria-hidden="true">⚡</div>
+                    <h3>Loggen in ongeveer 10 seconden</h3>
+                    <p>Kies de lichaamsdelen die je trainde, stel de tijd in en geef aan hoe het voelde. Klaar.</p>
+                </article>
+                <article class="feature card">
+                    <div class="feature-icon" aria-hidden="true">⏱️</div>
+                    <h3>Live trainingen</h3>
+                    <p>Houd sets, gewicht en herhalingen bij terwijl je bezig bent. Rond een set af en een rust van 90 seconden start vanzelf; voeg 30 seconden toe of sla over. Sluit de app midden in een training, dan ga je verder waar je bleef.</p>
+                </article>
+                <article class="feature card">
+                    <div class="feature-icon" aria-hidden="true">✨</div>
+                    <h3>Evolutiescènes</h3>
+                    <p>Als je twin een level stijgt, krijg je het hele moment: een gloed, een flits en de nieuwe vorm. Tik om het te versnellen.</p>
+                </article>
+                <article class="feature card">
+                    <div class="feature-icon" aria-hidden="true">🤖</div>
+                    <h3>Spot, je AI-coach</h3>
+                    <p>Praat over training, krijg een suggestie voor de sessie van vandaag en zie welke lichaamsdelen je overslaat. Spot gebruikt AI van OpenAI, draait alleen als je erom vraagt en pas nadat je het toestaat. Voor 18 jaar en ouder. Geen medisch advies.</p>
+                </article>
+                <article class="feature card">
+                    <div class="feature-icon" aria-hidden="true">🍽️</div>
+                    <h3>Eten</h3>
+                    <p>Fotografeer een maaltijd voor een schatting van calorieën en macro's. De foto wordt één keer gebruikt en nooit opgeslagen. Voeg maaltijden ook met de hand toe en volg je dag tegen een caloriedoel met doelen voor eiwit, koolhydraten en vet. Alleen schattingen. Voor 18 jaar en ouder.</p>
+                </article>
+                <article class="feature card">
+                    <div class="feature-icon" aria-hidden="true">📋</div>
+                    <h3>Programma's voor jouw sportschool</h3>
+                    <p>Voeg tot 5 sportscholen toe en markeer hun apparatuur uit een lijst van 27 gangbare onderdelen, of scan een sportschool met foto's of een video (volwassenen; de foto's worden alleen gebruikt om apparatuur te vinden en niet bewaard). Kies een van 8 kant-en-klare programma's, die een oefening wisselen die je sportschool niet kan doen, of vraag Spot om een programma van 4 weken rond je trainingsdagen, je tijd en de apparatuur van je sportschool. Start elke programmadag als live training; die begint met de sets die je de vorige keer logde.</p>
+                </article>
+                <article class="feature card">
+                    <div class="feature-icon" aria-hidden="true">📚</div>
+                    <h3>Oefeningenbibliotheek</h3>
+                    <p>Blader door meer dan 90 oefeningen per lichaamsdeel en uitrusting. Werkt offline en vraagt geen account.</p>
+                </article>
+                <article class="feature card">
+                    <div class="feature-icon" aria-hidden="true">🤝</div>
+                    <h3>Vrienden en gedeelde reeksen</h3>
+                    <p>Nodig een vriend uit met een link en houd samen een reeks vol. Jullie zien elkaars twinnaam, uiterlijk, level en of de dag is gehaald, en verder niets. Meld, blokkeer of verlaat op elk moment.</p>
+                </article>
+                <article class="feature card">
+                    <div class="feature-icon" aria-hidden="true">💀</div>
+                    <h3>Hardmode</h3>
+                    <p>Voor mensen die inzet willen. Elke training vraagt een sportschoolfoto die op je telefoon blijft, XP is 1,5x en een gemiste dag kost je twin een level. Mis een dag op level 1 en je twin gaat dood. Optioneel, en je kunt op elk moment stoppen.</p>
+                </article>
+                <article class="feature card">
+                    <div class="feature-icon" aria-hidden="true">🎮</div>
+                    <h3>Gym Dash</h3>
+                    <p>Een snelle runner voor je rusttimer: tik om te springen, veeg omlaag om onder de optrekstang door te duiken. Speelt offline en verstuurt niets.</p>
+                </article>
+                <article class="feature card">
+                    <div class="feature-icon" aria-hidden="true">💎</div>
+                    <h3>Edelstenen en dagelijkse opdrachten</h3>
+                    <p>Verdien edelstenen met trainingen, dagelijkse opdrachten en mijlpalen. Edelstenen kunnen niet worden gekocht, dus elke steen betekent dat je kwam opdagen.</p>
+                </article>
+                <article class="feature card">
+                    <div class="feature-icon" aria-hidden="true">🛡️</div>
+                    <h3>Bevriezing, schild en boost</h3>
+                    <p>Geef edelstenen in de Winkel uit aan een reeksbevriezing, een levelschild of een XP-boost. Ze werken niet in Hardmode.</p>
+                </article>
+                <article class="feature card">
+                    <div class="feature-icon" aria-hidden="true">🏅</div>
+                    <h3>Medailles en prestaties</h3>
+                    <p>Medailles voor lange reeksen en prestaties om te verzamelen. Elk levert één keer edelstenen op.</p>
+                </article>
+                <article class="feature card">
+                    <div class="feature-icon" aria-hidden="true">📱</div>
+                    <h3>Widgets, Live-activiteit en Apple Watch</h3>
+                    <p>Een heatmap op je beginscherm, een reekswidget op je toegangsscherm en een Live-activiteit voor je training met je rusttimer en Set gedaan op het toegangsscherm en in het Dynamic Island. Op Apple Watch: je twin en reeks, en tijdens een training de huidige set, de rusttimer en Set gedaan. De watch toont de training van je iPhone, dus houd de telefoon dichtbij.</p>
+                </article>
+                <article class="feature card">
+                    <div class="feature-icon" aria-hidden="true">🖼️</div>
+                    <h3>Deelkaarten</h3>
+                    <p>Deel een twin-, reeks-, trainings- of evolutiekaart via het deelmenu van iOS. Kaarten tonen nooit gewicht, vetpercentage of calorieën.</p>
+                </article>
+                <article class="feature card">
+                    <div class="feature-icon" aria-hidden="true">❤️</div>
+                    <h3>Apple Gezondheid</h3>
+                    <p>Vul trainingen en lichaamsmetingen vooraf in vanuit Gezondheid. Gym Twins leest alleen. Gezondheidswaarden blijven op je telefoon en komen alleen bij Spot als je een aparte instelling aanzet.</p>
+                </article>
+                <article class="feature card">
+                    <div class="feature-icon" aria-hidden="true">☁️</div>
+                    <h3>Back-up maken met Apple</h3>
+                    <p>Optioneel. Log in met Apple om je twin te houden als je van telefoon wisselt en om met vrienden te spelen. Sla je het over, dan werkt Gym Twins hetzelfde; je voortgang blijft alleen op deze telefoon.</p>
+                </article>
+                <article class="feature card">
+                    <div class="feature-icon" aria-hidden="true">🔔</div>
+                    <h3>Reeksherinneringen</h3>
+                    <p>Een seintje als vandaag nog een training of een check-in nodig heeft, zodat een drukke dag je reeks niet kost.</p>
+                </article>
+                <article class="feature feature--wide card">
+                    <div>
+                        <div class="feature-icon" aria-hidden="true">🎨</div>
+                        <h3>Kies je twin</h3>
+                        <p>Kies een van vijf uiterlijken en geef je twin een naam. Hij is bij je vanaf de eerste training.</p>
+                    </div>
+                    <div class="feature-looks">
+                        <div class="sprite" role="img" aria-label="Twinuiterlijk 1" style="background-image: url('/Assets/sprites/twin-look-1.png'); --frames: 6;"></div>
+                        <div class="sprite" role="img" aria-label="Twinuiterlijk 2" style="background-image: url('/Assets/sprites/twin-look-2.png'); --frames: 6;"></div>
+                        <div class="sprite" role="img" aria-label="Twinuiterlijk 3" style="background-image: url('/Assets/sprites/twin-look-3.png'); --frames: 6;"></div>
+                        <div class="sprite" role="img" aria-label="Twinuiterlijk 4" style="background-image: url('/Assets/sprites/twin-look-4.png'); --frames: 6;"></div>
+                        <div class="sprite" role="img" aria-label="Twinuiterlijk 5" style="background-image: url('/Assets/sprites/twin-look-5.png'); --frames: 6;"></div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================= PRIVACY BAND ============================= -->
+    <section class="section" id="privacy" aria-labelledby="privacyTitle">
+        <div class="container">
+            <div class="privacy-band card">
+                <h2 id="privacyTitle">Je gezondheidsgegevens blijven op je telefoon.</h2>
+                <ul class="privacy-points">
+                    <li><span aria-hidden="true">❤️</span><p>Gym Twins leest Apple Gezondheid en schrijft er nooit naar. Lengte, gewicht, vetpercentage, geslacht en geboortedatum uit Gezondheid worden nooit geüpload. Ze komen alleen bij Spot als je een aparte instelling aanzet.</p></li>
+                    <li><span aria-hidden="true">🤖</span><p>Spot stuurt alleen gegevens naar OpenAI nadat je het toestaat, alleen als je erom vraagt en alleen voor volwassenen. Hardmode-foto's verlaten je telefoon nooit en een maaltijdfoto wordt één keer gebruikt en nooit opgeslagen.</p></li>
+                    <li><span aria-hidden="true">🚫</span><p>Geen advertenties, geen tracking over apps en websites heen, en we verkopen je gegevens nooit. Anonieme gebruiksstatistieken staan standaard aan en je kunt ze uitzetten in Instellingen.</p></li>
+                    <li><span aria-hidden="true">🗑️</span><p>Wis mijn gegevens in Instellingen verwijdert je voortgang van onze servers en alles wat Gym Twins op je telefoon bewaart.</p></li>
+                </ul>
+                <p><a href="/privacy.html">Lees het privacybeleid (Engels)</a> <span aria-hidden="true">&middot;</span> <a href="/consumer-health-data.html">Beleid voor consumentengezondheidsgegevens (Engels)</a></p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================= FINAL CTA ============================= -->
+    <section class="section final-cta" id="get">
+        <div class="container">
+            <div class="sprite" role="img" aria-label="Een twin in Beestmodus die zijn vuist opsteekt"
+                 style="background-image: url('/Assets/sprites/twin-lv5-idle.png'); --frames: 6;"></div>
+            <h2>Je twin wacht.</h2>
+            <p>Gym Twins komt binnenkort naar de App Store voor iPhone.</p>
+            <a class="store-badge" data-store-badge>
+                <img src="/Assets/icon.png" alt="" class="store-badge__icon" width="40" height="40"> <span class="store-badge__text"><small>Binnenkort</small><strong>in de App Store</strong></span>
+            </a>
+            <p class="fine-print">Gym Twins is een automatisch verlengend abonnement: per week met een gratis proefperiode van 3 dagen, of per jaar, en in de app kan ook een maandabonnement worden aangeboden. Prijzen zie je in de app voordat je koopt. Spot, Eten en AI-programma's zijn voor 18 jaar en ouder. Zie de <a href="/terms.html">gebruiksvoorwaarden (Engels)</a> en het <a href="/privacy.html">privacybeleid (Engels)</a>.</p>
+        </div>
+    </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <img src="/Assets/icon.png" alt="" class="footer-logo" width="44" height="44">
+                    <div>
+                        <span class="footer-name">Gym Twins</span>
+                        <span class="footer-tag">Sportreeks-tracker voor iPhone</span>
+                    </div>
+                </div>
+                <nav class="footer-links" aria-label="Voettekst">
+                    <a href="/nl/oefeningen/">Oefeningen</a>
+                    <a href="/nl/trainingsschemas/">Trainingsschema's</a>
+                    <a href="/nl/trainingsreeks-bijhouden/">Trainingsreeks-tracker</a>
+                    <a href="/nl/gidsen/">Gidsen</a>
+                    <a href="/nl/calculators/">Calculators</a>
+                    <a href="#features">Functies</a>
+                    <a href="/nl/contact/">Support</a>
+                    <a href="/privacy.html">Privacybeleid (Engels)</a>
+                    <a href="/consumer-health-data.html">Beleid voor consumentengezondheidsgegevens (Engels)</a>
+                    <a href="/terms.html">Gebruiksvoorwaarden (Engels)</a>
+                </nav>
+            </div>
+    <!-- lang-switch:start (tools/build.py) -->
+            <nav class="lang-switch" translate="no" aria-label="Taal"><a href="/" hreflang="en" lang="en">English</a><a href="/de/" hreflang="de" lang="de">Deutsch</a><a href="/fr/" hreflang="fr" lang="fr">Français</a><a href="/ja/" hreflang="ja" lang="ja">日本語</a><a href="/ko/" hreflang="ko" lang="ko">한국어</a><a href="/pt-br/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a><a href="/es/" hreflang="es" lang="es">Español</a><a href="/it/" hreflang="it" lang="it">Italiano</a><a href="/nl/" hreflang="nl" lang="nl" aria-current="page">Nederlands</a></nav>
+    <!-- lang-switch:end -->
+            <p class="footer-copyright">&copy; 2026 Asım Can Yağız. Alle rechten voorbehouden.</p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script id="gt-i18n" type="application/json">{"badge.aria": "Download Gym Twins in de App Store", "badge.alt": "Download in de App Store", "demo.levels": ["Beginner", "Startpomp", "Constante doorzetter", "IJzermodus", "Beestmodus"], "demo.ariaTwin": "Je twin op level {level}, {name}", "demo.ariaTwinTired": "Je twin op level {level}, {name}, ziet er moe uit", "demo.level": "Lv {level} · {name}", "demo.streakAria.one": "Reeks: {n} dag", "demo.streakAria.other": "Reeks: {n} dagen", "demo.tired.one": "💤 Moe · nog {n} dag", "demo.tired.other": "💤 Moe · nog {n} dagen", "demo.maxLevel": "Maxlevel", "demo.next": "Volgende: {name}", "demo.today": "Vandaag: {day} · {kind}", "demo.gymDay": "sportdag", "demo.restDay": "rustdag", "demo.noShrink": "Drie dagen zonder training. Je twin is al Beginner, dus hij kan niet verder krimpen.", "demo.shrank": "Drie dagen zonder training. Je twin is gekrompen naar Lv {level} {name}.", "demo.recovered": "Training gelogd. Je twin is hersteld en houdt zijn level. Reeks: {n}.", "demo.logged": "Training gelogd. +XP, en je reeks staat op {n}.", "demo.recoveredEvolved": "Hersteld en geëvolueerd! Je twin is nu Lv {level} {name}.", "demo.evolved": "Evolutie! Je twin is nu Lv {level} {name}.", "demo.checkedIn": "Rustdag ingecheckt. Reeks: {n}.", "demo.checkedInTired": "Rustdag ingecheckt. Reeks: {n}. Nog steeds moe: alleen een training brengt hem terug.", "demo.missedAgain.one": "Weer een gemiste dag. Log binnen {n} dag een training, anders krimpt je twin.", "demo.missedAgain.other": "Weer een gemiste dag. Log binnen {n} dagen een training, anders krimpt je twin.", "demo.broken": "Reeks gebroken. Je twin is moe. Een training in de komende 3 dagen brengt hem terug.", "demo.nothing": "Nog niets te verliezen. Start een reeks met je volgende training of check-in."}</script>
+    <script src="/js/main.js"></script>
+</body>
+</html>

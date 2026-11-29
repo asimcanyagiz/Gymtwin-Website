@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#FFFFFF">
+    <title>Caloriecalculator voor krachttraining: TDEE en macro&#x27;s</title>
+    <meta name="description" content="Bereken je dagelijkse calorieën, eiwitten, koolhydraten en vetten op basis van trainingsdagen en doel, met de Mifflin-St Jeor-formule uit de Gym Twins-app.">
+    <link rel="canonical" href="https://gymtwins.com/nl/caloriecalculator/">
+    <link rel="alternate" hreflang="en" href="https://gymtwins.com/calorie-calculator/">
+    <link rel="alternate" hreflang="de" href="https://gymtwins.com/de/kalorienrechner/">
+    <link rel="alternate" hreflang="fr" href="https://gymtwins.com/fr/calculateur-calories/">
+    <link rel="alternate" hreflang="ja" href="https://gymtwins.com/ja/karori-keisan/">
+    <link rel="alternate" hreflang="ko" href="https://gymtwins.com/ko/kalori-gyesangi/">
+    <link rel="alternate" hreflang="pt-BR" href="https://gymtwins.com/pt-br/calculadora-de-calorias/">
+    <link rel="alternate" hreflang="es" href="https://gymtwins.com/es/calculadora-calorias/">
+    <link rel="alternate" hreflang="it" href="https://gymtwins.com/it/calcolo-calorie/">
+    <link rel="alternate" hreflang="nl" href="https://gymtwins.com/nl/caloriecalculator/">
+    <link rel="alternate" hreflang="x-default" href="https://gymtwins.com/calorie-calculator/">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Gym Twins">
+    <meta property="og:url" content="https://gymtwins.com/nl/caloriecalculator/">
+    <meta property="og:title" content="Caloriecalculator voor krachttraining: TDEE en macro&#x27;s">
+    <meta property="og:description" content="Bereken je dagelijkse calorieën, eiwitten, koolhydraten en vetten op basis van trainingsdagen en doel, met de Mifflin-St Jeor-formule uit de Gym Twins-app.">
+    <meta property="og:image" content="https://gymtwins.com/Assets/og-image.png">
+    <meta property="og:locale" content="nl_NL">
+    <meta property="og:locale:alternate" content="en_US">
+    <meta property="og:locale:alternate" content="de_DE">
+    <meta property="og:locale:alternate" content="fr_FR">
+    <meta property="og:locale:alternate" content="ja_JP">
+    <meta property="og:locale:alternate" content="ko_KR">
+    <meta property="og:locale:alternate" content="pt_BR">
+    <meta property="og:locale:alternate" content="es_ES">
+    <meta property="og:locale:alternate" content="it_IT">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="icon" type="image/png" href="/Assets/favicon.png">
+    <link rel="apple-touch-icon" href="/Assets/apple-touch-icon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/css/style.css">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Calorie- en macrocalculator", "url": "https://gymtwins.com/nl/caloriecalculator/", "description": "Bereken je dagelijkse calorieën, eiwitten, koolhydraten en vetten op basis van trainingsdagen en doel, met de Mifflin-St Jeor-formule uit de Gym Twins-app.", "applicationCategory": "HealthApplication", "operatingSystem": "Any", "browserRequirements": "Requires JavaScript", "inLanguage": "nl", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Wat is TDEE?", "acceptedAnswer": {"@type": "Answer", "text": "Total Daily Energy Expenditure: de calorieën die je op een dag verbrandt, je rustenergie (BMR) maal een activiteitsfactor. Ongeveer zoveel eten houdt je gewicht stabiel."}}, {"@type": "Question", "name": "Hoeveel calorieën heb ik nodig om spieren op te bouwen?", "acceptedAnswer": {"@type": "Answer", "text": "Een klein overschot werkt voor de meeste mensen. Deze calculator telt voor het doel spieren opbouwen 10% bij je onderhoudscalorieën op."}}, {"@type": "Question", "name": "Waarom gaat de calculator niet onder 1.200 calorieën?", "acceptedAnswer": {"@type": "Answer", "text": "Zeer lage inname is moeilijk vol te houden en kan zonder begeleiding onveilig zijn, daarom stopt het doel bij 1.200 calorieën per dag voor vrouwen en 1.500 voor iedereen anders."}}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://gymtwins.com/nl/"}, {"@type": "ListItem", "position": 2, "name": "Calculators", "item": "https://gymtwins.com/nl/calculators/"}, {"@type": "ListItem", "position": 3, "name": "Calorie- en macrocalculator"}]}</script>
+</head>
+<body>
+    <a href="#main" class="skip-link">Naar de inhoud</a>
+    <nav class="navbar" aria-label="Hoofdmenu">
+        <div class="container navbar-container">
+            <a href="/nl/" class="navbar-brand" aria-label="Gym Twins home">
+                <img src="/Assets/icon.png" alt="" class="navbar-logo" width="38" height="38">
+                <span class="navbar-name">Gym Twins</span>
+            </a>
+            <div class="navbar-menu" id="navbarMenu">
+                <a href="/nl/#features" class="navbar-link">Functies</a>
+                <a href="/nl/oefeningen/" class="navbar-link">Oefeningen</a>
+                <a href="/nl/trainingsschemas/" class="navbar-link">Trainingsschema's</a>
+                <a href="/nl/contact/" class="navbar-link">Support</a>
+                <a href="/nl/#get" class="navbar-cta">Binnenkort</a>
+            </div>
+            <button class="navbar-toggle" id="navbarToggle" aria-label="Menu openen" aria-expanded="false" aria-controls="navbarMenu">
+                <span class="navbar-toggle-icon"></span>
+            </button>
+        </div>
+    </nav>
+
+    <main id="main">
+    <article class="ex">
+      <div class="container ex-wrap">
+        <nav class="crumbs" aria-label="Kruimelpad"><a href="/nl/">Home</a> / <a href="/nl/calculators/">Calculators</a></nav>
+        <header class="ex-head">
+          <div class="ex-art card guide-twin"><div class="sprite" role="img" aria-label="Een twin van level 3 die klaar is om te eten" style="background-image: url('/Assets/sprites/twin-lv3-idle.png'); --frames: 6;"></div></div>
+          <div>
+            <span class="section-kicker">Calculator</span>
+            <h1>Calorie- en macrocalculator voor krachttraining</h1>
+            <p class="ex-answer">Je dagelijkse calorieën starten bij je rustenergie (BMR, uit de Mifflin-St Jeor-formule), vermenigvuldigd met het aantal trainingsdagen per week en daarna bijgesteld voor je doel: 10% meer om spieren op te bouwen, 15% minder om vet te verliezen. Eiwit volgt je lichaamsgewicht, vet is een kwart van de calorieën en koolhydraten vullen de rest. Het is dezelfde methode die de Gym Twins-app gebruikt voor zijn dagdoel.</p>
+          </div>
+        </header>
+        <section class="calc card" aria-label="Calorie- en macrocalculator">
+        <form class="calc-form" data-calc="calories" novalidate><fieldset class="calc-seg"><legend>Eenheden</legend><label><input type="radio" name="units" value="metric" checked><span>Metrisch (kg, cm)</span></label><label><input type="radio" name="units" value="imperial"><span>VS (lb, inch)</span></label></fieldset><fieldset class="calc-seg"><legend>Geslacht</legend><label><input type="radio" name="sex" value="male" checked><span>Man</span></label><label><input type="radio" name="sex" value="female"><span>Vrouw</span></label><label><input type="radio" name="sex" value="unspecified"><span>Zeg ik liever niet</span></label></fieldset><div class="calc-grid"><div class="calc-field"><label for="age">Leeftijd</label><div class="calc-input"><input id="age" name="age" type="text" inputmode="numeric" autocomplete="off"><span class="calc-unit">jaar</span></div></div><div class="calc-field"><label for="heightCm">Lengte</label><div class="calc-input" data-show="metric"><input id="heightCm" name="heightCm" type="text" inputmode="decimal" autocomplete="off"><span class="calc-unit">cm</span></div><div class="calc-input calc-input--pair" data-show="imperial" hidden><input id="heightFt" name="heightFt" type="text" inputmode="numeric" autocomplete="off" aria-label="Lengte, voet"><span class="calc-unit">ft</span><input name="heightIn" type="text" inputmode="decimal" autocomplete="off" aria-label="Lengte, inch"><span class="calc-unit">in</span></div></div><div class="calc-field"><label for="weight">Gewicht</label><div class="calc-input"><input id="weight" name="weight" type="text" inputmode="decimal" autocomplete="off"><span class="calc-unit" data-metric="kg" data-imperial="lb">kg</span></div></div><div class="calc-field"><label for="trainingDays">Trainingsdagen per week</label><select id="trainingDays" name="trainingDays"><option value="0">0</option><option value="1">1</option><option value="2">2</option><option value="3" selected>3</option><option value="4">4</option><option value="5">5</option><option value="6">6</option><option value="7">7</option></select></div><div class="calc-field"><label for="goal">Doel</label><select id="goal" name="goal"><option value="buildMuscle">Spieren opbouwen</option><option value="loseFat">Vet verliezen</option><option value="getStronger">Sterker worden</option><option value="stayFit" selected>Fit blijven</option></select></div></div></form>
+          <div class="calc-out" aria-live="polite"><p class="calc-hint">Vul de velden in om je uitkomst te zien.</p></div>
+          <noscript><p class="calc-hint">Deze calculator heeft JavaScript nodig.</p></noscript>
+          <p class="calc-note">Een schatting voor volwassenen, geen medisch advies.</p>
+        </section>
+        <section class="ex-block card"><h2>Zo wordt het getal berekend</h2><p><strong>BMR</strong> (Mifflin-St Jeor): 10 × gewicht in kg + 6,25 × lengte in cm − 5 × leeftijd, plus 5 voor mannen of min 161 voor vrouwen. Zonder geslacht gebruikt het het gemiddelde van beide, min 78.</p><p><strong>Onderhoud (TDEE)</strong> is BMR maal een activiteitsfactor uit je trainingsdagen:</p><table class="calc-table"><caption>Activiteitsfactor per aantal trainingsdagen</caption>
+<thead><tr><th scope="col">Trainingsdagen per week</th><th scope="col">Factor</th></tr></thead>
+<tbody><tr><td>0</td><td>1,2</td></tr><tr><td>1-2</td><td>1,375</td></tr><tr><td>3-4</td><td>1,55</td></tr><tr><td>5-6</td><td>1,725</td></tr><tr><td>7</td><td>1,8</td></tr></tbody></table><p><strong>Je doel</strong> is onderhoud maal 1,10 om spieren op te bouwen, 1,05 om sterker te worden, 0,85 om vet te verliezen of 1,0 om fit te blijven, afgerond op 10 calorieën.</p></section><section class="ex-block card"><h2>Ingebouwde veiligheidsgrenzen</h2><ul><li>Het doel komt nooit onder 1.200 calorieën per dag voor vrouwen en 1.500 voor iedereen anders.</li><li>Bij een BMI onder 18,5 houdt het doel vet verliezen je op onderhoud in plaats van op een tekort.</li><li>Het is voor volwassenen van 18 jaar en ouder. Het is geen medisch advies: ben je zwanger, heb je een medische aandoening of een voorgeschiedenis met eetstoornissen, praat dan eerst met een arts of diëtist.</li></ul></section><section class="ex-block card"><h2>Eiwit, koolhydraten en vet</h2><ul><li><strong>Eiwit:</strong> 2,0 g per kg lichaamsgewicht om vet te verliezen, 1,8 g om spieren op te bouwen of sterker te worden, 1,6 g om fit te blijven.</li><li><strong>Vet:</strong> een kwart van je calorieën.</li><li><strong>Koolhydraten:</strong> de calorieën die overblijven.</li></ul></section><section class="ex-block card"><h2>Controleer het na twee weken</h2><p>Elke formule is een startpunt. Weeg jezelf een paar ochtenden per week en kijk naar het gemiddelde. Beweegt het na twee weken niet zoals je wilt, pas je dagelijkse calorieën dan met 100 tot 200 aan en controleer opnieuw.</p></section><section class="ex-block card"><h2>Calorieën in Gym Twins</h2><p>Het tabblad Eten in Gym Twins stelt met deze formule een dagelijks caloriedoel in, op basis van je profiel en de trainingsdagen in je schema, met doelen voor eiwit, koolhydraten en vet ernaast. Je kunt een maaltijd fotograferen voor een schatting van calorieën en macro's of maaltijden met de hand toevoegen. Eten is voor 18 jaar en ouder en de getallen zijn schattingen.</p></section>
+        <aside class="ex-cta card"><div><h2>Probeer het in Gym Twins</h2><p>Plan je sportdagen, houd de reeks vol en zie je pixeltwin groeien, van Beginner tot Beestmodus.</p></div><a class="store-badge" data-store-badge><img src="/Assets/icon.png" alt="" class="store-badge__icon" width="40" height="40"><span class="store-badge__text"><small>Binnenkort</small><strong>in de App Store</strong></span></a></aside>
+        <section class="faq guide-faq"><h2>Vragen</h2><details class="card"><summary>Wat is TDEE?</summary><div class="faq-answer"><p>Total Daily Energy Expenditure: de calorieën die je op een dag verbrandt, je rustenergie (BMR) maal een activiteitsfactor. Ongeveer zoveel eten houdt je gewicht stabiel.</p></div></details><details class="card"><summary>Hoeveel calorieën heb ik nodig om spieren op te bouwen?</summary><div class="faq-answer"><p>Een klein overschot werkt voor de meeste mensen. Deze calculator telt voor het doel spieren opbouwen 10% bij je onderhoudscalorieën op.</p></div></details><details class="card"><summary>Waarom gaat de calculator niet onder 1.200 calorieën?</summary><div class="faq-answer"><p>Zeer lage inname is moeilijk vol te houden en kan zonder begeleiding onveilig zijn, daarom stopt het doel bij 1.200 calorieën per dag voor vrouwen en 1.500 voor iedereen anders.</p></div></details></section>
+        <section class="ex-related"><h2>Lees verder</h2><ul class="guide-links"><li><a href="/nl/vetpercentage-berekenen/">Vetpercentage berekenen</a></li><li><a href="/nl/1rm-berekenen/">One-rep-max-calculator</a></li><li><a href="/nl/contact/">Support en veelgestelde vragen</a></li></ul></section>
+      </div>
+    </article>
+    <script type="module" src="/js/calculators.mjs"></script>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <img src="/Assets/icon.png" alt="" class="footer-logo" width="44" height="44">
+                    <div>
+                        <span class="footer-name">Gym Twins</span>
+                        <span class="footer-tag">Sportreeks-tracker voor iPhone</span>
+                    </div>
+                </div>
+                <nav class="footer-links" aria-label="Voettekst">
+                    <a href="/nl/oefeningen/">Oefeningen</a>
+                    <a href="/nl/trainingsschemas/">Trainingsschema's</a>
+                    <a href="/nl/trainingsreeks-bijhouden/">Trainingsreeks-tracker</a>
+                    <a href="/nl/gidsen/">Gidsen</a>
+                    <a href="/nl/calculators/">Calculators</a>
+                    <a href="/nl/contact/">Support</a>
+                    <a href="/privacy.html">Privacybeleid (Engels)</a>
+                    <a href="/consumer-health-data.html">Beleid voor consumentengezondheidsgegevens (Engels)</a>
+                    <a href="/terms.html">Gebruiksvoorwaarden (Engels)</a>
+                </nav>
+            </div>
+            <nav class="lang-switch" aria-label="Taal"><a href="/calorie-calculator/" hreflang="en" lang="en">English</a><a href="/de/kalorienrechner/" hreflang="de" lang="de">Deutsch</a><a href="/fr/calculateur-calories/" hreflang="fr" lang="fr">Français</a><a href="/ja/karori-keisan/" hreflang="ja" lang="ja">日本語</a><a href="/ko/kalori-gyesangi/" hreflang="ko" lang="ko">한국어</a><a href="/pt-br/calculadora-de-calorias/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a><a href="/es/calculadora-calorias/" hreflang="es" lang="es">Español</a><a href="/it/calcolo-calorie/" hreflang="it" lang="it">Italiano</a><a href="/nl/caloriecalculator/" hreflang="nl" lang="nl" aria-current="page">Nederlands</a></nav>
+            <p class="footer-copyright">&copy; 2026 Asım Can Yağız. Alle rechten voorbehouden.</p>
+        </div>
+    </footer>
+
+    <script id="gt-i18n" type="application/json">{"badge.aria": "Download Gym Twins in de App Store", "badge.alt": "Download in de App Store", "calc.tapeNeedsSex": "De meetlintmethode heeft één formule voor mannen en één voor vrouwen. Kies er een, of gebruik de methode met lengte en gewicht.", "calc.adultsEstimate": "Deze schatting is voor volwassenen van 18 jaar en ouder.", "calc.adultsCalculator": "Deze calculator is voor volwassenen van 18 jaar en ouder.", "calc.bodyFat": "vetpercentage", "calc.about": "Ongeveer {n}%", "calc.percent": "{n}%", "calc.bmiLine": "BMI {bmi}: {category}", "calc.perDay": "per dag", "calc.kcal": "{n} kcal", "calc.protein": "Eiwit", "calc.carbs": "Koolhydraten", "calc.fat": "Vet", "calc.grams": "{n} g", "calc.maintenance": "Onderhoud (TDEE): {n} kcal", "calc.bmr": "BMR: {n} kcal", "calc.floor": "Verhoogd naar het minimum van {n} calorieën per dag.", "calc.lowBmi": "Je BMI is lager dan 18,5, dus dit blijft op onderhoud in plaats van een tekort.", "calc.repsRange": "Vul 1 tot 12 herhalingen in. Daarboven worden de formules onbetrouwbaar.", "calc.oneRm": "geschatte one-rep max", "calc.brzycki": "Brzycki: {value}", "calc.weightUnit": "{n} {unit}", "calc.tableCaption": "Trainingsgewichten", "calc.tablePct": "% van 1RM", "calc.tableWeight": "Gewicht", "calc.tableReps": "Ongeveer zoveel herhalingen", "cat.Underweight": "Ondergewicht", "cat.Healthy weight": "Gezond gewicht", "cat.Overweight": "Overgewicht", "cat.Obesity": "Obesitas", "cat.Essential fat": "Essentieel vet", "cat.Athletes": "Atleten", "cat.Fitness": "Fitness", "cat.Average": "Gemiddeld", "cat.Obese": "Obees"}</script>
+<script src="/js/main.js"></script>
+</body>
+</html>

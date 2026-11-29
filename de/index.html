@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="google-site-verification" content="JJLfurtb8m7eNZBECvVjCWsq-p-lQZnkD-hgf3qh7qY" />
+    <meta name="theme-color" content="#FFFFFF">
+    <meta name="description" content="Gym Twins ist ein Serien-Tracker und Workout-Log für iPhone. Trag täglich ein Workout oder einen Ruhetag ein, und dein Pixel-Zwilling wächst. Bald verfügbar.">
+    <meta name="keywords" content="Gym-Serien-Tracker, Workout-Tracker, Gym-Gewohnheits-App, Workout-Log, Fitness-Serie, KI-Fitness-Coach, Kalorienzähler, Trainingsplan, Pixel-Art, Gym-Motivation, iPhone-Workout-App">
+    <meta name="author" content="Asım Can Yağız">
+
+    <!-- Canonical -->
+    <link rel="canonical" href="https://gymtwins.com/de/">
+    <!-- i18n-head:start (tools/build.py) -->
+    <link rel="alternate" hreflang="en" href="https://gymtwins.com/">
+    <link rel="alternate" hreflang="de" href="https://gymtwins.com/de/">
+    <link rel="alternate" hreflang="fr" href="https://gymtwins.com/fr/">
+    <link rel="alternate" hreflang="ja" href="https://gymtwins.com/ja/">
+    <link rel="alternate" hreflang="ko" href="https://gymtwins.com/ko/">
+    <link rel="alternate" hreflang="pt-BR" href="https://gymtwins.com/pt-br/">
+    <link rel="alternate" hreflang="es" href="https://gymtwins.com/es/">
+    <link rel="alternate" hreflang="it" href="https://gymtwins.com/it/">
+    <link rel="alternate" hreflang="nl" href="https://gymtwins.com/nl/">
+    <link rel="alternate" hreflang="x-default" href="https://gymtwins.com/">
+    <meta property="og:locale" content="de_DE">
+    <meta property="og:locale:alternate" content="en_US">
+    <meta property="og:locale:alternate" content="fr_FR">
+    <meta property="og:locale:alternate" content="ja_JP">
+    <meta property="og:locale:alternate" content="ko_KR">
+    <meta property="og:locale:alternate" content="pt_BR">
+    <meta property="og:locale:alternate" content="es_ES">
+    <meta property="og:locale:alternate" content="it_IT">
+    <meta property="og:locale:alternate" content="nl_NL">
+    <!-- i18n-head:end -->
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Gym Twins">
+    <meta property="og:url" content="https://gymtwins.com/de/">
+    <meta property="og:title" content="Gym Twins: Komm zum Training, und dein Zwilling wächst">
+    <meta property="og:description" content="Ein Gym-Serien-Tracker mit einem Pixel-Art-Zwilling, der durch dein Training vom Einsteiger zum Bestien-Modus wächst und müde wird, wenn du ausfällst. Bald im App Store.">
+    <meta property="og:image" content="https://gymtwins.com/Assets/og-image.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Gym Twins: Komm zum Training, und dein Zwilling wächst">
+    <meta name="twitter:description" content="Ein Gym-Serien-Tracker mit einem Pixel-Art-Zwilling, der durch dein Training wächst und müde wird, wenn du ausfällst. Bald im App Store.">
+    <meta name="twitter:image" content="https://gymtwins.com/Assets/og-image.png">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="/Assets/favicon.png">
+    <link rel="apple-touch-icon" href="/Assets/apple-touch-icon.png">
+
+    <!-- Font: Nunito (the web stand-in for the app's SF Pro Rounded) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800;900&display=swap" rel="stylesheet">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="/css/style.css">
+
+    <title>Gym Twins: Gym-Serien-Tracker mit Pixel-Zwilling für iPhone</title>
+
+    <!-- Structured data: who publishes the site and what the app is -->
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://gymtwins.com/#org","name":"Gym Twins","url":"https://gymtwins.com/","logo":"https://gymtwins.com/Assets/icon.png"},{"@type":"WebSite","@id":"https://gymtwins.com/#site","name":"Gym Twins","url":"https://gymtwins.com/","publisher":{"@id":"https://gymtwins.com/#org"}},{"@type":"MobileApplication","name":"Gym Twins","operatingSystem":"iOS 17 or later","applicationCategory":"HealthApplication","description":"Ein Gym-Serien-Tracker und Workout-Log für iPhone. Trag an Trainingstagen ein Workout ein und an Ruhetagen einen Check-in, und ein Pixel-Art-Zwilling wächst durch fünf Level.","image":"https://gymtwins.com/Assets/icon.png","url":"https://gymtwins.com/","publisher":{"@id":"https://gymtwins.com/#org"}}]}</script>
+</head>
+<body>
+    <!-- Skip link for keyboard users -->
+    <a href="#main" class="skip-link">Zum Inhalt springen</a>
+
+    <!-- Navigation Bar: brand + menu + CTA -->
+    <nav class="navbar" aria-label="Hauptnavigation">
+        <div class="container navbar-container">
+            <a href="/de/" class="navbar-brand" aria-label="Gym Twins home">
+                <img src="/Assets/icon.png" alt="" class="navbar-logo" width="38" height="38">
+                <span class="navbar-name">Gym Twins</span>
+            </a>
+            <div class="navbar-menu" id="navbarMenu">
+                <a href="#levels" class="navbar-link">Level</a>
+                <a href="#streak" class="navbar-link">So funktioniert's</a>
+                <a href="#features" class="navbar-link">Funktionen</a>
+                <a href="/de/uebungen/" class="navbar-link">Übungen</a>
+                <a href="/de/trainingsplaene/" class="navbar-link">Pläne</a>
+                <a href="/de/kontakt/" class="navbar-link">Support</a>
+                <a href="#get" class="navbar-cta">Bald verfügbar</a>
+            </div>
+            <button class="navbar-toggle" id="navbarToggle" aria-label="Menü öffnen" aria-expanded="false" aria-controls="navbarMenu">
+                <span class="navbar-toggle-icon"></span>
+            </button>
+        </div>
+    </nav>
+
+    <main id="main">
+    <!-- ============================= HERO ============================= -->
+    <section class="hero">
+        <div class="container hero-content">
+            <div class="hero-text">
+                <span class="hero-eyebrow"><span aria-hidden="true">🔥</span> Gym-Serien-Tracker für iPhone</span>
+                <h1 class="hero-title">Komm zum Training.<br><span class="highlight">Dein Zwilling wächst.</span></h1>
+                <p class="hero-subtitle">
+                    Gym Twins macht aus deinem Trainingsplan eine tägliche Serie. Trag an Trainingstagen ein Workout ein, check an Ruhetagen ein, und dein Pixel-Zwilling steigt vom Einsteiger bis zum Bestien-Modus auf. Fällst du zu oft aus, wird er müde und schrumpft wieder. <strong>Ein paar Taps am Tag halten ihn stark.</strong>
+                </p>
+                <div class="hero-cta">
+                    <!-- Store badge placeholder: js/main.js turns it into Apple's badge once APP_STORE_URL is set -->
+                    <a class="store-badge" data-store-badge>
+                        <img src="/Assets/icon.png" alt="" class="store-badge__icon" width="40" height="40"> <span class="store-badge__text"><small>Bald verfügbar</small><strong>im App Store</strong></span>
+                    </a>
+                    <span class="hero-note">Für iPhone · Abo</span>
+                </div>
+            </div>
+
+            <!-- Twin demo: a small copy of the app's home screen you can play with -->
+            <div class="demo card" id="twinDemo" role="group" aria-labelledby="demoTitle">
+                <h2 id="demoTitle" class="sr-only">Probier die Serie aus</h2>
+                <div class="demo-top">
+                    <span class="chip chip--level" data-demo="level">Lv 1 · Einsteiger</span>
+                    <span class="chip chip--tired" data-demo="tired" hidden></span>
+                    <span class="chip chip--streak" data-demo="streak">🔥 0</span>
+                </div>
+
+                <div class="stage">
+                    <span class="stage-tag">Dein Zwilling</span>
+                    <span class="stage-zzz" aria-hidden="true">💤</span>
+                    <div class="stage-twin">
+                        <div class="sprite" role="img" aria-label="Dein Zwilling auf Level 1, Einsteiger"
+                             style="background-image: url('/Assets/sprites/twin-lv1-idle.png'); --frames: 6;"></div>
+                    </div>
+                    <span class="stage-flash" aria-hidden="true"></span>
+                </div>
+
+                <div class="xp">
+                    <div class="xp-row"><span>XP</span><span data-demo="xp-label">Als Nächstes: Starter-Pump</span></div>
+                    <div class="xp-bar" role="progressbar" aria-label="XP bis zum nächsten Level" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+                        <span class="xp-fill"></span>
+                    </div>
+                </div>
+
+                <!-- Week strip: 💪 gym day, 🌙 rest day -->
+                <ul class="week" aria-label="Diese Woche">
+                    <li translate="no"><span class="day-letter">M</span><span class="dot" aria-hidden="true">💪</span></li>
+                    <li translate="no"><span class="day-letter">T</span><span class="dot" aria-hidden="true">🌙</span></li>
+                    <li translate="no"><span class="day-letter">W</span><span class="dot" aria-hidden="true">💪</span></li>
+                    <li translate="no"><span class="day-letter">T</span><span class="dot" aria-hidden="true">🌙</span></li>
+                    <li translate="no"><span class="day-letter">F</span><span class="dot" aria-hidden="true">💪</span></li>
+                    <li translate="no"><span class="day-letter">S</span><span class="dot" aria-hidden="true">💪</span></li>
+                    <li translate="no"><span class="day-letter">S</span><span class="dot" aria-hidden="true">🌙</span></li>
+                </ul>
+
+                <p class="demo-day" data-demo="day">Heute: <strong>Montag</strong> · Trainingstag</p>
+
+                <div class="demo-actions">
+                    <button type="button" class="btn btn--primary btn--block" data-action="checkin" hidden>Ruhetag-Check-in</button>
+                    <button type="button" class="btn btn--primary btn--block" data-action="workout">Workout eintragen</button>
+                    <div class="demo-actions-row">
+                        <button type="button" class="btn btn--secondary" data-action="skip">Heute auslassen</button>
+                    </div>
+                </div>
+
+                <p class="demo-status" data-demo="status" aria-live="polite">Trag ein Workout ein, um deine Serie zu starten.</p>
+                <p class="demo-caption">Eine vereinfachte Vorschau der echten Serienregeln.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================= LEVELS ============================= -->
+    <section class="section levels" id="levels">
+        <div class="container">
+            <header class="section-head">
+                <span class="section-kicker">Fünf Level</span>
+                <h2 class="section-title">Ein Zwilling. Fünf Formen.</h2>
+                <p class="section-subtitle">
+                    Workouts bringen XP für die Minuten, die du trainierst. Füll den Balken, und dein Zwilling entwickelt sich in einer Vollbild-Szene weiter. Erfahrene Trainierende können ein oder zwei Level höher starten.
+                </p>
+            </header>
+
+            <ol class="ladder">
+                <li class="ladder-item">
+                    <div class="sprite" role="img" aria-label="Zwilling auf Level 1, Einsteiger"
+                         style="background-image: url('/Assets/sprites/twin-lv1-idle.png'); --frames: 6;"></div>
+                    <div class="ladder-step">
+                        <span class="ladder-lv">Lv 1</span>
+                        <h3>Einsteiger</h3>
+                        <p>Tag eins. Jeder fängt mal an.</p>
+                    </div>
+                </li>
+                <li class="ladder-item">
+                    <div class="sprite" role="img" aria-label="Zwilling auf Level 2, Starter-Pump"
+                         style="background-image: url('/Assets/sprites/twin-lv2-idle.png'); --frames: 7;"></div>
+                    <div class="ladder-step">
+                        <span class="ladder-lv">Lv 2</span>
+                        <h3>Starter-Pump</h3>
+                        <p>Die ersten Wochen Dranbleiben sieht man schon.</p>
+                    </div>
+                </li>
+                <li class="ladder-item">
+                    <div class="sprite" role="img" aria-label="Zwilling auf Level 3, Dauerbrenner"
+                         style="background-image: url('/Assets/sprites/twin-lv3-idle.png'); --frames: 6;"></div>
+                    <div class="ladder-step">
+                        <span class="ladder-lv">Lv 3</span>
+                        <h3>Dauerbrenner</h3>
+                        <p>Training ist jetzt Gewohnheit.</p>
+                    </div>
+                </li>
+                <li class="ladder-item">
+                    <div class="sprite" role="img" aria-label="Zwilling auf Level 4, Eisenmodus"
+                         style="background-image: url('/Assets/sprites/twin-lv4-idle.png'); --frames: 8;"></div>
+                    <div class="ladder-step">
+                        <span class="ladder-lv">Lv 4</span>
+                        <h3>Eisenmodus</h3>
+                        <p>Monatelange, stetige Arbeit.</p>
+                    </div>
+                </li>
+                <li class="ladder-item ladder-item--top">
+                    <div class="sprite" role="img" aria-label="Zwilling auf Level 5, Bestien-Modus"
+                         style="background-image: url('/Assets/sprites/twin-lv5-idle.png'); --frames: 6;"></div>
+                    <div class="ladder-step">
+                        <span class="ladder-lv">Lv 5</span>
+                        <h3>Bestien-Modus</h3>
+                        <p>Die lange Strecke hat sich voll ausgezahlt.</p>
+                    </div>
+                </li>
+            </ol>
+            <p class="levels-note">Mit jedem Level lernt dein Zwilling sechs neue Moves zum Angeben.</p>
+        </div>
+    </section>
+
+    <!-- ============================= STREAK RULES ============================= -->
+    <section class="section" id="streak">
+        <div class="container">
+            <header class="section-head">
+                <span class="section-kicker">So funktioniert die Serie</span>
+                <h2 class="section-title">Jeder Tag zählt. Ruhetage auch.</h2>
+                <p class="section-subtitle">Plan deine Trainingstage einmal. Gym Twins sagt dir, was heute dran ist.</p>
+            </header>
+
+            <div class="rules-grid">
+                <article class="rule card">
+                    <span class="rule-icon" aria-hidden="true">💪</span>
+                    <h3>Trainingstage</h3>
+                    <p>Wähl die Tage, an denen du trainierst. An diesen Tagen trägst du ein Workout von mindestens 10 Minuten ein.</p>
+                </article>
+                <article class="rule rule--rest card">
+                    <span class="rule-icon" aria-hidden="true">🌙</span>
+                    <h3>Ruhetage</h3>
+                    <p>An deinen anderen Tagen hält ein kurzer Ruhetag-Check-in die Serie am Leben. Ein Workout zählt auch.</p>
+                </article>
+                <article class="rule card">
+                    <span class="rule-icon" aria-hidden="true">🕒</span>
+                    <h3>Dein Tag endet um 3 Uhr</h3>
+                    <p>Eine späte Einheit zählt für den Tag, an dem sie begonnen hat, und der Tag schließt erst um 3:00 Uhr.</p>
+                </article>
+            </div>
+
+            <!-- What happens after a missed day: tired, then one of two outcomes -->
+            <div class="miss">
+                <h3 class="miss-title">Einen Tag verpasst?</h3>
+                <div class="miss-flow">
+                    <div class="miss-step miss-step--tired card">
+                        <div class="sprite" role="img" aria-label="Ein müder, ausgegrauter Zwilling"
+                             style="background-image: url('/Assets/sprites/twin-lv3-idle.png'); --frames: 6;"></div>
+                        <div>
+                            <h4>Dein Zwilling wird müde</h4>
+                            <p>Die Serie startet neu, und du hast 3 Tage, um zurückzukommen.</p>
+                        </div>
+                    </div>
+                    <span class="miss-arrow" aria-hidden="true">→</span>
+                    <div class="miss-outcomes">
+                        <div class="miss-step card">
+                            <div class="sprite" role="img" aria-label="Der Zwilling wieder in voller Farbe"
+                                 style="background-image: url('/Assets/sprites/twin-lv3-idle.png'); --frames: 6;"></div>
+                            <div>
+                                <h4>Trainier innerhalb von 3 Tagen</h4>
+                                <p>Dein Zwilling erholt sich und behält sein Level.</p>
+                            </div>
+                        </div>
+                        <div class="miss-step miss-step--shrink card">
+                            <div class="sprite" role="img" aria-label="Der Zwilling ein Level kleiner"
+                                 style="background-image: url('/Assets/sprites/twin-lv2-idle.png'); --frames: 7;"></div>
+                            <div>
+                                <h4>Kein Workout in 3 Tagen</h4>
+                                <p>Dein Zwilling schrumpft um ein Level. Einsteiger können nicht weiter schrumpfen.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================= FEATURES ============================= -->
+    <section class="section" id="features">
+        <div class="container">
+            <header class="section-head">
+                <span class="section-kicker">In der App</span>
+                <h2 class="section-title">Gemacht für die tägliche Gewohnheit</h2>
+                <p class="section-subtitle">Trainier, check ein und lass deinen Zwilling wachsen. Hol dir einen Coach, Freunde und etwas Einsatz dazu, wenn du magst.</p>
+            </header>
+
+            <div class="features-grid">
+                <article class="feature card">
+                    <div class="feature-icon" aria-hidden="true">⚡</div>
+                    <h3>Eintragen in etwa 10 Sekunden</h3>
+                    <p>Wähl die trainierten Körperregionen, stell die Zeit ein und sag, wie es sich angefühlt hat. Fertig.</p>
+                </article>
+                <article class="feature card">
+                    <div class="feature-icon" aria-hidden="true">⏱️</div>
+                    <h3>Live-Workouts</h3>
+                    <p>Verfolge Sätze, Gewicht und Wiederholungen direkt beim Training. Sobald ein Satz fertig ist, startet von selbst eine Pause von 90 Sekunden; du kannst 30 Sekunden dazugeben oder sie überspringen. Schließt sich die App mitten im Workout, machst du dort weiter, wo du aufgehört hast.</p>
+                </article>
+                <article class="feature card">
+                    <div class="feature-icon" aria-hidden="true">✨</div>
+                    <h3>Entwicklungsszenen</h3>
+                    <p>Steigt dein Zwilling auf, bekommst du den vollen Moment: ein Leuchten, einen Blitz und die neue Form. Tipp darauf, um ihn zu beschleunigen.</p>
+                </article>
+                <article class="feature card">
+                    <div class="feature-icon" aria-hidden="true">🤖</div>
+                    <h3>Spot, dein KI-Coach</h3>
+                    <p>Chatte über Training, hol dir einen Vorschlag für die heutige Einheit und sieh, welche Körperregionen du vernachlässigt hast. Spot nutzt KI von OpenAI, läuft nur, wenn du fragst, und erst nach deiner Erlaubnis. Ab 18 Jahren. Keine medizinische Beratung.</p>
+                </article>
+                <article class="feature card">
+                    <div class="feature-icon" aria-hidden="true">🍽️</div>
+                    <h3>Essen</h3>
+                    <p>Fotografier eine Mahlzeit für eine Schätzung von Kalorien und Makros. Das Foto wird einmal genutzt und nie gespeichert. Du kannst Mahlzeiten auch von Hand eintragen und deinen Tag mit einem Kalorienziel samt Eiweiß-, Kohlenhydrat- und Fettzielen verfolgen. Nur Schätzungen. Ab 18 Jahren.</p>
+                </article>
+                <article class="feature card">
+                    <div class="feature-icon" aria-hidden="true">📋</div>
+                    <h3>Pläne für dein Gym</h3>
+                    <p>Leg bis zu 5 Gyms an und markier ihr Equipment aus einer Liste mit 27 gängigen Geräten, oder scanne ein Gym mit Fotos oder einem Video (für Erwachsene; die Fotos dienen nur dazu, Equipment zu erkennen, und werden nicht gespeichert). Wähl eines von 8 fertigen Programmen, die eine Übung tauschen, die dein Gym nicht anbietet, oder lass dir von Spot ein 4-Wochen-Programm bauen, abgestimmt auf deine Trainingstage, deine Zeit und das Equipment deines Gyms. Starte jeden Programmtag als Live-Workout; er beginnt mit den Sätzen, die du beim letzten Mal eingetragen hast.</p>
+                </article>
+                <article class="feature card">
+                    <div class="feature-icon" aria-hidden="true">📚</div>
+                    <h3>Übungsbibliothek</h3>
+                    <p>Stöbere durch mehr als 90 Übungen nach Körperregion und Equipment. Sie funktioniert offline und braucht kein Konto.</p>
+                </article>
+                <article class="feature card">
+                    <div class="feature-icon" aria-hidden="true">🤝</div>
+                    <h3>Freunde und gemeinsame Serien</h3>
+                    <p>Lad Freunde per Link ein und haltet gemeinsam eine Serie. Ihr seht gegenseitig Zwillingsname, Look, Level und ob der Tag gehalten wurde, sonst nichts. Melden, blockieren oder verlassen geht jederzeit.</p>
+                </article>
+                <article class="feature card">
+                    <div class="feature-icon" aria-hidden="true">💀</div>
+                    <h3>Hardmode</h3>
+                    <p>Für alle, die Einsatz wollen. Jedes Workout braucht ein Gym-Foto, das auf deinem Handy bleibt, XP gibt es 1,5-fach, und ein verpasster Tag kostet deinen Zwilling ein Level. Verpasst du einen Tag auf Level 1, stirbt dein Zwilling. Optional, und du kannst jederzeit aussteigen.</p>
+                </article>
+                <article class="feature card">
+                    <div class="feature-icon" aria-hidden="true">🎮</div>
+                    <h3>Gym Dash</h3>
+                    <p>Ein schneller Runner für deinen Pausentimer: Tippen zum Springen, nach unten wischen, um unter der Klimmzugstange durchzutauchen. Läuft offline und sendet nichts.</p>
+                </article>
+                <article class="feature card">
+                    <div class="feature-icon" aria-hidden="true">💎</div>
+                    <h3>Edelsteine und tägliche Quests</h3>
+                    <p>Verdien dir Edelsteine durch Workouts, tägliche Quests und Meilensteine. Edelsteine kann man nicht kaufen, deshalb steht jeder für einen Tag, an dem du dabei warst.</p>
+                </article>
+                <article class="feature card">
+                    <div class="feature-icon" aria-hidden="true">🛡️</div>
+                    <h3>Freeze, Schild und Boost</h3>
+                    <p>Gib Edelsteine im Shop für einen Serien-Freeze, ein Level-Schutzschild oder einen XP-Boost aus. Im Hardmode funktionieren sie nicht.</p>
+                </article>
+                <article class="feature card">
+                    <div class="feature-icon" aria-hidden="true">🏅</div>
+                    <h3>Medaillen und Erfolge</h3>
+                    <p>Medaillen für lange Serien und Erfolge zum Sammeln. Jede bringt einmal Edelsteine.</p>
+                </article>
+                <article class="feature card">
+                    <div class="feature-icon" aria-hidden="true">📱</div>
+                    <h3>Widgets, Live Activity und Apple Watch</h3>
+                    <p>Eine Heatmap auf deinem Home-Bildschirm, ein Serien-Widget auf dem Sperrbildschirm und eine Live Activity fürs Workout mit Pausentimer und „Satz fertig“ auf dem Sperrbildschirm und in der Dynamic Island. Auf der Apple Watch: dein Zwilling und deine Serie, und im Workout der aktuelle Satz, der Pausentimer und „Satz fertig“. Die Watch zeigt das Workout deines iPhones, also lass das Handy in der Nähe.</p>
+                </article>
+                <article class="feature card">
+                    <div class="feature-icon" aria-hidden="true">🖼️</div>
+                    <h3>Share-Karten</h3>
+                    <p>Teile eine Zwillings-, Serien-, Workout- oder Entwicklungskarte über das iOS-Teilen-Menü. Karten zeigen nie Gewicht, Körperfett oder Kalorien.</p>
+                </article>
+                <article class="feature card">
+                    <div class="feature-icon" aria-hidden="true">❤️</div>
+                    <h3>Apple Health</h3>
+                    <p>Befüll Workouts und Körpermaße vorab aus Health. Gym Twins liest nur. Health-Werte bleiben auf deinem Handy und erreichen Spot nur, wenn du eine eigene Einstellung aktivierst.</p>
+                </article>
+                <article class="feature card">
+                    <div class="feature-icon" aria-hidden="true">☁️</div>
+                    <h3>Mit Apple sichern</h3>
+                    <p>Optional. Melde dich mit Apple an, um deinen Zwilling beim Handywechsel zu behalten und mit Freunden zu spielen. Ohne Anmeldung funktioniert Gym Twins genauso; dein Fortschritt bleibt dann nur auf diesem Handy.</p>
+                </article>
+                <article class="feature card">
+                    <div class="feature-icon" aria-hidden="true">🔔</div>
+                    <h3>Serien-Erinnerungen</h3>
+                    <p>Ein Hinweis, wenn heute noch ein Workout oder ein Check-in fehlt, damit ein voller Tag dich nicht die Serie kostet.</p>
+                </article>
+                <article class="feature feature--wide card">
+                    <div>
+                        <div class="feature-icon" aria-hidden="true">🎨</div>
+                        <h3>Such dir deinen Zwilling aus</h3>
+                        <p>Wähl einen von fünf Looks und gib deinem Zwilling einen Namen. Er begleitet dich ab dem ersten Workout.</p>
+                    </div>
+                    <div class="feature-looks">
+                        <div class="sprite" role="img" aria-label="Zwillings-Look 1" style="background-image: url('/Assets/sprites/twin-look-1.png'); --frames: 6;"></div>
+                        <div class="sprite" role="img" aria-label="Zwillings-Look 2" style="background-image: url('/Assets/sprites/twin-look-2.png'); --frames: 6;"></div>
+                        <div class="sprite" role="img" aria-label="Zwillings-Look 3" style="background-image: url('/Assets/sprites/twin-look-3.png'); --frames: 6;"></div>
+                        <div class="sprite" role="img" aria-label="Zwillings-Look 4" style="background-image: url('/Assets/sprites/twin-look-4.png'); --frames: 6;"></div>
+                        <div class="sprite" role="img" aria-label="Zwillings-Look 5" style="background-image: url('/Assets/sprites/twin-look-5.png'); --frames: 6;"></div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================= PRIVACY BAND ============================= -->
+    <section class="section" id="privacy" aria-labelledby="privacyTitle">
+        <div class="container">
+            <div class="privacy-band card">
+                <h2 id="privacyTitle">Deine Health-Daten bleiben auf deinem Handy.</h2>
+                <ul class="privacy-points">
+                    <li><span aria-hidden="true">❤️</span><p>Gym Twins liest Apple Health und schreibt nie hinein. Größe, Gewicht, Körperfett, Geschlecht und Geburtsdatum aus Health werden nie hochgeladen. Sie erreichen Spot nur, wenn du eine eigene Einstellung aktivierst.</p></li>
+                    <li><span aria-hidden="true">🤖</span><p>Spot sendet Daten nur an OpenAI, wenn du es erlaubst, nur wenn du fragst und nur für Erwachsene. Hardmode-Fotos verlassen nie dein Handy, und ein Mahlzeitenfoto wird einmal genutzt und nie gespeichert.</p></li>
+                    <li><span aria-hidden="true">🚫</span><p>Keine Werbung, kein Tracking über Apps und Websites hinweg, und wir verkaufen deine Daten nie. Anonyme Nutzungsstatistiken sind standardmäßig an und lassen sich in den Einstellungen ausschalten.</p></li>
+                    <li><span aria-hidden="true">🗑️</span><p>„Meine Daten löschen“ in den Einstellungen entfernt deinen Fortschritt von unseren Servern und alles, was Gym Twins auf deinem Handy speichert.</p></li>
+                </ul>
+                <p><a href="/privacy.html">Datenschutzerklärung lesen (Englisch)</a> <span aria-hidden="true">&middot;</span> <a href="/consumer-health-data.html">Datenschutzerklärung für Verbrauchergesundheitsdaten (Englisch)</a></p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================= FINAL CTA ============================= -->
+    <section class="section final-cta" id="get">
+        <div class="container">
+            <div class="sprite" role="img" aria-label="Ein Zwilling im Bestien-Modus reckt die Faust"
+                 style="background-image: url('/Assets/sprites/twin-lv5-idle.png'); --frames: 6;"></div>
+            <h2>Dein Zwilling wartet.</h2>
+            <p>Gym Twins kommt bald in den App Store für iPhone.</p>
+            <a class="store-badge" data-store-badge>
+                <img src="/Assets/icon.png" alt="" class="store-badge__icon" width="40" height="40"> <span class="store-badge__text"><small>Bald verfügbar</small><strong>im App Store</strong></span>
+            </a>
+            <p class="fine-print">Gym Twins ist ein automatisch verlängerndes Abo: wöchentlich mit 3 Tagen kostenloser Testphase oder jährlich, und in der App wird eventuell auch ein Monatsplan angeboten. Die Preise siehst du vor dem Kauf in der App. Spot, Essen und KI-Programme sind ab 18 Jahren. Lies die <a href="/terms.html">Nutzungsbedingungen (Englisch)</a> und die <a href="/privacy.html">Datenschutzerklärung (Englisch)</a>.</p>
+        </div>
+    </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <img src="/Assets/icon.png" alt="" class="footer-logo" width="44" height="44">
+                    <div>
+                        <span class="footer-name">Gym Twins</span>
+                        <span class="footer-tag">Gym-Serien-Tracker für iPhone</span>
+                    </div>
+                </div>
+                <nav class="footer-links" aria-label="Fußbereich">
+                    <a href="/de/uebungen/">Übungen</a>
+                    <a href="/de/trainingsplaene/">Pläne</a>
+                    <a href="/de/workout-serien-tracker/">Workout-Serien-Tracker</a>
+                    <a href="/de/ratgeber/">Ratgeber</a>
+                    <a href="/de/rechner/">Rechner</a>
+                    <a href="#features">Funktionen</a>
+                    <a href="/de/kontakt/">Support</a>
+                    <a href="/privacy.html">Datenschutzerklärung (Englisch)</a>
+                    <a href="/consumer-health-data.html">Datenschutzerklärung für Verbrauchergesundheitsdaten (Englisch)</a>
+                    <a href="/terms.html">Nutzungsbedingungen (Englisch)</a>
+                </nav>
+            </div>
+    <!-- lang-switch:start (tools/build.py) -->
+            <nav class="lang-switch" translate="no" aria-label="Sprache"><a href="/" hreflang="en" lang="en">English</a><a href="/de/" hreflang="de" lang="de" aria-current="page">Deutsch</a><a href="/fr/" hreflang="fr" lang="fr">Français</a><a href="/ja/" hreflang="ja" lang="ja">日本語</a><a href="/ko/" hreflang="ko" lang="ko">한국어</a><a href="/pt-br/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a><a href="/es/" hreflang="es" lang="es">Español</a><a href="/it/" hreflang="it" lang="it">Italiano</a><a href="/nl/" hreflang="nl" lang="nl">Nederlands</a></nav>
+    <!-- lang-switch:end -->
+            <p class="footer-copyright">&copy; 2026 Asım Can Yağız. Alle Rechte vorbehalten.</p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script id="gt-i18n" type="application/json">{"badge.aria": "Gym Twins im App Store laden", "badge.alt": "Laden im App Store", "demo.levels": ["Einsteiger", "Starter-Pump", "Dauerbrenner", "Eisenmodus", "Bestien-Modus"], "demo.ariaTwin": "Dein Zwilling auf Level {level}, {name}", "demo.ariaTwinTired": "Dein Zwilling auf Level {level}, {name}, sieht müde aus", "demo.level": "Lv {level} · {name}", "demo.streakAria.one": "Serie: {n} Tag", "demo.streakAria.other": "Serie: {n} Tage", "demo.tired.one": "💤 Müde · noch {n} Tag", "demo.tired.other": "💤 Müde · noch {n} Tage", "demo.maxLevel": "Höchstes Level", "demo.next": "Als Nächstes: {name}", "demo.today": "Heute: {day} · {kind}", "demo.gymDay": "Trainingstag", "demo.restDay": "Ruhetag", "demo.noShrink": "Drei Tage ohne Workout. Dein Zwilling ist schon Einsteiger und kann nicht weiter schrumpfen.", "demo.shrank": "Drei Tage ohne Workout. Dein Zwilling ist auf Lv {level} {name} geschrumpft.", "demo.recovered": "Workout eingetragen. Dein Zwilling hat sich erholt und sein Level behalten. Serie: {n}.", "demo.logged": "Workout eingetragen. +XP, und deine Serie steht bei {n}.", "demo.recoveredEvolved": "Erholt und weiterentwickelt! Dein Zwilling ist jetzt Lv {level} {name}.", "demo.evolved": "Entwicklung! Dein Zwilling ist jetzt Lv {level} {name}.", "demo.checkedIn": "Ruhetag eingecheckt. Serie: {n}.", "demo.checkedInTired": "Ruhetag eingecheckt. Serie: {n}. Noch müde: Nur ein Workout bringt ihn zurück.", "demo.missedAgain.one": "Wieder ein verpasster Tag. Trag innerhalb von {n} Tag ein Workout ein, sonst schrumpft dein Zwilling.", "demo.missedAgain.other": "Wieder ein verpasster Tag. Trag innerhalb von {n} Tagen ein Workout ein, sonst schrumpft dein Zwilling.", "demo.broken": "Serie unterbrochen. Dein Zwilling ist müde. Ein Workout in den nächsten 3 Tagen bringt ihn zurück.", "demo.nothing": "Noch nichts zu verlieren. Starte mit deinem nächsten Workout oder Check-in eine Serie."}</script>
+    <script src="/js/main.js"></script>
+</body>
+</html>

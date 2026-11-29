@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="google-site-verification" content="JJLfurtb8m7eNZBECvVjCWsq-p-lQZnkD-hgf3qh7qY" />
+    <meta name="theme-color" content="#FFFFFF">
+    <meta name="description" content="Gym Twins, suivi de série et carnet d’entraînement pour iPhone. Note une séance ou un check-in chaque jour et ton jumeau pixel grandit. Bientôt disponible.">
+    <meta name="keywords" content="suivi de série de salle, suivi d’entraînement, application d’habitudes de salle, carnet d’entraînement, série de jours fitness, coach fitness IA, compteur de calories, programme de musculation, pixel art, motivation salle de sport, application musculation iPhone">
+    <meta name="author" content="Asım Can Yağız">
+
+    <!-- Canonical -->
+    <link rel="canonical" href="https://gymtwins.com/fr/">
+    <!-- i18n-head:start (tools/build.py) -->
+    <link rel="alternate" hreflang="en" href="https://gymtwins.com/">
+    <link rel="alternate" hreflang="de" href="https://gymtwins.com/de/">
+    <link rel="alternate" hreflang="fr" href="https://gymtwins.com/fr/">
+    <link rel="alternate" hreflang="ja" href="https://gymtwins.com/ja/">
+    <link rel="alternate" hreflang="ko" href="https://gymtwins.com/ko/">
+    <link rel="alternate" hreflang="pt-BR" href="https://gymtwins.com/pt-br/">
+    <link rel="alternate" hreflang="es" href="https://gymtwins.com/es/">
+    <link rel="alternate" hreflang="it" href="https://gymtwins.com/it/">
+    <link rel="alternate" hreflang="nl" href="https://gymtwins.com/nl/">
+    <link rel="alternate" hreflang="x-default" href="https://gymtwins.com/">
+    <meta property="og:locale" content="fr_FR">
+    <meta property="og:locale:alternate" content="en_US">
+    <meta property="og:locale:alternate" content="de_DE">
+    <meta property="og:locale:alternate" content="ja_JP">
+    <meta property="og:locale:alternate" content="ko_KR">
+    <meta property="og:locale:alternate" content="pt_BR">
+    <meta property="og:locale:alternate" content="es_ES">
+    <meta property="og:locale:alternate" content="it_IT">
+    <meta property="og:locale:alternate" content="nl_NL">
+    <!-- i18n-head:end -->
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Gym Twins">
+    <meta property="og:url" content="https://gymtwins.com/fr/">
+    <meta property="og:title" content="Gym Twins : tu t’entraînes, ton jumeau grandit">
+    <meta property="og:description" content="Un suivi de série avec un jumeau en pixel art qui grandit de Débutant à Beast Mode quand tu t’entraînes et se fatigue si tu sautes. Bientôt sur l’App Store.">
+    <meta property="og:image" content="https://gymtwins.com/Assets/og-image.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Gym Twins : tu t’entraînes, ton jumeau grandit">
+    <meta name="twitter:description" content="Un suivi de série de salle avec un jumeau en pixel art qui grandit quand tu t’entraînes et se fatigue quand tu sautes une séance. Bientôt sur l’App Store.">
+    <meta name="twitter:image" content="https://gymtwins.com/Assets/og-image.png">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="/Assets/favicon.png">
+    <link rel="apple-touch-icon" href="/Assets/apple-touch-icon.png">
+
+    <!-- Font: Nunito (the web stand-in for the app's SF Pro Rounded) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800;900&display=swap" rel="stylesheet">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="/css/style.css">
+
+    <title>Gym Twins : suivi de série de salle avec jumeau pixel</title>
+
+    <!-- Structured data: who publishes the site and what the app is -->
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://gymtwins.com/#org","name":"Gym Twins","url":"https://gymtwins.com/","logo":"https://gymtwins.com/Assets/icon.png"},{"@type":"WebSite","@id":"https://gymtwins.com/#site","name":"Gym Twins","url":"https://gymtwins.com/","publisher":{"@id":"https://gymtwins.com/#org"}},{"@type":"MobileApplication","name":"Gym Twins","operatingSystem":"iOS 17 or later","applicationCategory":"HealthApplication","description":"Suivi de série et carnet d’entraînement pour iPhone. Une séance les jours de salle, un check-in les jours de repos : ton jumeau pixel évolue sur cinq niveaux.","image":"https://gymtwins.com/Assets/icon.png","url":"https://gymtwins.com/","publisher":{"@id":"https://gymtwins.com/#org"}}]}</script>
+</head>
+<body>
+    <!-- Skip link for keyboard users -->
+    <a href="#main" class="skip-link">Aller au contenu</a>
+
+    <!-- Navigation Bar: brand + menu + CTA -->
+    <nav class="navbar" aria-label="Principal">
+        <div class="container navbar-container">
+            <a href="/fr/" class="navbar-brand" aria-label="Gym Twins home">
+                <img src="/Assets/icon.png" alt="" class="navbar-logo" width="38" height="38">
+                <span class="navbar-name">Gym Twins</span>
+            </a>
+            <div class="navbar-menu" id="navbarMenu">
+                <a href="#levels" class="navbar-link">Niveaux</a>
+                <a href="#streak" class="navbar-link">Comment ça marche</a>
+                <a href="#features" class="navbar-link">Fonctionnalités</a>
+                <a href="/fr/exercices/" class="navbar-link">Exercices</a>
+                <a href="/fr/programmes/" class="navbar-link">Programmes</a>
+                <a href="/fr/contact/" class="navbar-link">Assistance</a>
+                <a href="#get" class="navbar-cta">Bientôt disponible</a>
+            </div>
+            <button class="navbar-toggle" id="navbarToggle" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="navbarMenu">
+                <span class="navbar-toggle-icon"></span>
+            </button>
+        </div>
+    </nav>
+
+    <main id="main">
+    <!-- ============================= HERO ============================= -->
+    <section class="hero">
+        <div class="container hero-content">
+            <div class="hero-text">
+                <span class="hero-eyebrow"><span aria-hidden="true">🔥</span> Suivi de série de salle pour iPhone</span>
+                <h1 class="hero-title">Viens t’entraîner.<br><span class="highlight">Ton jumeau grandit.</span></h1>
+                <p class="hero-subtitle">
+                    Gym Twins transforme ton programme en série de jours quotidienne. Note une séance les jours de salle, fais un check-in les jours de repos, et ton jumeau pixel monte de niveau, de Débutant à Beast Mode. Si tu sautes trop de séances, il se fatigue, puis rétrécit. <strong>Quelques touches par jour pour le garder en forme.</strong>
+                </p>
+                <div class="hero-cta">
+                    <!-- Store badge placeholder: js/main.js turns it into Apple's badge once APP_STORE_URL is set -->
+                    <a class="store-badge" data-store-badge>
+                        <img src="/Assets/icon.png" alt="" class="store-badge__icon" width="40" height="40"> <span class="store-badge__text"><small>Bientôt disponible</small><strong>sur l’App Store</strong></span>
+                    </a>
+                    <span class="hero-note">Pour iPhone · Abonnement</span>
+                </div>
+            </div>
+
+            <!-- Twin demo: a small copy of the app's home screen you can play with -->
+            <div class="demo card" id="twinDemo" role="group" aria-labelledby="demoTitle">
+                <h2 id="demoTitle" class="sr-only">Teste la série de jours</h2>
+                <div class="demo-top">
+                    <span class="chip chip--level" data-demo="level">Niv. 1 · Débutant</span>
+                    <span class="chip chip--tired" data-demo="tired" hidden></span>
+                    <span class="chip chip--streak" data-demo="streak">🔥 0</span>
+                </div>
+
+                <div class="stage">
+                    <span class="stage-tag">Ton jumeau</span>
+                    <span class="stage-zzz" aria-hidden="true">💤</span>
+                    <div class="stage-twin">
+                        <div class="sprite" role="img" aria-label="Ton jumeau au niveau 1, Débutant"
+                             style="background-image: url('/Assets/sprites/twin-lv1-idle.png'); --frames: 6;"></div>
+                    </div>
+                    <span class="stage-flash" aria-hidden="true"></span>
+                </div>
+
+                <div class="xp">
+                    <div class="xp-row"><span>XP</span><span data-demo="xp-label">Suivant : Premier pump</span></div>
+                    <div class="xp-bar" role="progressbar" aria-label="XP avant le niveau suivant" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+                        <span class="xp-fill"></span>
+                    </div>
+                </div>
+
+                <!-- Week strip: 💪 gym day, 🌙 rest day -->
+                <ul class="week" aria-label="Cette semaine">
+                    <li translate="no"><span class="day-letter">M</span><span class="dot" aria-hidden="true">💪</span></li>
+                    <li translate="no"><span class="day-letter">T</span><span class="dot" aria-hidden="true">🌙</span></li>
+                    <li translate="no"><span class="day-letter">W</span><span class="dot" aria-hidden="true">💪</span></li>
+                    <li translate="no"><span class="day-letter">T</span><span class="dot" aria-hidden="true">🌙</span></li>
+                    <li translate="no"><span class="day-letter">F</span><span class="dot" aria-hidden="true">💪</span></li>
+                    <li translate="no"><span class="day-letter">S</span><span class="dot" aria-hidden="true">💪</span></li>
+                    <li translate="no"><span class="day-letter">S</span><span class="dot" aria-hidden="true">🌙</span></li>
+                </ul>
+
+                <p class="demo-day" data-demo="day">Aujourd’hui : <strong>lundi</strong> · jour de salle</p>
+
+                <div class="demo-actions">
+                    <button type="button" class="btn btn--primary btn--block" data-action="checkin" hidden>Check-in de repos</button>
+                    <button type="button" class="btn btn--primary btn--block" data-action="workout">Noter la séance</button>
+                    <div class="demo-actions-row">
+                        <button type="button" class="btn btn--secondary" data-action="skip">Passer aujourd’hui</button>
+                    </div>
+                </div>
+
+                <p class="demo-status" data-demo="status" aria-live="polite">Note une séance pour lancer ta série de jours.</p>
+                <p class="demo-caption">Un aperçu simplifié des vraies règles de la série de jours.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================= LEVELS ============================= -->
+    <section class="section levels" id="levels">
+        <div class="container">
+            <header class="section-head">
+                <span class="section-kicker">Cinq niveaux</span>
+                <h2 class="section-title">Un jumeau. Cinq formes.</h2>
+                <p class="section-subtitle">
+                    Tes séances rapportent de l’XP selon les minutes d’entraînement. Remplis la barre et ton jumeau évolue dans une scène plein écran. Les sportifs expérimentés peuvent démarrer un ou deux niveaux plus haut.
+                </p>
+            </header>
+
+            <ol class="ladder">
+                <li class="ladder-item">
+                    <div class="sprite" role="img" aria-label="Jumeau niveau 1, Débutant"
+                         style="background-image: url('/Assets/sprites/twin-lv1-idle.png'); --frames: 6;"></div>
+                    <div class="ladder-step">
+                        <span class="ladder-lv">Niv. 1</span>
+                        <h3>Débutant</h3>
+                        <p>Jour un. Tout le monde commence quelque part.</p>
+                    </div>
+                </li>
+                <li class="ladder-item">
+                    <div class="sprite" role="img" aria-label="Jumeau niveau 2, Premier pump"
+                         style="background-image: url('/Assets/sprites/twin-lv2-idle.png'); --frames: 7;"></div>
+                    <div class="ladder-step">
+                        <span class="ladder-lv">Niv. 2</span>
+                        <h3>Premier pump</h3>
+                        <p>Les premières semaines de régularité commencent à se voir.</p>
+                    </div>
+                </li>
+                <li class="ladder-item">
+                    <div class="sprite" role="img" aria-label="Jumeau niveau 3, Bosseur régulier"
+                         style="background-image: url('/Assets/sprites/twin-lv3-idle.png'); --frames: 6;"></div>
+                    <div class="ladder-step">
+                        <span class="ladder-lv">Niv. 3</span>
+                        <h3>Bosseur régulier</h3>
+                        <p>S’entraîner est devenu une habitude.</p>
+                    </div>
+                </li>
+                <li class="ladder-item">
+                    <div class="sprite" role="img" aria-label="Jumeau niveau 4, Iron Mode"
+                         style="background-image: url('/Assets/sprites/twin-lv4-idle.png'); --frames: 8;"></div>
+                    <div class="ladder-step">
+                        <span class="ladder-lv">Niv. 4</span>
+                        <h3>Iron Mode</h3>
+                        <p>Des mois de travail régulier.</p>
+                    </div>
+                </li>
+                <li class="ladder-item ladder-item--top">
+                    <div class="sprite" role="img" aria-label="Jumeau niveau 5, Beast Mode"
+                         style="background-image: url('/Assets/sprites/twin-lv5-idle.png'); --frames: 6;"></div>
+                    <div class="ladder-step">
+                        <span class="ladder-lv">Niv. 5</span>
+                        <h3>Beast Mode</h3>
+                        <p>Le long terme, enfin récompensé.</p>
+                    </div>
+                </li>
+            </ol>
+            <p class="levels-note">Chaque niveau apporte six nouveaux mouvements à ton jumeau.</p>
+        </div>
+    </section>
+
+    <!-- ============================= STREAK RULES ============================= -->
+    <section class="section" id="streak">
+        <div class="container">
+            <header class="section-head">
+                <span class="section-kicker">Comment fonctionne la série de jours</span>
+                <h2 class="section-title">Chaque jour compte. Les jours de repos aussi.</h2>
+                <p class="section-subtitle">Planifie tes jours d’entraînement une fois. Gym Twins te dit ce qu’il faut faire aujourd’hui.</p>
+            </header>
+
+            <div class="rules-grid">
+                <article class="rule card">
+                    <span class="rule-icon" aria-hidden="true">💪</span>
+                    <h3>Jours de salle</h3>
+                    <p>Choisis les jours où tu t’entraînes. Ces jours-là, note une séance de 10 minutes ou plus.</p>
+                </article>
+                <article class="rule rule--rest card">
+                    <span class="rule-icon" aria-hidden="true">🌙</span>
+                    <h3>Jours de repos</h3>
+                    <p>Les autres jours, un check-in de repos rapide garde ta série de jours. Une séance compte aussi.</p>
+                </article>
+                <article class="rule card">
+                    <span class="rule-icon" aria-hidden="true">🕒</span>
+                    <h3>Ta journée se termine à 3 h</h3>
+                    <p>Une séance tardive compte pour le jour où elle a commencé, et la journée ne se termine qu’à 3 h du matin.</p>
+                </article>
+            </div>
+
+            <!-- What happens after a missed day: tired, then one of two outcomes -->
+            <div class="miss">
+                <h3 class="miss-title">Un jour manqué ?</h3>
+                <div class="miss-flow">
+                    <div class="miss-step miss-step--tired card">
+                        <div class="sprite" role="img" aria-label="Un jumeau fatigué, tout gris"
+                             style="background-image: url('/Assets/sprites/twin-lv3-idle.png'); --frames: 6;"></div>
+                        <div>
+                            <h4>Ton jumeau se fatigue</h4>
+                            <p>La série de jours repart à zéro, et tu as 3 jours pour rebondir.</p>
+                        </div>
+                    </div>
+                    <span class="miss-arrow" aria-hidden="true">→</span>
+                    <div class="miss-outcomes">
+                        <div class="miss-step card">
+                            <div class="sprite" role="img" aria-label="Le jumeau retrouve ses couleurs"
+                                 style="background-image: url('/Assets/sprites/twin-lv3-idle.png'); --frames: 6;"></div>
+                            <div>
+                                <h4>Entraîne-toi dans les 3 jours</h4>
+                                <p>Ton jumeau récupère et garde son niveau.</p>
+                            </div>
+                        </div>
+                        <div class="miss-step miss-step--shrink card">
+                            <div class="sprite" role="img" aria-label="Le jumeau, un niveau plus petit"
+                                 style="background-image: url('/Assets/sprites/twin-lv2-idle.png'); --frames: 7;"></div>
+                            <div>
+                                <h4>Pas de séance en 3 jours</h4>
+                                <p>Ton jumeau redescend d’un niveau. Les débutants ne peuvent pas rétrécir davantage.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================= FEATURES ============================= -->
+    <section class="section" id="features">
+        <div class="container">
+            <header class="section-head">
+                <span class="section-kicker">Dans l’appli</span>
+                <h2 class="section-title">Pensé pour l’habitude quotidienne</h2>
+                <p class="section-subtitle">Entraîne-toi, fais ton check-in et fais grandir ton jumeau. Ajoute un coach, des amis et un peu d’enjeu si tu veux.</p>
+            </header>
+
+            <div class="features-grid">
+                <article class="feature card">
+                    <div class="feature-icon" aria-hidden="true">⚡</div>
+                    <h3>Enregistre en 10 secondes environ</h3>
+                    <p>Choisis les zones du corps travaillées, règle la durée et dis comment c’était. C’est tout.</p>
+                </article>
+                <article class="feature card">
+                    <div class="feature-icon" aria-hidden="true">⏱️</div>
+                    <h3>Séances en direct</h3>
+                    <p>Suis tes séries, tes charges et tes répétitions au fil de la séance. Quand tu finis une série, un repos de 90 secondes démarre tout seul ; ajoute 30 secondes ou passe-le. Si l’appli se ferme en pleine séance, tu reprends où tu en étais.</p>
+                </article>
+                <article class="feature card">
+                    <div class="feature-icon" aria-hidden="true">✨</div>
+                    <h3>Scènes d’évolution</h3>
+                    <p>Quand ton jumeau monte de niveau, tu vis le moment en entier : une lueur, un flash et la nouvelle forme. Touche l’écran pour accélérer.</p>
+                </article>
+                <article class="feature card">
+                    <div class="feature-icon" aria-hidden="true">🤖</div>
+                    <h3>Spot, ton coach IA</h3>
+                    <p>Discute entraînement, reçois une idée de séance pour aujourd’hui et vois quelles zones du corps tu délaisses. Spot utilise l’IA d’OpenAI, ne fonctionne que quand tu le demandes, et seulement après ton accord. À partir de 18 ans. Pas un avis médical.</p>
+                </article>
+                <article class="feature card">
+                    <div class="feature-icon" aria-hidden="true">🍽️</div>
+                    <h3>Nutrition</h3>
+                    <p>Prends un repas en photo pour une estimation des calories et des macros. La photo sert une seule fois et n’est jamais enregistrée. Ajoute aussi tes repas à la main, et suis ta journée par rapport à un objectif de calories avec des objectifs de protéines, glucides et lipides. Des estimations seulement. À partir de 18 ans.</p>
+                </article>
+                <article class="feature card">
+                    <div class="feature-icon" aria-hidden="true">📋</div>
+                    <h3>Des programmes pour ta salle</h3>
+                    <p>Ajoute jusqu’à 5 salles et coche leur matériel dans une liste de 27 équipements courants, ou scanne une salle avec des photos ou une vidéo (adultes ; les photos servent uniquement à repérer le matériel et ne sont pas conservées). Choisis l’un des 8 programmes prêts à l’emploi, qui remplacent un exercice que ta salle ne permet pas, ou demande à Spot un programme de 4 semaines adapté à tes jours d’entraînement, à ton temps et au matériel de ta salle. Lance n’importe quel jour d’un programme en séance en direct ; elle démarre à partir des séries de ta dernière fois.</p>
+                </article>
+                <article class="feature card">
+                    <div class="feature-icon" aria-hidden="true">📚</div>
+                    <h3>Bibliothèque d’exercices</h3>
+                    <p>Parcours plus de 90 exercices par zone du corps et par matériel. Elle fonctionne hors ligne et ne demande aucun compte.</p>
+                </article>
+                <article class="feature card">
+                    <div class="feature-icon" aria-hidden="true">🤝</div>
+                    <h3>Amis et séries partagées</h3>
+                    <p>Invite un ami avec un lien et gardez une série de jours à deux. Vous voyez le nom, l’apparence et le niveau du jumeau de l’autre, et si le jour a été tenu, rien de plus. Signale, bloque ou pars quand tu veux.</p>
+                </article>
+                <article class="feature card">
+                    <div class="feature-icon" aria-hidden="true">💀</div>
+                    <h3>Hardmode</h3>
+                    <p>Pour ceux qui veulent de l’enjeu. Chaque séance demande une photo de salle qui reste sur ton téléphone, l’XP est multipliée par 1,5 et un jour manqué coûte un niveau à ton jumeau. Rate un jour au niveau 1 et ton jumeau meurt. Optionnel, et tu peux partir quand tu veux.</p>
+                </article>
+                <article class="feature card">
+                    <div class="feature-icon" aria-hidden="true">🎮</div>
+                    <h3>Gym Dash</h3>
+                    <p>Un petit jeu de course pour ton minuteur de repos : touche pour sauter, glisse vers le bas pour passer sous la barre de traction. Il fonctionne hors ligne et n’envoie rien.</p>
+                </article>
+                <article class="feature card">
+                    <div class="feature-icon" aria-hidden="true">💎</div>
+                    <h3>Gemmes et quêtes du jour</h3>
+                    <p>Gagne des gemmes avec tes séances, les quêtes du jour et les étapes franchies. Les gemmes ne s’achètent pas : chacune récompense ta régularité.</p>
+                </article>
+                <article class="feature card">
+                    <div class="feature-icon" aria-hidden="true">🛡️</div>
+                    <h3>Gel, bouclier et boost</h3>
+                    <p>Dépense tes gemmes dans la Boutique pour un gel de série, un bouclier de niveau ou un boost d’XP. Ils ne fonctionnent pas en Hardmode.</p>
+                </article>
+                <article class="feature card">
+                    <div class="feature-icon" aria-hidden="true">🏅</div>
+                    <h3>Médailles et succès</h3>
+                    <p>Des médailles pour les longues séries de jours et des succès à collectionner. Chacun rapporte des gemmes une seule fois.</p>
+                </article>
+                <article class="feature card">
+                    <div class="feature-icon" aria-hidden="true">📱</div>
+                    <h3>Widgets, Live Activity et Apple Watch</h3>
+                    <p>Une carte de chaleur sur l’écran d’accueil, un widget de série de jours sur l’écran verrouillé, et une Live Activity de séance avec ton minuteur de repos et Série faite sur l’écran verrouillé et dans la Dynamic Island. Sur Apple Watch : ton jumeau et ta série de jours, et pendant une séance la série en cours, le minuteur de repos et Série faite. La montre affiche la séance de ton iPhone, garde donc le téléphone à portée.</p>
+                </article>
+                <article class="feature card">
+                    <div class="feature-icon" aria-hidden="true">🖼️</div>
+                    <h3>Cartes à partager</h3>
+                    <p>Partage une carte de jumeau, de série de jours, de séance ou d’évolution depuis la feuille de partage d’iOS. Les cartes n’affichent jamais ton poids, ta masse grasse ni tes calories.</p>
+                </article>
+                <article class="feature card">
+                    <div class="feature-icon" aria-hidden="true">❤️</div>
+                    <h3>Santé</h3>
+                    <p>Préremplis tes séances et tes mensurations depuis Santé. Gym Twins ne fait que lire. Les valeurs de Santé restent sur ton téléphone et n’arrivent à Spot que si tu actives un réglage séparé.</p>
+                </article>
+                <article class="feature card">
+                    <div class="feature-icon" aria-hidden="true">☁️</div>
+                    <h3>Sauvegarde avec Apple</h3>
+                    <p>Optionnel. Connecte-toi avec Apple pour garder ton jumeau quand tu changes de téléphone et pour jouer avec tes amis. Sans cela, Gym Twins fonctionne pareil ; ta progression reste simplement sur ce téléphone.</p>
+                </article>
+                <article class="feature card">
+                    <div class="feature-icon" aria-hidden="true">🔔</div>
+                    <h3>Rappels de série de jours</h3>
+                    <p>Un petit signal quand la journée attend encore une séance ou un check-in, pour qu’une journée chargée ne te coûte pas ta série de jours.</p>
+                </article>
+                <article class="feature feature--wide card">
+                    <div>
+                        <div class="feature-icon" aria-hidden="true">🎨</div>
+                        <h3>Choisis ton jumeau</h3>
+                        <p>Choisis l’une des cinq apparences et donne un nom à ton jumeau. Il t’accompagne dès la première séance.</p>
+                    </div>
+                    <div class="feature-looks">
+                        <div class="sprite" role="img" aria-label="Apparence de jumeau 1" style="background-image: url('/Assets/sprites/twin-look-1.png'); --frames: 6;"></div>
+                        <div class="sprite" role="img" aria-label="Apparence de jumeau 2" style="background-image: url('/Assets/sprites/twin-look-2.png'); --frames: 6;"></div>
+                        <div class="sprite" role="img" aria-label="Apparence de jumeau 3" style="background-image: url('/Assets/sprites/twin-look-3.png'); --frames: 6;"></div>
+                        <div class="sprite" role="img" aria-label="Apparence de jumeau 4" style="background-image: url('/Assets/sprites/twin-look-4.png'); --frames: 6;"></div>
+                        <div class="sprite" role="img" aria-label="Apparence de jumeau 5" style="background-image: url('/Assets/sprites/twin-look-5.png'); --frames: 6;"></div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================= PRIVACY BAND ============================= -->
+    <section class="section" id="privacy" aria-labelledby="privacyTitle">
+        <div class="container">
+            <div class="privacy-band card">
+                <h2 id="privacyTitle">Tes données de santé restent sur ton téléphone.</h2>
+                <ul class="privacy-points">
+                    <li><span aria-hidden="true">❤️</span><p>Gym Twins lit l’app Santé d’Apple et n’y écrit jamais. La taille, le poids, la masse grasse, le sexe et la date de naissance issus de Santé ne sont jamais envoyés. Ils n’arrivent à Spot que si tu actives un réglage séparé.</p></li>
+                    <li><span aria-hidden="true">🤖</span><p>Spot n’envoie des données à OpenAI qu’après ton accord, uniquement quand tu le demandes, et seulement pour les adultes. Les photos du Hardmode ne quittent jamais ton téléphone, et une photo de repas sert une seule fois et n’est jamais enregistrée.</p></li>
+                    <li><span aria-hidden="true">🚫</span><p>Pas de pub, pas de suivi entre applications et sites web, et nous ne vendons jamais tes données. Les statistiques d’usage anonymes sont activées par défaut et tu peux les désactiver dans les Réglages.</p></li>
+                    <li><span aria-hidden="true">🗑️</span><p>Supprimer mes données dans les Réglages efface ta progression de nos serveurs et tout ce que Gym Twins garde sur ton téléphone.</p></li>
+                </ul>
+                <p><a href="/privacy.html">Lire la politique de confidentialité (Anglais)</a> <span aria-hidden="true">&middot;</span> <a href="/consumer-health-data.html">Politique sur les données de santé (Anglais)</a></p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================= FINAL CTA ============================= -->
+    <section class="section final-cta" id="get">
+        <div class="container">
+            <div class="sprite" role="img" aria-label="Un jumeau Beast Mode qui lève le poing"
+                 style="background-image: url('/Assets/sprites/twin-lv5-idle.png'); --frames: 6;"></div>
+            <h2>Ton jumeau t’attend.</h2>
+            <p>Gym Twins arrive bientôt sur l’App Store pour iPhone.</p>
+            <a class="store-badge" data-store-badge>
+                <img src="/Assets/icon.png" alt="" class="store-badge__icon" width="40" height="40"> <span class="store-badge__text"><small>Bientôt disponible</small><strong>sur l’App Store</strong></span>
+            </a>
+            <p class="fine-print">Gym Twins est un abonnement à renouvellement automatique : hebdomadaire avec 3 jours d’essai gratuit, ou annuel, et une formule mensuelle peut être proposée dans l’appli. Les prix s’affichent dans l’appli avant l’achat. Spot, Nutrition et les programmes IA sont réservés aux 18 ans et plus. Voir les <a href="/terms.html">Conditions d’utilisation (Anglais)</a> et la <a href="/privacy.html">Politique de confidentialité (Anglais)</a>.</p>
+        </div>
+    </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <img src="/Assets/icon.png" alt="" class="footer-logo" width="44" height="44">
+                    <div>
+                        <span class="footer-name">Gym Twins</span>
+                        <span class="footer-tag">Suivi de série de salle pour iPhone</span>
+                    </div>
+                </div>
+                <nav class="footer-links" aria-label="Pied de page">
+                    <a href="/fr/exercices/">Exercices</a>
+                    <a href="/fr/programmes/">Programmes</a>
+                    <a href="/fr/suivi-serie-entrainement/">Suivi de série d’entraînement</a>
+                    <a href="/fr/guides/">Guides</a>
+                    <a href="/fr/calculateurs/">Calculateurs</a>
+                    <a href="#features">Fonctionnalités</a>
+                    <a href="/fr/contact/">Assistance</a>
+                    <a href="/privacy.html">Politique de confidentialité (Anglais)</a>
+                    <a href="/consumer-health-data.html">Politique de confidentialité des données de santé (Anglais)</a>
+                    <a href="/terms.html">Conditions d’utilisation (Anglais)</a>
+                </nav>
+            </div>
+    <!-- lang-switch:start (tools/build.py) -->
+            <nav class="lang-switch" translate="no" aria-label="Langue"><a href="/" hreflang="en" lang="en">English</a><a href="/de/" hreflang="de" lang="de">Deutsch</a><a href="/fr/" hreflang="fr" lang="fr" aria-current="page">Français</a><a href="/ja/" hreflang="ja" lang="ja">日本語</a><a href="/ko/" hreflang="ko" lang="ko">한국어</a><a href="/pt-br/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a><a href="/es/" hreflang="es" lang="es">Español</a><a href="/it/" hreflang="it" lang="it">Italiano</a><a href="/nl/" hreflang="nl" lang="nl">Nederlands</a></nav>
+    <!-- lang-switch:end -->
+            <p class="footer-copyright">&copy; 2026 Asım Can Yağız. Tous droits réservés.</p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script id="gt-i18n" type="application/json">{"badge.aria": "Télécharger Gym Twins sur l’App Store", "badge.alt": "Télécharger sur l’App Store", "demo.levels": ["Débutant", "Premier pump", "Bosseur régulier", "Iron Mode", "Beast Mode"], "demo.ariaTwin": "Ton jumeau au niveau {level}, {name}", "demo.ariaTwinTired": "Ton jumeau au niveau {level}, {name}, l’air fatigué", "demo.level": "Niv. {level} · {name}", "demo.streakAria.one": "Série de jours : {n} jour", "demo.streakAria.other": "Série de jours : {n} jours", "demo.tired.one": "💤 Fatigué · encore {n} jour", "demo.tired.other": "💤 Fatigué · encore {n} jours", "demo.maxLevel": "Niveau max", "demo.next": "Suivant : {name}", "demo.today": "Aujourd’hui : {day} · {kind}", "demo.gymDay": "jour de salle", "demo.restDay": "jour de repos", "demo.noShrink": "Trois jours sans séance. Ton jumeau est déjà Débutant, il ne peut pas rétrécir davantage.", "demo.shrank": "Trois jours sans séance. Ton jumeau est redescendu au niveau {level}, {name}.", "demo.recovered": "Séance enregistrée. Ton jumeau a récupéré et garde son niveau. Série de jours : {n}.", "demo.logged": "Séance enregistrée. +XP, et ta série de jours est à {n}.", "demo.recoveredEvolved": "Ton jumeau a récupéré et il a évolué ! Il est maintenant niveau {level}, {name}.", "demo.evolved": "Évolution ! Ton jumeau est maintenant niveau {level}, {name}.", "demo.checkedIn": "Check-in de repos fait. Série de jours : {n}.", "demo.checkedInTired": "Check-in de repos fait. Série de jours : {n}. Toujours fatigué : seule une séance le remet d’aplomb.", "demo.missedAgain.one": "Encore un jour manqué. Enregistre une séance d’ici {n} jour, sinon ton jumeau rétrécit.", "demo.missedAgain.other": "Encore un jour manqué. Enregistre une séance d’ici {n} jours, sinon ton jumeau rétrécit.", "demo.broken": "Série de jours perdue. Ton jumeau est fatigué. Une séance dans les 3 prochains jours le remet d’aplomb.", "demo.nothing": "Rien à perdre pour l’instant. Lance une série de jours avec ta prochaine séance ou ton prochain check-in."}</script>
+    <script src="/js/main.js"></script>
+</body>
+</html>

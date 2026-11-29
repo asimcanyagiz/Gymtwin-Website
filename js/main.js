@@ -417,6 +417,13 @@ function initTwinDemo() {
         });
     });
 
+    // Day letters in the page's language (M T W ... in English, L M M J V S D in French)
+    const narrow = new Intl.DateTimeFormat(LANG, { weekday: 'narrow', timeZone: 'UTC' });
+    el.week.forEach((li, i) => {
+        const letter = li.querySelector('.day-letter');
+        if (letter) letter.textContent = narrow.format(new Date(Date.UTC(2024, 0, 1 + i)));
+    });
+
     showSheet('idle');
     render();
 }

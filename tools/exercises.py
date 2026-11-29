@@ -321,6 +321,7 @@ def generate_lang(app, root, lang):
     region = {r: look(en, lang) for r, en in REGION_EN.items()}
     level = {k: look(en, lang) for k, en in LEVEL_EN.items()}
     words_ = lambda xs, w="and": i18n.join_words(list(xs), lang, w)
+    sep = "、" if lang == "ja" else ", "  # a plain list (equipment, regions, links)
     mid = lambda s: i18n.mid(s, lang)
     note = f'<p class="ex-note">{e(t("ex.note"))}</p>'
     home = ui(lang, "ui.home", "Home")
@@ -373,7 +374,7 @@ def generate_lang(app, root, lang):
         r = x["primaryRegion"]
         crumbs = breadcrumbs([(home, i18n.home_url(lang)), (t("ex.hub.crumb"), i18n.url("exercises/", lang)),
                               (region[r], i18n.url("exercises/", lang) + f"#{r}"), (n, None)])
-        gear = ", ".join(gear_name[p] for p in opts[0]) if opts else t("ex.bodyweight")
+        gear = sep.join(gear_name[p] for p in opts[0]) if opts else t("ex.bodyweight")
         chips = "".join(f'<li class="chip chip--level">{e(mus[m])}</li>' for m in g["primaryMuscles"])
         chips += "".join(f'<li class="chip">{e(mus[m])}</li>' for m in g["secondaryMuscles"])
         muscles = "".join(f'<dt>{e(mus[m])} <span>{e(t("ex.main"))}</span></dt><dd>{e(o["lines"][m])}</dd>' for m in g["primaryMuscles"])
@@ -381,7 +382,7 @@ def generate_lang(app, root, lang):
         related = [y for y in by_region[r] if y["id"] != i][:6]
         plans = ""
         if used_in.get(i):
-            links = ", ".join(f'<a href="{i18n.href(program_key(tp), lang)}">{e(tname(tp))}</a>' for tp in used_in[i])
+            links = sep.join(f'<a href="{i18n.href(program_key(tp), lang)}">{e(tname(tp))}</a>' for tp in used_in[i])
             plans = f'<section class="ex-block card"><h2>{e(t("ex.plans"))}</h2><p>{links}</p></section>'
         body = f'''    <article class="ex">
       <div class="container ex-wrap">
@@ -460,13 +461,13 @@ def generate_lang(app, root, lang):
             items = []
             for x in day["exercises"]:
                 i = x["exerciseId"]
-                swap = ", ".join(f'<a href="{i18n.href(f"exercises/{a}/", lang)}">{e(names[a])}</a>' for a in x["alternates"])
+                swap = sep.join(f'<a href="{i18n.href(f"exercises/{a}/", lang)}">{e(names[a])}</a>' for a in x["alternates"])
                 dose = t("pl.dose", sets=x["sets"], low=x["repsLow"], high=x["repsHigh"], rest=rest(x["restSeconds"]))
                 items.append(f'''<li class="pl-ex"><img src="{img(i)}" alt="" width="64" height="64" loading="lazy">
               <div><a class="pl-name" href="{i18n.href(f"exercises/{i}/", lang)}">{e(names[i])}</a>
               <span class="pl-dose">{e(dose)}</span>
               {f'<span class="pl-swap">{e(t("pl.swap"))} {swap}</span>' if swap else ""}</div></li>''')
-            regions = ", ".join(region[r] for r in day["regions"])
+            regions = sep.join(region[r] for r in day["regions"])
             rows.append(f'<section class="ex-block card" id="day-{k + 1}"><h2>{e(t("pl.dayHead", k=k + 1, title=day_titles[k]))}</h2><p class="pl-regions">{e(regions)}</p><ol class="pl-list">{"".join(items)}</ol></section>')
         gear_html = t("ex.needs", items=words_(mid(g) for g in gear)) if gear else t("ex.noEquipment")
         ld = [{"@context": "https://schema.org", "@type": "ExercisePlan", "name": t("pl.h1", name=n), "url": i18n.url(en_path, lang), "inLanguage": lang,
