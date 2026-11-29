@@ -1,5 +1,5 @@
 User-agent: *
 Allow: /
+Disallow: /i18n/
 
 Sitemap: https://gymtwins.com/sitemap.xml
-Disallow: /i18n/
