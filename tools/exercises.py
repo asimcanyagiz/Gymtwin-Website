@@ -6,7 +6,17 @@ program-templates.json (the 8 plans) and ExerciseArt.xcassets (the drawings). Di
 sources (LearnNames.swift, GymEquipment+Text.swift) so the site says what the app says.
 """
 import hashlib, json, re, shutil
-from layout import e, head, navbar, footer, store_badge, breadcrumbs, SITE
+from layout import e, head, navbar, footer, store_badge, breadcrumbs, link as page_link, ui, SITE
+
+WEIGHTED = {"barbell", "dumbbell", "cable", "machine", "kettlebell"}
+
+
+def one_rm_line(x, lang, depth):
+    """A link to the one-rep max calculator on exercises done with a weight."""
+    if not WEIGHTED & set(x["equipment"]):
+        return ""
+    text = ui(lang, "ui.ex.oneRm", 'How heavy should you go? <a href="{href}">Estimate your one-rep max</a> from a recent set.')
+    return f'<p class="ex-1rm">{text.replace("{href}", page_link(lang, depth, "one-rep-max-calculator/"))}</p>'
 
 REGION = {"chest": "Chest", "back": "Back", "shoulders": "Shoulders", "arms": "Arms", "legs": "Legs", "core": "Core",
           "cardio": "Cardio", "fullBody": "Full Body"}
@@ -108,7 +118,7 @@ def exercise_page(d, x, by_region, used_in):
       <div class="container ex-wrap">
         <nav class="crumbs" aria-label="Breadcrumb"><a href="../../">Home</a> › <a href="../">Exercises</a> › <a href="../#{x["primaryRegion"]}">{region}</a></nav>
         <header class="ex-head">
-          <div class="ex-art card"><img src="../img/{i}.png" alt="{e(n)}, drawn in the Gym Twins style" width="256" height="256"></div>
+          <div class="ex-art card"><img src="../img/{i}.webp" alt="{e(n)}, drawn in the Gym Twins style" width="256" height="256"></div>
           <div>
             <span class="section-kicker">{region} · {e(gear)}</span>
             <h1>How to do {article(n)} {e(n.lower())}</h1>
@@ -119,10 +129,10 @@ def exercise_page(d, x, by_region, used_in):
         <section class="ex-block card"><h2>Step by step</h2><ol class="ex-steps">{"".join(f"<li>{e(s)}</li>" for s in g["steps"])}</ol></section>
         <section class="ex-block card"><h2>Form tips</h2><ul class="ex-tips">{"".join(f"<li>{e(s)}</li>" for s in g["tips"])}</ul></section>
         <section class="ex-block card"><h2>Muscles worked</h2><dl class="ex-muscles">{muscles}</dl></section>
-        <section class="ex-block card"><h2>Equipment</h2><p>{e(equipment_text(d, i))}</p></section>
+        <section class="ex-block card"><h2>Equipment</h2><p>{e(equipment_text(d, i))}</p>{one_rm_line(x, "en", 2)}</section>
         {plans}
-        <aside class="ex-cta card"><div><h2>Log your {e(n.lower())} in Gym Twins</h2><p>Track sets, reps and weight, keep a daily gym streak, and watch your pixel twin grow. This guide is in the app too, and works offline.</p></div>{store_badge(2)}</aside>
-        <section class="ex-related"><h2>More {region.lower()} exercises</h2><ul class="ex-grid">{"".join(tile(f"../{y['id']}/", f"../img/{y['id']}.png", y["name"]) for y in related)}</ul></section>
+        <aside class="ex-cta card"><div><h2>Log your {e(n.lower())} in Gym Twins</h2><p>Track sets, reps and weight, keep a daily gym streak, and watch your pixel twin grow. This guide is in the app too, and works offline.</p></div>{store_badge(2, "en", "ex")}</aside>
+        <section class="ex-related"><h2>More {region.lower()} exercises</h2><ul class="ex-grid">{"".join(tile(f"../{y['id']}/", f"../img/{y['id']}.webp", y["name"]) for y in related)}</ul></section>
         {NOTE}
       </div>
     </article>
@@ -134,7 +144,7 @@ def exercises_hub(d, by_region):
     n = len(d["catalog"])
     secs = "".join(
         f'<section class="ex-related" id="{r}"><h2>{REGION[r]} exercises</h2><ul class="ex-grid">'
-        + "".join(tile(f"{y['id']}/", f"img/{y['id']}.png", y["name"]) for y in by_region[r]) + "</ul></section>"
+        + "".join(tile(f"{y['id']}/", f"img/{y['id']}.webp", y["name"]) for y in by_region[r]) + "</ul></section>"
         for r in REGION if r in by_region)
     jump = " · ".join(f'<a href="#{r}">{REGION[r]}</a>' for r in REGION if r in by_region)
     ld = [{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Exercise library", "url": f"{SITE}exercises/",
@@ -144,7 +154,7 @@ def exercises_hub(d, by_region):
       <p>{n} gym and home exercises, each with a step-by-step form guide, form tips and the muscles it works.</p>
       <p class="ex-jump">{jump}</p></div></section>
     <div class="container ex-wrap">{secs}
-      <aside class="ex-cta card"><div><h2>Put them in a plan</h2><p>See the <a href="../programs/">workout plans</a> built from these exercises, or log any of them in Gym Twins and keep your gym streak going.</p></div>{store_badge(1)}</aside>
+      <aside class="ex-cta card"><div><h2>Put them in a plan</h2><p>See the <a href="../programs/">workout plans</a> built from these exercises, or log any of them in Gym Twins and keep your gym streak going.</p></div>{store_badge(1, "en", "hub-ex")}</aside>
       {NOTE}
     </div>
 '''
@@ -177,7 +187,7 @@ def program_page(d, t, names):
         for x in day["exercises"]:
             i = x["exerciseId"]
             swap = ", ".join(f'<a href="../../exercises/{a}/">{e(names[a])}</a>' for a in x["alternates"])
-            items.append(f'''<li class="pl-ex"><img src="../../exercises/img/{i}.png" alt="" width="64" height="64" loading="lazy">
+            items.append(f'''<li class="pl-ex"><img src="../../exercises/img/{i}.webp" alt="" width="64" height="64" loading="lazy">
               <div><a class="pl-name" href="../../exercises/{i}/">{e(names[i])}</a>
               <span class="pl-dose">{x["sets"]} sets × {x["repsLow"]}-{x["repsHigh"]} reps · rest {rest(x["restSeconds"])}</span>
               {f'<span class="pl-swap">Swap: {swap}</span>' if swap else ""}</div></li>''')
@@ -198,7 +208,7 @@ def program_page(d, t, names):
         </header>
         {"".join(rows)}
         <section class="ex-block card"><h2>Equipment</h2><p>{e(gear_html)} Each exercise lists a swap if your gym doesn't have the main one.</p></section>
-        <aside class="ex-cta card"><div><h2>Run this plan in Gym Twins</h2><p>{e(n)} is built into the app. Pick your training days, start a day as a live workout with a rest timer, and keep your gym streak going.</p></div>{store_badge(2)}</aside>
+        <aside class="ex-cta card"><div><h2>Run this plan in Gym Twins</h2><p>{e(n)} is built into the app. Pick your training days, start a day as a live workout with a rest timer, and keep your gym streak going.</p></div>{store_badge(2, "en", "program")}</aside>
         {NOTE}
       </div>
     </article>
@@ -216,7 +226,7 @@ def programs_hub(d):
       <p>{len(d["templates"])} free workout plans with sets, reps and rest times: full body, dumbbell only, bodyweight, push pull legs and more.</p></div></section>
     <div class="container ex-wrap">
       <ul class="pl-grid">{cards}</ul>
-      <aside class="ex-cta card"><div><h2>Every plan is in the app</h2><p>Gym Twins fits each plan to the equipment your gym has, and turns your training days into a daily streak.</p></div>{store_badge(1)}</aside>
+      <aside class="ex-cta card"><div><h2>Every plan is in the app</h2><p>Gym Twins fits each plan to the equipment your gym has, and turns your training days into a daily streak.</p></div>{store_badge(1, "en", "hub-pl")}</aside>
       {NOTE}
     </div>
 '''
@@ -242,7 +252,10 @@ def generate(app, root):
     (root / "exercises" / "img").mkdir(parents=True)
     for x in d["catalog"]:
         i = x["id"]
-        shutil.copyfile(d["res"] / "ExerciseArt.xcassets" / f"exercise_{i}.imageset" / f"exercise_{i}.png", root / "exercises" / "img" / f"{i}.png")
+        png = root / "exercises" / "img" / f"{i}.png"
+        shutil.copyfile(d["res"] / "ExerciseArt.xcassets" / f"exercise_{i}.imageset" / f"exercise_{i}.png", png)
+        from PIL import Image  # only the build needs Pillow; CI's checks import this module without it
+        Image.open(png).save(png.with_suffix(".webp"), "WEBP", lossless=True, method=6)  # pages show the WebP; og:image stays PNG
         (root / "exercises" / i).mkdir()
         (root / "exercises" / i / "index.html").write_text(exercise_page(d, x, by_region, used_in), encoding="utf-8")
     (root / "exercises" / "index.html").write_text(exercises_hub(d, by_region), encoding="utf-8")
@@ -334,7 +347,7 @@ def generate_lang(app, root, lang):
                 if tp not in used_in.setdefault(x["exerciseId"], []):
                     used_in[x["exerciseId"]].append(tp)
     tname = lambda tp: o["templates"][tp["id"]]["name"]
-    img = lambda i: f"/exercises/img/{i}.png"
+    img = lambda i: f"/exercises/img/{i}.webp"
 
     def equipment_text(ex_id):
         opts = d["needs"].get(ex_id, [])
@@ -399,9 +412,9 @@ def generate_lang(app, root, lang):
         <section class="ex-block card"><h2>{e(t("ex.steps"))}</h2><ol class="ex-steps">{"".join(f"<li>{e(s)}</li>" for s in steps)}</ol></section>
         <section class="ex-block card"><h2>{e(t("ex.tips"))}</h2><ul class="ex-tips">{"".join(f"<li>{e(s)}</li>" for s in gl["tips"])}</ul></section>
         <section class="ex-block card"><h2>{e(t("ex.muscles"))}</h2><dl class="ex-muscles">{muscles}</dl></section>
-        <section class="ex-block card"><h2>{e(t("ex.equipment"))}</h2><p>{e(equipment_text(i))}</p></section>
+        <section class="ex-block card"><h2>{e(t("ex.equipment"))}</h2><p>{e(equipment_text(i))}</p>{one_rm_line(x, lang, 2)}</section>
         {plans}
-        <aside class="ex-cta card"><div><h2>{e(t("ex.cta.title", name=n))}</h2><p>{e(t("ex.cta.body"))}</p></div>{store_badge(2, lang)}</aside>
+        <aside class="ex-cta card"><div><h2>{e(t("ex.cta.title", name=n))}</h2><p>{e(t("ex.cta.body"))}</p></div>{store_badge(2, lang, "ex")}</aside>
         <section class="ex-related"><h2>{e(t("ex.more", region=mid(region[r])))}</h2><ul class="ex-grid">{"".join(tile(f"exercises/{y['id']}/", y["id"], names[y["id"]]) for y in related)}</ul></section>
         {note}
       </div>
@@ -427,7 +440,7 @@ def generate_lang(app, root, lang):
       <p>{e(t("ex.hub.lead", n=count))}</p>
       <p class="ex-jump">{jump}</p></div></section>
     <div class="container ex-wrap">{secs}
-      <aside class="ex-cta card"><div><h2>{e(t("ex.hub.cta.title"))}</h2><p>{i18n.localize_links(t("ex.hub.cta.body"), "exercises/", lang)}</p></div>{store_badge(1, lang)}</aside>
+      <aside class="ex-cta card"><div><h2>{e(t("ex.hub.cta.title"))}</h2><p>{i18n.localize_links(t("ex.hub.cta.body"), "exercises/", lang)}</p></div>{store_badge(1, lang, "hub-ex")}</aside>
       {note}
     </div>
 '''
@@ -484,7 +497,7 @@ def generate_lang(app, root, lang):
         </header>
         {"".join(rows)}
         <section class="ex-block card"><h2>{e(t("ex.equipment"))}</h2><p>{e(gear_html)} {e(t("pl.swapNote"))}</p></section>
-        <aside class="ex-cta card"><div><h2>{e(t("pl.cta.title"))}</h2><p>{e(t("pl.cta.body", name=n))}</p></div>{store_badge(2, lang)}</aside>
+        <aside class="ex-cta card"><div><h2>{e(t("pl.cta.title"))}</h2><p>{e(t("pl.cta.body", name=n))}</p></div>{store_badge(2, lang, "program")}</aside>
         {note}
       </div>
     </article>
@@ -503,7 +516,7 @@ def generate_lang(app, root, lang):
       <p>{e(t("pl.hub.lead", n=len(d["templates"])))}</p></div></section>
     <div class="container ex-wrap">
       <ul class="pl-grid">{cards}</ul>
-      <aside class="ex-cta card"><div><h2>{e(t("pl.hub.cta.title"))}</h2><p>{e(t("pl.hub.cta.body"))}</p></div>{store_badge(1, lang)}</aside>
+      <aside class="ex-cta card"><div><h2>{e(t("pl.hub.cta.title"))}</h2><p>{e(t("pl.hub.cta.body"))}</p></div>{store_badge(1, lang, "hub-pl")}</aside>
       {note}
     </div>
 '''

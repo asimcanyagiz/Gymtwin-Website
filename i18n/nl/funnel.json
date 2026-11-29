@@ -1,0 +1,21 @@
+{
+  "html.c5cd918215e1": "Gratis tools",
+  "html.d3228b3294a9": "Plan je training, ook zonder de app",
+  "html.a3210d332c15": "<a class=\"tool-card card\" href=\"body-fat-calculator/\"><strong>Vetpercentage berekenen</strong><span>Met een meetlint of uit lengte en gewicht, samen met je BMI.</span></a>",
+  "html.a3baa27aa715": "<a class=\"tool-card card\" href=\"calorie-calculator/\"><strong>Calorie- en macrocalculator</strong><span>Dagelijkse calorieën, eiwitten, koolhydraten en vetten voor je trainingsdagen en je doel.</span></a>",
+  "html.95369fc49c86": "<a class=\"tool-card card\" href=\"one-rep-max-calculator/\"><strong>One-rep-max-calculator</strong><span>Je geschatte maximum en trainingsgewichten van 55% tot 100%.</span></a>",
+  "html.805c9c1d14b7": "<a class=\"tool-card card\" href=\"exercises/\"><strong>Oefeningenbibliotheek</strong><span>96 oefeningen met stap-voor-stap-uitleg en de spieren die ze trainen.</span></a>",
+  "html.46c40a25be7b": "<a class=\"tool-card card\" href=\"programs/\"><strong>Trainingsschema's</strong><span>8 gratis schema's met sets, herhalingen en rusttijden.</span></a>",
+  "html.d53419191da7": "<a class=\"tool-card card\" href=\"guides/\"><strong>Sportgidsen</strong><span>Consequent blijven, gemiste dagen, rustdagen en een sportapp kiezen.</span></a>",
+  "badge.download": "Downloaden",
+  "badge.qrAlt": "QR-code: scan met de camera van je iPhone om Gym Twins in de App Store te halen",
+  "hub.guides.toolsTitle": "Gratis calculators",
+  "hub.guides.toolsText": "Zet er cijfers op: de <a href=\"../body-fat-calculator/\">vetpercentage-calculator</a>, de <a href=\"../calorie-calculator/\">calorie- en macrocalculator</a> en de <a href=\"../one-rep-max-calculator/\">one-rep-max-calculator</a>.",
+  "ui.calc.bridge.bodyfat.body": "Als je Gym Twins instelt, vraagt de app naar je vetpercentage. “Bereken voor mij” gebruikt dezelfde methode met lengte en gewicht als deze pagina.",
+  "ui.calc.bridge.bodyfat.title": "Je vetpercentage in Gym Twins",
+  "ui.calc.bridge.calories.body": "De tab Eten in Gym Twins bepaalt je dagelijkse caloriedoel met dezelfde formule, uit je profiel en de trainingsdagen in je schema, met doelen voor eiwitten, koolhydraten en vetten ernaast.",
+  "ui.calc.bridge.calories.title": "Volg dit doel in Gym Twins",
+  "ui.calc.bridge.onerm.body": "In Gym Twins log je het gewicht en de herhalingen van elke set, en een schemadag begint bij de sets die je de vorige keer hebt gelogd.",
+  "ui.calc.bridge.onerm.title": "Verbeter je laatste sets in Gym Twins",
+  "ui.ex.oneRm": "Hoe zwaar moet je gaan? <a href=\"{href}\">Schat je one-rep max</a> op basis van een recente set."
+}

@@ -112,6 +112,25 @@ def build_faq_jsonld(path=None):
     return len(pairs)
 
 
+def build_llms_txt():
+    """llms.txt (llmstxt.org): a plain map of the site for AI assistants and their crawlers, English pages only."""
+    import guides, articles, calculators
+    lines = ["# Gym Twins", "",
+             "> Gym Twins is an iPhone gym streak tracker and workout log with a pixel-art twin that grows when you train. "
+             "This site has free gym calculators, an exercise library with form guides, free workout plans and practical "
+             "gym guides, in English and in German, French, Japanese, Korean, Portuguese (Brazil), Spanish, Italian and Dutch "
+             "(see the hreflang links of each page).", "",
+             "## Calculators"]
+    lines += [f"- [{c['name']}]({SITE}{c['slug']}/): {c['desc']}" for c in calculators.CALCS]
+    lines += ["", "## Exercises and plans", f"- [Exercise library]({SITE}exercises/): step-by-step form guides, muscles worked and equipment",
+              f"- [Workout plans]({SITE}programs/): free plans with sets, reps and rest times", "", "## Guides"]
+    lines += [f"- [{p['h1']}]({SITE}{p['slug']}/): {p['desc']}" for p in guides.PAGES + articles.ARTICLES]
+    lines += ["", "## The app", f"- [Home]({SITE}): what Gym Twins does", f"- [Support and FAQ]({SITE}contact.html)",
+              f"- [Privacy Policy]({SITE}privacy.html)", f"- [Terms of Use]({SITE}terms.html)", ""]
+    (ROOT / "llms.txt").write_text("\n".join(lines), encoding="utf-8")
+    return len(lines)
+
+
 def register_routes(app, langs):
     """Every page's path in every language, before any page is written (links and hreflang need all of them)."""
     import i18n, guides, articles, calculators, exercises
@@ -159,6 +178,7 @@ def main():
         build_faq_jsonld(static_i18n.localize(ROOT, "contact.html", lang))
         print(f"{lang}: {n + 2} pages")
     print(f"sitemap: {build_sitemap()} urls")
+    print(f"llms.txt: {build_llms_txt()} lines")
 
 
 if __name__ == "__main__":

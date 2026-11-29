@@ -4,7 +4,7 @@ English pages keep their relative links (depth = folders below the root); pages 
 built from the route map in tools/i18n.py. Chrome text comes from the ui.* keys of i18n/<lang>/ui.json.
 """
 import html, json, pathlib, struct
-import i18n
+import i18n, config
 
 e = html.escape
 SITE = "https://gymtwins.com/"
@@ -103,7 +103,7 @@ def head(title, desc, canon, depth, ld=None, og_type="article", image="Assets/og
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800;900&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="{up}css/style.css">{lds}
+    <link rel="stylesheet" href="{up}css/style.css">{config.head_tags()}{lds}
 </head>
 '''
 
@@ -165,9 +165,12 @@ def footer(depth, lang="en", page=None, strings=("badge.",)):
 '''
 
 
-def store_badge(depth, lang="en"):
+def store_badge(depth, lang="en", ct=None):
+    """The download badge. ct is the App Store campaign name of the page (page type and language); main.js adds it to
+    the store link once the app is live (tools/config.py)."""
     up = "../" * depth if lang == "en" else "/"
-    return (f'<a class="store-badge" data-store-badge><img src="{up}Assets/icon.png" alt="" class="store-badge__icon" width="40" height="40">'
+    ct_attr = f' data-ct="{ct}"' if ct else ""  # main.js adds the language
+    return (f'<a class="store-badge" data-store-badge{ct_attr}><img src="{up}Assets/icon.png" alt="" class="store-badge__icon" width="40" height="40">'
             f'<span class="store-badge__text"><small>{ui(lang, "ui.comingSoon", "Coming soon")}</small><strong>{ui(lang, "ui.onAppStore", "on the App Store")}</strong></span></a>')
 
 

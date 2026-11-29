@@ -14,10 +14,10 @@ def twin(sheet, label, lang):
     return TWIN.format(label=e(label), sheet=sheet, frames=frames(sheet), up="../" if lang == "en" else "/")
 
 
-def cta(lang, depth=1):
+def cta(lang, depth=1, ct="guide"):
     return (f'<aside class="ex-cta card"><div><h2>{ui(lang, "ui.cta.title", "Try it in Gym Twins")}</h2><p>'
             f'{ui(lang, "ui.cta.body", "Plan your gym days, keep the streak and watch your pixel twin grow, from Beginner to Beast Mode.")}'
-            f'</p></div>{store_badge(depth, lang)}</aside>')
+            f'</p></div>{store_badge(depth, lang, ct)}</aside>')
 
 
 def faq_ld(faq):

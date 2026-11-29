@@ -1,0 +1,21 @@
+{
+  "html.c5cd918215e1": "Ferramentas gratuitas",
+  "html.d3228b3294a9": "Planeje seu treino, mesmo sem o app",
+  "html.a3210d332c15": "<a class=\"tool-card card\" href=\"body-fat-calculator/\"><strong>Calculadora de gordura corporal</strong><span>Com fita métrica ou com altura e peso, junto com seu IMC.</span></a>",
+  "html.a3baa27aa715": "<a class=\"tool-card card\" href=\"calorie-calculator/\"><strong>Calculadora de calorias e macros</strong><span>Calorias, proteínas, carboidratos e gorduras por dia para seus dias de treino e seu objetivo.</span></a>",
+  "html.95369fc49c86": "<a class=\"tool-card card\" href=\"one-rep-max-calculator/\"><strong>Calculadora de 1RM</strong><span>Seu máximo estimado e as cargas de treino de 55% a 100%.</span></a>",
+  "html.805c9c1d14b7": "<a class=\"tool-card card\" href=\"exercises/\"><strong>Biblioteca de exercícios</strong><span>96 exercícios com guias de execução passo a passo e os músculos trabalhados.</span></a>",
+  "html.46c40a25be7b": "<a class=\"tool-card card\" href=\"programs/\"><strong>Planos de treino</strong><span>8 planos gratuitos com séries, repetições e tempos de descanso.</span></a>",
+  "html.d53419191da7": "<a class=\"tool-card card\" href=\"guides/\"><strong>Guias de academia</strong><span>Manter a constância, dias perdidos, dias de descanso e como escolher um app de treino.</span></a>",
+  "badge.download": "Baixar",
+  "badge.qrAlt": "QR code: escaneie com a câmera do iPhone para baixar o Gym Twins na App Store",
+  "hub.guides.toolsTitle": "Calculadoras gratuitas",
+  "hub.guides.toolsText": "Coloque números nisso: a <a href=\"../body-fat-calculator/\">calculadora de gordura corporal</a>, a <a href=\"../calorie-calculator/\">calculadora de calorias e macros</a> e a <a href=\"../one-rep-max-calculator/\">calculadora de 1RM</a>.",
+  "ui.calc.bridge.bodyfat.body": "Quando você configura o Gym Twins, ele pergunta sobre a sua gordura corporal. “Calcular para mim” usa o mesmo método de altura e peso desta página.",
+  "ui.calc.bridge.bodyfat.title": "Sua gordura corporal no Gym Twins",
+  "ui.calc.bridge.calories.body": "A aba Comida do Gym Twins define sua meta diária de calorias com esta mesma fórmula, a partir do seu perfil e dos dias de treino do seu plano, com metas de proteínas, carboidratos e gorduras ao lado.",
+  "ui.calc.bridge.calories.title": "Acompanhe essa meta no Gym Twins",
+  "ui.calc.bridge.onerm.body": "No Gym Twins você registra o peso e as repetições de cada série, e um dia do programa começa a partir das séries que você registrou da última vez.",
+  "ui.calc.bridge.onerm.title": "Supere suas últimas séries no Gym Twins",
+  "ui.ex.oneRm": "Quanto de carga usar? <a href=\"{href}\">Estime seu 1RM</a> a partir de uma série recente."
+}

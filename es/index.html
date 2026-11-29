@@ -104,7 +104,7 @@
                 </p>
                 <div class="hero-cta">
                     <!-- Store badge placeholder: js/main.js turns it into Apple's badge once APP_STORE_URL is set -->
-                    <a class="store-badge" data-store-badge>
+                    <a class="store-badge" data-store-badge data-ct="home-hero">
                         <img src="/Assets/icon.png" alt="" class="store-badge__icon" width="40" height="40"> <span class="store-badge__text"><small>Próximamente</small><strong>en el App Store</strong></span>
                     </a>
                     <span class="hero-note">Para iPhone · Suscripción</span>
@@ -407,6 +407,24 @@
         </div>
     </section>
 
+    <!-- ============================= FREE TOOLS ============================= -->
+    <section class="section" id="tools">
+        <div class="container">
+            <header class="section-head">
+                <span class="section-kicker">Herramientas gratuitas</span>
+                <h2 class="section-title">Planifica tu entrenamiento, incluso sin la app</h2>
+            </header>
+            <ul class="tools-grid">
+                <li><a class="tool-card card" href="/es/calculadora-grasa-corporal/"><strong>Calculadora de grasa corporal</strong><span>Con cinta métrica o con altura y peso, junto con tu IMC.</span></a></li>
+                <li><a class="tool-card card" href="/es/calculadora-calorias/"><strong>Calculadora de calorías y macros</strong><span>Calorías, proteínas, hidratos y grasas al día para tus días de entrenamiento y tu objetivo.</span></a></li>
+                <li><a class="tool-card card" href="/es/calculadora-1rm/"><strong>Calculadora de 1RM</strong><span>Tu máximo estimado y los pesos de entrenamiento del 55 % al 100 %.</span></a></li>
+                <li><a class="tool-card card" href="/es/ejercicios/"><strong>Biblioteca de ejercicios</strong><span>96 ejercicios con guías de técnica paso a paso y los músculos que trabajan.</span></a></li>
+                <li><a class="tool-card card" href="/es/programas/"><strong>Rutinas de entrenamiento</strong><span>8 rutinas gratuitas con series, repeticiones y tiempos de descanso.</span></a></li>
+                <li><a class="tool-card card" href="/es/guias/"><strong>Guías de gimnasio</strong><span>Mantener la constancia, días perdidos, días de descanso y cómo elegir una app de gimnasio.</span></a></li>
+            </ul>
+        </div>
+    </section>
+
     <!-- ============================= PRIVACY BAND ============================= -->
     <section class="section" id="privacy" aria-labelledby="privacyTitle">
         <div class="container">
@@ -430,7 +448,7 @@
                  style="background-image: url('/Assets/sprites/twin-lv5-idle.png'); --frames: 6;"></div>
             <h2>Tu gemelo te está esperando.</h2>
             <p>Gym Twins llegará pronto al App Store para iPhone.</p>
-            <a class="store-badge" data-store-badge>
+            <a class="store-badge" data-store-badge data-ct="home-final">
                 <img src="/Assets/icon.png" alt="" class="store-badge__icon" width="40" height="40"> <span class="store-badge__text"><small>Próximamente</small><strong>en el App Store</strong></span>
             </a>
             <p class="fine-print">Gym Twins es una suscripción de renovación automática: semanal con 3 días de prueba gratis, o anual, y puede haber un plan mensual en la app. Los precios se muestran en la app antes de comprar. Spot, Comida y los programas con IA son para mayores de 18 años. Consulta los <a href="/terms.html">Términos de uso (inglés)</a> y la <a href="/privacy.html">Política de privacidad (inglés)</a>.</p>
@@ -470,7 +488,7 @@
     </footer>
 
     <!-- Scripts -->
-    <script id="gt-i18n" type="application/json">{"badge.aria": "Descarga Gym Twins en el App Store", "badge.alt": "Descargar en el App Store", "demo.levels": ["Principiante", "Primer pump", "Constante a tope", "Modo Hierro", "Modo bestia"], "demo.ariaTwin": "Tu gemelo en el nivel {level}, {name}", "demo.ariaTwinTired": "Tu gemelo en el nivel {level}, {name}, con aspecto cansado", "demo.level": "Nv {level} · {name}", "demo.streakAria.one": "Racha: {n} día", "demo.streakAria.other": "Racha: {n} días", "demo.tired.one": "💤 Cansado · queda {n} día", "demo.tired.other": "💤 Cansado · quedan {n} días", "demo.maxLevel": "Nivel máximo", "demo.next": "Siguiente: {name}", "demo.today": "Hoy: {day} · {kind}", "demo.gymDay": "día de gimnasio", "demo.restDay": "día de descanso", "demo.noShrink": "Tres días sin entrenar. Tu gemelo ya es Principiante, así que no puede bajar más.", "demo.shrank": "Tres días sin entrenar. Tu gemelo bajó al nivel {level}, {name}.", "demo.recovered": "Entrenamiento anotado. Tu gemelo se recuperó y mantuvo su nivel. Racha: {n}.", "demo.logged": "Entrenamiento anotado. Suma XP y tu racha es de {n}.", "demo.recoveredEvolved": "¡Recuperado y evolucionado! Tu gemelo ya es nivel {level}, {name}.", "demo.evolved": "Evolución. Tu gemelo ya es nivel {level}, {name}.", "demo.checkedIn": "Check-in de descanso hecho. Racha: {n}.", "demo.checkedInTired": "Check-in de descanso hecho. Racha: {n}. Sigue cansado: solo un entrenamiento lo recupera.", "demo.missedAgain.one": "Otro día sin entrenar. Anota un entrenamiento en {n} día o tu gemelo bajará de nivel.", "demo.missedAgain.other": "Otro día sin entrenar. Anota un entrenamiento en {n} días o tu gemelo bajará de nivel.", "demo.broken": "Racha rota. Tu gemelo está cansado. Un entrenamiento en los próximos 3 días lo recupera.", "demo.nothing": "Aún no hay nada que perder. Empieza una racha con tu próximo entrenamiento o check-in."}</script>
+    <script id="gt-i18n" type="application/json">{"badge.download": "Descargar", "badge.qrAlt": "Código QR: escanéalo con la cámara de tu iPhone para conseguir Gym Twins en la App Store", "badge.aria": "Descarga Gym Twins en el App Store", "badge.alt": "Descargar en el App Store", "demo.levels": ["Principiante", "Primer pump", "Constante a tope", "Modo Hierro", "Modo bestia"], "demo.ariaTwin": "Tu gemelo en el nivel {level}, {name}", "demo.ariaTwinTired": "Tu gemelo en el nivel {level}, {name}, con aspecto cansado", "demo.level": "Nv {level} · {name}", "demo.streakAria.one": "Racha: {n} día", "demo.streakAria.other": "Racha: {n} días", "demo.tired.one": "💤 Cansado · queda {n} día", "demo.tired.other": "💤 Cansado · quedan {n} días", "demo.maxLevel": "Nivel máximo", "demo.next": "Siguiente: {name}", "demo.today": "Hoy: {day} · {kind}", "demo.gymDay": "día de gimnasio", "demo.restDay": "día de descanso", "demo.noShrink": "Tres días sin entrenar. Tu gemelo ya es Principiante, así que no puede bajar más.", "demo.shrank": "Tres días sin entrenar. Tu gemelo bajó al nivel {level}, {name}.", "demo.recovered": "Entrenamiento anotado. Tu gemelo se recuperó y mantuvo su nivel. Racha: {n}.", "demo.logged": "Entrenamiento anotado. Suma XP y tu racha es de {n}.", "demo.recoveredEvolved": "¡Recuperado y evolucionado! Tu gemelo ya es nivel {level}, {name}.", "demo.evolved": "Evolución. Tu gemelo ya es nivel {level}, {name}.", "demo.checkedIn": "Check-in de descanso hecho. Racha: {n}.", "demo.checkedInTired": "Check-in de descanso hecho. Racha: {n}. Sigue cansado: solo un entrenamiento lo recupera.", "demo.missedAgain.one": "Otro día sin entrenar. Anota un entrenamiento en {n} día o tu gemelo bajará de nivel.", "demo.missedAgain.other": "Otro día sin entrenar. Anota un entrenamiento en {n} días o tu gemelo bajará de nivel.", "demo.broken": "Racha rota. Tu gemelo está cansado. Un entrenamiento en los próximos 3 días lo recupera.", "demo.nothing": "Aún no hay nada que perder. Empieza una racha con tu próximo entrenamiento o check-in."}</script>
     <script src="/js/main.js"></script>
 </body>
 </html>

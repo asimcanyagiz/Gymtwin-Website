@@ -1,0 +1,36 @@
+# Gym Twins
+
+> Gym Twins is an iPhone gym streak tracker and workout log with a pixel-art twin that grows when you train. This site has free gym calculators, an exercise library with form guides, free workout plans and practical gym guides, in English and in German, French, Japanese, Korean, Portuguese (Brazil), Spanish, Italian and Dutch (see the hreflang links of each page).
+
+## Calculators
+- [Body fat calculator](https://gymtwins.com/body-fat-calculator/): Free body fat calculator with two methods: the US Navy tape measure method and a height-and-weight estimate. Also shows your BMI and what the numbers mean.
+- [Calorie and macro calculator](https://gymtwins.com/calorie-calculator/): Work out your daily calories and your protein, carbs and fat from your training days and goal, with the Mifflin-St Jeor formula the Gym Twins app also uses.
+- [One-rep max calculator](https://gymtwins.com/one-rep-max-calculator/): Estimate your one-rep max from a set of 1 to 12 reps with the Epley and Brzycki formulas, and get training weights from 55% to 100%.
+
+## Exercises and plans
+- [Exercise library](https://gymtwins.com/exercises/): step-by-step form guides, muscles worked and equipment
+- [Workout plans](https://gymtwins.com/programs/): free plans with sets, reps and rest times
+
+## Guides
+- [A workout streak tracker that doesn't punish rest days](https://gymtwins.com/workout-streak-tracker/): Gym Twins is a workout streak tracker for iPhone where planned rest days keep your streak. Log gym days, check in on rest days, and grow a pixel twin.
+- [How to stay consistent at the gym](https://gymtwins.com/gym-consistency/): How to stay consistent at the gym: set a weekly plan you can keep, make rest days count, use a 10-minute minimum, and bounce back fast after a missed day.
+- [Do rest days break your workout streak?](https://gymtwins.com/rest-day-streak/): Do rest days break your workout streak? Not in Gym Twins: planned rest days keep it with a quick check-in. How rest days, missed days and the 3 AM day end work.
+- [A simple workout log for iPhone](https://gymtwins.com/workout-log-app/): Gym Twins is a simple workout log for iPhone: log sets, reps and weight with a rest timer, or log a whole session in about 10 seconds. Keep a gym streak.
+- [How to try a workout app without a surprise charge](https://gymtwins.com/workout-app-free-trial/): How App Store free trials for workout apps work, when the charge comes and how to cancel in time. Plus how Gym Twins reminds you before a trial ends.
+- [What happens to your workout progress when a subscription ends?](https://gymtwins.com/workout-progress-after-subscription/): Before you pay for a gym app, check what happens to your history, streak and progress if the subscription ends. Here's what to look for and how Gym Twins does it.
+- [Missed a workout day? How to get back on your plan](https://gymtwins.com/missed-workout-day/): Missed a workout day? Don't double up and don't restart the week. How to slide your plan, keep the habit, and why your app shouldn't throw the workout away.
+- [Lost your workout log? How to keep your gym data safe](https://gymtwins.com/workout-log-backup/): Workout logs get lost to failed syncs, crashes mid-session and new phones. How to protect your training history, and how Gym Twins saves every workout.
+- [A workout plan that fits the equipment at your gym](https://gymtwins.com/workout-plan-for-your-gym-equipment/): Your plan calls for a machine your gym doesn't have? How to swap exercises without losing the point of the workout, and how Gym Twins fits plans to your gym.
+- [Random workouts or a structured program?](https://gymtwins.com/structured-workout-program/): A workout generator that shuffles exercises every session makes progress hard to see. Why a structured program works better, and how Gym Twins programs work.
+- [A simple gym app for beginners](https://gymtwins.com/gym-app-for-beginners/): Many gym apps overwhelm beginners with too much at once. What a beginner actually needs from a workout app, and how Gym Twins keeps the first weeks simple.
+- [A workout tracker with no sign-up](https://gymtwins.com/workout-tracker-no-account/): Don't want to make another account just to log a workout? What a no-sign-up workout tracker gives up, and how Gym Twins works with no sign-up at all.
+- [Why gym apps on Apple Watch fall out of sync](https://gymtwins.com/apple-watch-gym-app-sync/): Sets logged on the watch that never reach the phone, timers that stop, workouts that vanish. Why gym apps on Apple Watch fall out of sync, and what helps.
+- [How to switch between kg and lb without scrambling your workout history](https://gymtwins.com/workout-app-kg-lbs/): Why switching a workout app from kg to lb can scramble old sets, how to log in a gym that mixes kg and lb equipment, and how Gym Twins handles units.
+- [A rest timer between sets that keeps running when your phone locks](https://gymtwins.com/gym-rest-timer/): Why gym rest timers stop when the screen locks, how long to rest between sets, and how the Gym Twins rest timer runs on the Lock Screen and Dynamic Island.
+- [Why workout apps fill up with ads and upsells, and what to check before you pay](https://gymtwins.com/workout-app-no-ads/): Why workout apps fill up with ads, upgrade pop-ups and extra tiers, what to check before you pay, and how Gym Twins keeps to one subscription and no ads.
+
+## The app
+- [Home](https://gymtwins.com/): what Gym Twins does
+- [Support and FAQ](https://gymtwins.com/contact.html)
+- [Privacy Policy](https://gymtwins.com/privacy.html)
+- [Terms of Use](https://gymtwins.com/terms.html)

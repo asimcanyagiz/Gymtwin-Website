@@ -104,7 +104,7 @@
                 </p>
                 <div class="hero-cta">
                     <!-- Store badge placeholder: js/main.js turns it into Apple's badge once APP_STORE_URL is set -->
-                    <a class="store-badge" data-store-badge>
+                    <a class="store-badge" data-store-badge data-ct="home-hero">
                         <img src="/Assets/icon.png" alt="" class="store-badge__icon" width="40" height="40"> <span class="store-badge__text"><small>Bald verfügbar</small><strong>im App Store</strong></span>
                     </a>
                     <span class="hero-note">Für iPhone · Abo</span>
@@ -407,6 +407,24 @@
         </div>
     </section>
 
+    <!-- ============================= FREE TOOLS ============================= -->
+    <section class="section" id="tools">
+        <div class="container">
+            <header class="section-head">
+                <span class="section-kicker">Kostenlose Tools</span>
+                <h2 class="section-title">Plane dein Training, auch ohne die App</h2>
+            </header>
+            <ul class="tools-grid">
+                <li><a class="tool-card card" href="/de/koerperfett-rechner/"><strong>Körperfettrechner</strong><span>Mit Maßband oder aus Größe und Gewicht, samt BMI.</span></a></li>
+                <li><a class="tool-card card" href="/de/kalorienrechner/"><strong>Kalorien- und Makrorechner</strong><span>Tägliche Kalorien, Eiweiß, Kohlenhydrate und Fett für deine Trainingstage und dein Ziel.</span></a></li>
+                <li><a class="tool-card card" href="/de/1rm-rechner/"><strong>Einwiederholungsmaximum-Rechner</strong><span>Dein geschätztes Maximum und Trainingsgewichte von 55 % bis 100 %.</span></a></li>
+                <li><a class="tool-card card" href="/de/uebungen/"><strong>Übungsbibliothek</strong><span>96 Übungen mit Schritt-für-Schritt-Anleitungen und den beanspruchten Muskeln.</span></a></li>
+                <li><a class="tool-card card" href="/de/trainingsplaene/"><strong>Trainingspläne</strong><span>8 kostenlose Pläne mit Sätzen, Wiederholungen und Pausenzeiten.</span></a></li>
+                <li><a class="tool-card card" href="/de/ratgeber/"><strong>Gym-Ratgeber</strong><span>Dranbleiben, verpasste Tage, Ruhetage und die Wahl einer Gym-App.</span></a></li>
+            </ul>
+        </div>
+    </section>
+
     <!-- ============================= PRIVACY BAND ============================= -->
     <section class="section" id="privacy" aria-labelledby="privacyTitle">
         <div class="container">
@@ -430,7 +448,7 @@
                  style="background-image: url('/Assets/sprites/twin-lv5-idle.png'); --frames: 6;"></div>
             <h2>Dein Zwilling wartet.</h2>
             <p>Gym Twins kommt bald in den App Store für iPhone.</p>
-            <a class="store-badge" data-store-badge>
+            <a class="store-badge" data-store-badge data-ct="home-final">
                 <img src="/Assets/icon.png" alt="" class="store-badge__icon" width="40" height="40"> <span class="store-badge__text"><small>Bald verfügbar</small><strong>im App Store</strong></span>
             </a>
             <p class="fine-print">Gym Twins ist ein automatisch verlängerndes Abo: wöchentlich mit 3 Tagen kostenloser Testphase oder jährlich, und in der App wird eventuell auch ein Monatsplan angeboten. Die Preise siehst du vor dem Kauf in der App. Spot, Essen und KI-Programme sind ab 18 Jahren. Lies die <a href="/terms.html">Nutzungsbedingungen (Englisch)</a> und die <a href="/privacy.html">Datenschutzerklärung (Englisch)</a>.</p>
@@ -470,7 +488,7 @@
     </footer>
 
     <!-- Scripts -->
-    <script id="gt-i18n" type="application/json">{"badge.aria": "Gym Twins im App Store laden", "badge.alt": "Laden im App Store", "demo.levels": ["Einsteiger", "Starter-Pump", "Dauerbrenner", "Eisenmodus", "Bestien-Modus"], "demo.ariaTwin": "Dein Zwilling auf Level {level}, {name}", "demo.ariaTwinTired": "Dein Zwilling auf Level {level}, {name}, sieht müde aus", "demo.level": "Lv {level} · {name}", "demo.streakAria.one": "Serie: {n} Tag", "demo.streakAria.other": "Serie: {n} Tage", "demo.tired.one": "💤 Müde · noch {n} Tag", "demo.tired.other": "💤 Müde · noch {n} Tage", "demo.maxLevel": "Höchstes Level", "demo.next": "Als Nächstes: {name}", "demo.today": "Heute: {day} · {kind}", "demo.gymDay": "Trainingstag", "demo.restDay": "Ruhetag", "demo.noShrink": "Drei Tage ohne Workout. Dein Zwilling ist schon Einsteiger und kann nicht weiter schrumpfen.", "demo.shrank": "Drei Tage ohne Workout. Dein Zwilling ist auf Lv {level} {name} geschrumpft.", "demo.recovered": "Workout eingetragen. Dein Zwilling hat sich erholt und sein Level behalten. Serie: {n}.", "demo.logged": "Workout eingetragen. +XP, und deine Serie steht bei {n}.", "demo.recoveredEvolved": "Erholt und weiterentwickelt! Dein Zwilling ist jetzt Lv {level} {name}.", "demo.evolved": "Entwicklung! Dein Zwilling ist jetzt Lv {level} {name}.", "demo.checkedIn": "Ruhetag eingecheckt. Serie: {n}.", "demo.checkedInTired": "Ruhetag eingecheckt. Serie: {n}. Noch müde: Nur ein Workout bringt ihn zurück.", "demo.missedAgain.one": "Wieder ein verpasster Tag. Trag innerhalb von {n} Tag ein Workout ein, sonst schrumpft dein Zwilling.", "demo.missedAgain.other": "Wieder ein verpasster Tag. Trag innerhalb von {n} Tagen ein Workout ein, sonst schrumpft dein Zwilling.", "demo.broken": "Serie unterbrochen. Dein Zwilling ist müde. Ein Workout in den nächsten 3 Tagen bringt ihn zurück.", "demo.nothing": "Noch nichts zu verlieren. Starte mit deinem nächsten Workout oder Check-in eine Serie."}</script>
+    <script id="gt-i18n" type="application/json">{"badge.download": "Laden", "badge.qrAlt": "QR-Code: Scanne ihn mit der iPhone-Kamera, um Gym Twins im App Store zu laden", "badge.aria": "Gym Twins im App Store laden", "badge.alt": "Laden im App Store", "demo.levels": ["Einsteiger", "Starter-Pump", "Dauerbrenner", "Eisenmodus", "Bestien-Modus"], "demo.ariaTwin": "Dein Zwilling auf Level {level}, {name}", "demo.ariaTwinTired": "Dein Zwilling auf Level {level}, {name}, sieht müde aus", "demo.level": "Lv {level} · {name}", "demo.streakAria.one": "Serie: {n} Tag", "demo.streakAria.other": "Serie: {n} Tage", "demo.tired.one": "💤 Müde · noch {n} Tag", "demo.tired.other": "💤 Müde · noch {n} Tage", "demo.maxLevel": "Höchstes Level", "demo.next": "Als Nächstes: {name}", "demo.today": "Heute: {day} · {kind}", "demo.gymDay": "Trainingstag", "demo.restDay": "Ruhetag", "demo.noShrink": "Drei Tage ohne Workout. Dein Zwilling ist schon Einsteiger und kann nicht weiter schrumpfen.", "demo.shrank": "Drei Tage ohne Workout. Dein Zwilling ist auf Lv {level} {name} geschrumpft.", "demo.recovered": "Workout eingetragen. Dein Zwilling hat sich erholt und sein Level behalten. Serie: {n}.", "demo.logged": "Workout eingetragen. +XP, und deine Serie steht bei {n}.", "demo.recoveredEvolved": "Erholt und weiterentwickelt! Dein Zwilling ist jetzt Lv {level} {name}.", "demo.evolved": "Entwicklung! Dein Zwilling ist jetzt Lv {level} {name}.", "demo.checkedIn": "Ruhetag eingecheckt. Serie: {n}.", "demo.checkedInTired": "Ruhetag eingecheckt. Serie: {n}. Noch müde: Nur ein Workout bringt ihn zurück.", "demo.missedAgain.one": "Wieder ein verpasster Tag. Trag innerhalb von {n} Tag ein Workout ein, sonst schrumpft dein Zwilling.", "demo.missedAgain.other": "Wieder ein verpasster Tag. Trag innerhalb von {n} Tagen ein Workout ein, sonst schrumpft dein Zwilling.", "demo.broken": "Serie unterbrochen. Dein Zwilling ist müde. Ein Workout in den nächsten 3 Tagen bringt ihn zurück.", "demo.nothing": "Noch nichts zu verlieren. Starte mit deinem nächsten Workout oder Check-in eine Serie."}</script>
     <script src="/js/main.js"></script>
 </body>
 </html>

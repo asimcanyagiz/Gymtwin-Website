@@ -104,7 +104,7 @@
                 </p>
                 <div class="hero-cta">
                     <!-- Store badge placeholder: js/main.js turns it into Apple's badge once APP_STORE_URL is set -->
-                    <a class="store-badge" data-store-badge>
+                    <a class="store-badge" data-store-badge data-ct="home-hero">
                         <img src="/Assets/icon.png" alt="" class="store-badge__icon" width="40" height="40"> <span class="store-badge__text"><small>Bientôt disponible</small><strong>sur l’App Store</strong></span>
                     </a>
                     <span class="hero-note">Pour iPhone · Abonnement</span>
@@ -407,6 +407,24 @@
         </div>
     </section>
 
+    <!-- ============================= FREE TOOLS ============================= -->
+    <section class="section" id="tools">
+        <div class="container">
+            <header class="section-head">
+                <span class="section-kicker">Outils gratuits</span>
+                <h2 class="section-title">Planifie ton entraînement, même sans l’appli</h2>
+            </header>
+            <ul class="tools-grid">
+                <li><a class="tool-card card" href="/fr/calculateur-masse-grasse/"><strong>Calculateur de masse grasse</strong><span>Au mètre ruban, ou à partir de la taille et du poids, avec ton IMC.</span></a></li>
+                <li><a class="tool-card card" href="/fr/calculateur-calories/"><strong>Calculateur de calories et de macros</strong><span>Calories, protéines, glucides et lipides par jour pour tes jours d’entraînement et ton objectif.</span></a></li>
+                <li><a class="tool-card card" href="/fr/calculateur-1rm/"><strong>Calculateur de 1RM</strong><span>Ton maximum estimé et tes charges d’entraînement de 55 % à 100 %.</span></a></li>
+                <li><a class="tool-card card" href="/fr/exercices/"><strong>Bibliothèque d’exercices</strong><span>96 exercices avec des guides d’exécution pas à pas et les muscles sollicités.</span></a></li>
+                <li><a class="tool-card card" href="/fr/programmes/"><strong>Programmes d’entraînement</strong><span>8 programmes gratuits avec séries, répétitions et temps de repos.</span></a></li>
+                <li><a class="tool-card card" href="/fr/guides/"><strong>Guides de salle de sport</strong><span>Rester régulier, jours manqués, jours de repos et choix d’une appli de musculation.</span></a></li>
+            </ul>
+        </div>
+    </section>
+
     <!-- ============================= PRIVACY BAND ============================= -->
     <section class="section" id="privacy" aria-labelledby="privacyTitle">
         <div class="container">
@@ -430,7 +448,7 @@
                  style="background-image: url('/Assets/sprites/twin-lv5-idle.png'); --frames: 6;"></div>
             <h2>Ton jumeau t’attend.</h2>
             <p>Gym Twins arrive bientôt sur l’App Store pour iPhone.</p>
-            <a class="store-badge" data-store-badge>
+            <a class="store-badge" data-store-badge data-ct="home-final">
                 <img src="/Assets/icon.png" alt="" class="store-badge__icon" width="40" height="40"> <span class="store-badge__text"><small>Bientôt disponible</small><strong>sur l’App Store</strong></span>
             </a>
             <p class="fine-print">Gym Twins est un abonnement à renouvellement automatique : hebdomadaire avec 3 jours d’essai gratuit, ou annuel, et une formule mensuelle peut être proposée dans l’appli. Les prix s’affichent dans l’appli avant l’achat. Spot, Nutrition et les programmes IA sont réservés aux 18 ans et plus. Voir les <a href="/terms.html">Conditions d’utilisation (Anglais)</a> et la <a href="/privacy.html">Politique de confidentialité (Anglais)</a>.</p>
@@ -470,7 +488,7 @@
     </footer>
 
     <!-- Scripts -->
-    <script id="gt-i18n" type="application/json">{"badge.aria": "Télécharger Gym Twins sur l’App Store", "badge.alt": "Télécharger sur l’App Store", "demo.levels": ["Débutant", "Premier pump", "Bosseur régulier", "Iron Mode", "Beast Mode"], "demo.ariaTwin": "Ton jumeau au niveau {level}, {name}", "demo.ariaTwinTired": "Ton jumeau au niveau {level}, {name}, l’air fatigué", "demo.level": "Niv. {level} · {name}", "demo.streakAria.one": "Série de jours : {n} jour", "demo.streakAria.other": "Série de jours : {n} jours", "demo.tired.one": "💤 Fatigué · encore {n} jour", "demo.tired.other": "💤 Fatigué · encore {n} jours", "demo.maxLevel": "Niveau max", "demo.next": "Suivant : {name}", "demo.today": "Aujourd’hui : {day} · {kind}", "demo.gymDay": "jour de salle", "demo.restDay": "jour de repos", "demo.noShrink": "Trois jours sans séance. Ton jumeau est déjà Débutant, il ne peut pas rétrécir davantage.", "demo.shrank": "Trois jours sans séance. Ton jumeau est redescendu au niveau {level}, {name}.", "demo.recovered": "Séance enregistrée. Ton jumeau a récupéré et garde son niveau. Série de jours : {n}.", "demo.logged": "Séance enregistrée. +XP, et ta série de jours est à {n}.", "demo.recoveredEvolved": "Ton jumeau a récupéré et il a évolué ! Il est maintenant niveau {level}, {name}.", "demo.evolved": "Évolution ! Ton jumeau est maintenant niveau {level}, {name}.", "demo.checkedIn": "Check-in de repos fait. Série de jours : {n}.", "demo.checkedInTired": "Check-in de repos fait. Série de jours : {n}. Toujours fatigué : seule une séance le remet d’aplomb.", "demo.missedAgain.one": "Encore un jour manqué. Enregistre une séance d’ici {n} jour, sinon ton jumeau rétrécit.", "demo.missedAgain.other": "Encore un jour manqué. Enregistre une séance d’ici {n} jours, sinon ton jumeau rétrécit.", "demo.broken": "Série de jours perdue. Ton jumeau est fatigué. Une séance dans les 3 prochains jours le remet d’aplomb.", "demo.nothing": "Rien à perdre pour l’instant. Lance une série de jours avec ta prochaine séance ou ton prochain check-in."}</script>
+    <script id="gt-i18n" type="application/json">{"badge.download": "Télécharger", "badge.qrAlt": "QR code : scanne-le avec l’appareil photo de ton iPhone pour obtenir Gym Twins sur l’App Store", "badge.aria": "Télécharger Gym Twins sur l’App Store", "badge.alt": "Télécharger sur l’App Store", "demo.levels": ["Débutant", "Premier pump", "Bosseur régulier", "Iron Mode", "Beast Mode"], "demo.ariaTwin": "Ton jumeau au niveau {level}, {name}", "demo.ariaTwinTired": "Ton jumeau au niveau {level}, {name}, l’air fatigué", "demo.level": "Niv. {level} · {name}", "demo.streakAria.one": "Série de jours : {n} jour", "demo.streakAria.other": "Série de jours : {n} jours", "demo.tired.one": "💤 Fatigué · encore {n} jour", "demo.tired.other": "💤 Fatigué · encore {n} jours", "demo.maxLevel": "Niveau max", "demo.next": "Suivant : {name}", "demo.today": "Aujourd’hui : {day} · {kind}", "demo.gymDay": "jour de salle", "demo.restDay": "jour de repos", "demo.noShrink": "Trois jours sans séance. Ton jumeau est déjà Débutant, il ne peut pas rétrécir davantage.", "demo.shrank": "Trois jours sans séance. Ton jumeau est redescendu au niveau {level}, {name}.", "demo.recovered": "Séance enregistrée. Ton jumeau a récupéré et garde son niveau. Série de jours : {n}.", "demo.logged": "Séance enregistrée. +XP, et ta série de jours est à {n}.", "demo.recoveredEvolved": "Ton jumeau a récupéré et il a évolué ! Il est maintenant niveau {level}, {name}.", "demo.evolved": "Évolution ! Ton jumeau est maintenant niveau {level}, {name}.", "demo.checkedIn": "Check-in de repos fait. Série de jours : {n}.", "demo.checkedInTired": "Check-in de repos fait. Série de jours : {n}. Toujours fatigué : seule une séance le remet d’aplomb.", "demo.missedAgain.one": "Encore un jour manqué. Enregistre une séance d’ici {n} jour, sinon ton jumeau rétrécit.", "demo.missedAgain.other": "Encore un jour manqué. Enregistre une séance d’ici {n} jours, sinon ton jumeau rétrécit.", "demo.broken": "Série de jours perdue. Ton jumeau est fatigué. Une séance dans les 3 prochains jours le remet d’aplomb.", "demo.nothing": "Rien à perdre pour l’instant. Lance une série de jours avec ta prochaine séance ou ton prochain check-in."}</script>
     <script src="/js/main.js"></script>
 </body>
 </html>

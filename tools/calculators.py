@@ -159,6 +159,21 @@ CALCS = [
 ]
 
 
+BRIDGE = {
+    "bodyfat": ("Your body fat in Gym Twins", "When you set up Gym Twins, it asks about your body fat. Calculate for me uses the same height and weight method as this page."),
+    "calories": ("Track this target in Gym Twins", "The Food tab in Gym Twins sets your daily calorie target with this same formula, from your profile and the training days in your plan, with protein, carbs and fat goals beside it."),
+    "onerm": ("Beat your last sets in Gym Twins", "In Gym Twins you log the weight and reps of every set, and a program day starts from the sets you logged last time."),
+}
+
+
+def bridge(kind, lang):
+    """The calculator-to-app bridge under the result: what the app does with the same numbers, and a store badge whose
+    campaign name says which calculator sent the visitor."""
+    title, body = BRIDGE[kind]
+    return (f'<aside class="calc-bridge card"><div><h2>{L(lang, f"bridge.{kind}.title", title)}</h2>'
+            f'<p>{L(lang, f"bridge.{kind}.body", body)}</p></div>{store_badge(1, lang, f"calc-{kind}")}</aside>')
+
+
 def app_ld(c, lang="en"):
     url = i18n.url(f"{c['slug']}/", lang) if lang != "en" else f"{SITE}{c['slug']}/"
     return {"@context": "https://schema.org", "@type": "WebApplication", "name": c["name"], "url": url, "description": c["desc"],
@@ -193,8 +208,9 @@ def page(c, lang="en"):
           <noscript><p class="calc-hint">{L(lang, "noscript", "This calculator needs JavaScript.")}</p></noscript>
           <p class="calc-note">{L(lang, "note", "An estimate for adults, not medical advice.")}</p>
         </section>
+        {bridge(c["form"], lang)}
         {sections}
-        {cta(lang)}
+        {cta(lang, ct=f"calc-{c['form']}")}
         <section class="faq guide-faq"><h2>{ui(lang, "ui.questions", "Questions")}</h2>{faq}</section>
         <section class="ex-related"><h2>{ui(lang, "ui.readNext", "Read next")}</h2><ul class="guide-links">{more}</ul></section>
       </div>
@@ -245,7 +261,7 @@ def hub(lang="en"):
         </header>
         <section class="ex-block card"><h2>{e(h["list"])}</h2><ul class="guide-links">{items}</ul></section>
         <section class="ex-block card"><h2>{e(h["guidesTitle"])}</h2><p>{h["guidesText"]}</p></section>
-        {cta(lang)}
+        {cta(lang, ct="hub-calc")}
       </div>
     </article>
 '''

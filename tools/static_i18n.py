@@ -5,7 +5,7 @@ the head, the language links in the footer), and writes each language's copy: ev
 (tools/html_i18n.py), lang and canonical set, links pointed at that language's pages, the JS strings embedded.
 """
 import re
-import html_i18n, i18n
+import config, html_i18n, i18n
 from layout import hreflang, og_locale, lang_switch
 
 PAGES = {"index.html": "", "contact.html": "contact.html"}   # file -> English path
@@ -28,7 +28,7 @@ def put_block(src, marks, content, anchor, before=False):
 
 
 def blocks(src, en_path, lang):
-    src = put_block(src, HEAD, hreflang(en_path) + og_locale(en_path, lang), r'<link rel="canonical"[^>]*>')
+    src = put_block(src, HEAD, hreflang(en_path) + og_locale(en_path, lang) + config.head_tags(), r'<link rel="canonical"[^>]*>')
     switch = lang_switch(en_path, lang).replace('<nav class="lang-switch"', '<nav class="lang-switch" translate="no"')
     return put_block(src, SWITCH, switch, r'[ \t]*<p class="footer-copyright">', before=True)
 

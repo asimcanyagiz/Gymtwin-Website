@@ -1,6 +1,8 @@
 {
   "badge.aria": "Download Gym Twins on the App Store",
   "badge.alt": "Download on the App Store",
+  "badge.download": "Download",
+  "badge.qrAlt": "QR code: scan with your iPhone camera to get Gym Twins on the App Store",
   "demo.levels": [
     "Beginner",
     "Starter Pump",

@@ -1,0 +1,21 @@
+{
+  "html.c5cd918215e1": "Strumenti gratuiti",
+  "html.d3228b3294a9": "Pianifica il tuo allenamento, anche senza l’app",
+  "html.a3210d332c15": "<a class=\"tool-card card\" href=\"body-fat-calculator/\"><strong>Calcolatore della massa grassa</strong><span>Con il metro da sarta, oppure da altezza e peso, insieme al tuo BMI.</span></a>",
+  "html.a3baa27aa715": "<a class=\"tool-card card\" href=\"calorie-calculator/\"><strong>Calcolatore di calorie e macro</strong><span>Calorie, proteine, carboidrati e grassi al giorno per i tuoi giorni di allenamento e il tuo obiettivo.</span></a>",
+  "html.95369fc49c86": "<a class=\"tool-card card\" href=\"one-rep-max-calculator/\"><strong>Calcolatore del massimale</strong><span>Il tuo massimale stimato e i carichi di allenamento dal 55% al 100%.</span></a>",
+  "html.805c9c1d14b7": "<a class=\"tool-card card\" href=\"exercises/\"><strong>Libreria di esercizi</strong><span>96 esercizi con guide passo passo sull’esecuzione e i muscoli coinvolti.</span></a>",
+  "html.46c40a25be7b": "<a class=\"tool-card card\" href=\"programs/\"><strong>Schede di allenamento</strong><span>8 schede gratuite con serie, ripetizioni e tempi di recupero.</span></a>",
+  "html.d53419191da7": "<a class=\"tool-card card\" href=\"guides/\"><strong>Guide per la palestra</strong><span>Restare costanti, giorni saltati, giorni di riposo e come scegliere un’app per la palestra.</span></a>",
+  "badge.download": "Scarica",
+  "badge.qrAlt": "Codice QR: inquadralo con la fotocamera dell’iPhone per scaricare Gym Twins dall’App Store",
+  "hub.guides.toolsTitle": "Calcolatori gratuiti",
+  "hub.guides.toolsText": "Metti i numeri: il <a href=\"../body-fat-calculator/\">calcolatore della massa grassa</a>, il <a href=\"../calorie-calculator/\">calcolatore di calorie e macro</a> e il <a href=\"../one-rep-max-calculator/\">calcolatore del massimale</a>.",
+  "ui.calc.bridge.bodyfat.body": "Quando configuri Gym Twins, ti chiede la tua massa grassa. “Calcola per me” usa lo stesso metodo basato su altezza e peso di questa pagina.",
+  "ui.calc.bridge.bodyfat.title": "La tua massa grassa in Gym Twins",
+  "ui.calc.bridge.calories.body": "La scheda Cibo di Gym Twins imposta il tuo obiettivo calorico giornaliero con questa stessa formula, partendo dal tuo profilo e dai giorni di allenamento della tua scheda, con accanto gli obiettivi di proteine, carboidrati e grassi.",
+  "ui.calc.bridge.calories.title": "Segui questo obiettivo in Gym Twins",
+  "ui.calc.bridge.onerm.body": "In Gym Twins registri peso e ripetizioni di ogni serie, e un giorno della scheda parte dalle serie che hai registrato l’ultima volta.",
+  "ui.calc.bridge.onerm.title": "Batti le tue ultime serie in Gym Twins",
+  "ui.ex.oneRm": "Che carico dovresti usare? <a href=\"{href}\">Stima il tuo massimale</a> da una serie recente."
+}
