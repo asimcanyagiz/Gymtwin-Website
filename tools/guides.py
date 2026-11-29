@@ -4,7 +4,7 @@ and its FAQ JSON-LD is built from the same questions the page shows.
 Every fact about the app on these pages is also on the home page or the support page; change them together.
 """
 import re
-from layout import e, head, navbar, footer, store_badge, breadcrumbs, SITE
+from layout import e, head, navbar, footer, store_badge, breadcrumbs, frames, SITE
 
 TWIN = '<div class="sprite" role="img" aria-label="{label}" style="background-image: url(\'../Assets/sprites/{sheet}.png\'); --frames: {frames};"></div>'
 
@@ -22,7 +22,7 @@ PAGES = [
         "desc": "Gym Twins is a workout streak tracker for iPhone where planned rest days keep your streak. Log gym days, check in on rest days, and grow a pixel twin.",
         "kicker": "Workout streak tracker",
         "h1": "A workout streak tracker that doesn't punish rest days",
-        "twin": ("twin-lv4-flex", 8, "A level 4 twin flexing"),
+        "twin": ("twin-lv4-flex", "A level 4 twin flexing"),
         "answer": "Most streak apps want a workout every single day, so the first rest day breaks the chain. Gym Twins counts days you <strong>keep</strong> instead: on a gym day you log a workout of 10 minutes or more, and on a rest day a quick check-in keeps the streak alive. Your plan decides which day is which, so resting on schedule never costs you the streak.",
         "sections": [
             ("How the streak works", "<ul><li><strong>Gym days:</strong> pick the weekdays you train. On those days, log a workout of 10 minutes or more.</li><li><strong>Rest days:</strong> every other day, one tap on Rest check-in keeps the day. A workout counts too.</li><li><strong>Late sessions:</strong> your day ends at 3:00 AM, not midnight, and a workout counts for the day it started.</li></ul>"),
@@ -43,7 +43,7 @@ PAGES = [
         "desc": "How to stay consistent at the gym: set a weekly plan you can keep, make rest days count, use a 10-minute minimum, and bounce back fast after a missed day.",
         "kicker": "Guide",
         "h1": "How to stay consistent at the gym",
-        "twin": ("twin-lv3-flex", 6, "A level 3 twin flexing"),
+        "twin": ("twin-lv3-flex", "A level 3 twin flexing"),
         "answer": "Consistency comes from a plan you can actually keep, not from motivation. Choose a realistic number of gym days, put them on fixed weekdays, treat rest days as part of the plan, set a small minimum for bad days, and decide in advance how fast you return after a miss. Then track it, so every kept day is visible.",
         "sections": [
             ("1. Pick fewer days than you think", "<p>Three days a week you keep beat five days you drop after two weeks. Start with the number you could manage in your busiest week, and add a day once that feels easy.</p>"),
@@ -68,7 +68,7 @@ PAGES = [
         "desc": "Do rest days break your workout streak? Not in Gym Twins: planned rest days keep it with a quick check-in. How rest days, missed days and the 3 AM day end work.",
         "kicker": "Rest days",
         "h1": "Do rest days break your workout streak?",
-        "twin": ("twin-lv2-idle", 7, "A level 2 twin resting"),
+        "twin": ("twin-lv2-idle", "A level 2 twin resting"),
         "answer": "In many streak apps, yes: they count only days with a workout, so every rest day resets you. In Gym Twins, no. Any day that isn't in your training plan is a rest day, and one tap on Rest check-in keeps the streak alive. A workout on a rest day counts too.",
         "sections": [
             ("Gym days and rest days", "<p>You choose your gym days once, for example Monday, Wednesday and Friday. On those days the streak needs a workout of 10 minutes or more. Every other day is a rest day, and a check-in is all it needs. A check-in alone doesn't keep a gym day, which is why the app offers it only on rest days.</p>"),
@@ -89,7 +89,7 @@ PAGES = [
         "desc": "Gym Twins is a simple workout log for iPhone: log sets, reps and weight with a rest timer, or log a whole session in about 10 seconds. Keep a gym streak.",
         "kicker": "Workout log",
         "h1": "A simple workout log for iPhone",
-        "twin": ("twin-lv5-flex", 6, "A level 5 twin flexing"),
+        "twin": ("twin-lv5-flex", "A level 5 twin flexing"),
         "answer": "Gym Twins logs a workout two ways. A quick log takes about 10 seconds: pick the body regions you trained, set the time and say how it felt. A live workout tracks every set, rep and weight as you go, with a rest timer between sets. Either one keeps your daily gym streak.",
         "sections": [
             ("Live workouts", "<p>Start a session from a <a href=\"../programs/\">plan</a> or from scratch and log sets, weight and reps as you lift. A rest timer runs between sets and shows on your Lock Screen and Dynamic Island as a Live Activity. If the app closes mid-workout, you pick up where you left off.</p>"),
@@ -108,7 +108,7 @@ PAGES = [
 
 
 def page(p):
-    sheet, frames, label = p["twin"]
+    sheet, label = p["twin"]
     sections = "".join(f'<section class="ex-block card"><h2>{e(h)}</h2>{body}</section>' for h, body in p["sections"])
     faq = "".join(f'<details class="card"><summary>{e(q)}</summary><div class="faq-answer"><p>{e(a)}</p></div></details>' for q, a in p["faq"])
     more = "".join(f'<li><a href="../{href}">{e(label_)}</a></li>' for href, label_ in p["links"])
@@ -117,7 +117,7 @@ def page(p):
       <div class="container ex-wrap">
         <nav class="crumbs" aria-label="Breadcrumb"><a href="../">Home</a></nav>
         <header class="ex-head">
-          <div class="ex-art card guide-twin">{TWIN.format(label=label, sheet=sheet, frames=frames)}</div>
+          <div class="ex-art card guide-twin">{TWIN.format(label=label, sheet=sheet, frames=frames(sheet))}</div>
           <div>
             <span class="section-kicker">{e(p["kicker"])}</span>
             <h1>{e(p["h1"])}</h1>

@@ -1,8 +1,16 @@
 """The shared page frame (head, navbar, footer) for generated and hand-written pages."""
-import html, json
+import html, json, pathlib, struct
 
 e = html.escape
 SITE = "https://gymtwins.com/"
+ROOT = pathlib.Path(__file__).resolve().parent.parent
+
+
+def frames(sheet):
+    """Frames in a sprite sheet: the sheets are one row of 64 px square frames, so the PNG width says how many there are."""
+    with open(ROOT / "Assets" / "sprites" / f"{sheet}.png", "rb") as f:
+        width = struct.unpack(">I", f.read(24)[16:20])[0]
+    return width // 64
 NAV = [("#features", "Features", None), ("exercises/", "Exercises", "exercises"), ("programs/", "Programs", "programs"), ("contact.html", "Support", "support")]
 
 

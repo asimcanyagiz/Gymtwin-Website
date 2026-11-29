@@ -8,8 +8,9 @@
 - every local href and src points at a file that exists, and every #fragment at an id on that page
 - every <img> has an alt attribute; every JSON-LD block is valid JSON with an @context
 - sitemap.xml lists exactly the indexable pages; robots.txt names the sitemap
+- every sprite's --frames equals the frames in its sheet (the PNG width over the 64 px frame)
 """
-import html.parser, json, pathlib, re, sys, urllib.parse
+import html.parser, json, pathlib, re, struct, sys, urllib.parse
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "tools"))
@@ -115,6 +116,13 @@ def main():
                 trel = target.resolve().relative_to(ROOT).as_posix()
                 if trel in pages and u.fragment not in pages[trel].ids:
                     err(f"missing anchor {link!r}")
+    sprite = re.compile(r"sprites/([\w-]+)\.png'\); --frames: (\d+)")
+    for rel in pages:
+        for sheet, n in sprite.findall((ROOT / rel).read_text(encoding="utf-8")):
+            with open(ROOT / "Assets" / "sprites" / f"{sheet}.png", "rb") as f:
+                real = struct.unpack(">I", f.read(24)[16:20])[0] // 64
+            if int(n) != real:
+                errors.append(f"{rel}: {sheet} drawn with {n} frames, the sheet has {real}")
     sitemap = (ROOT / "sitemap.xml").read_text(encoding="utf-8")
     listed = set(re.findall(r"<loc>(.*?)</loc>", sitemap))
     expected = {url_for(r) for r in indexable}
