@@ -311,7 +311,7 @@ def page(a, lang="en"):
       </div>
     </article>
 '''
-    return head(a["title"], a["desc"], en_path, 1, ld, lang=lang) + navbar(1, None, lang) + body + footer(1, lang, en_path)
+    return head(a["title"], a["desc"], en_path, 1, ld, image=f"Assets/og/{en_path[:-1]}.jpg", lang=lang) + navbar(1, None, lang) + body + footer(1, lang, en_path)
 
 
 HUB_GROUPS = [
@@ -374,7 +374,7 @@ def hub(lang="en"):
       </div>
     </article>
 '''
-    return head(h["title"], h["desc"], "guides/", 1, ld, og_type="website", lang=lang) + navbar(1, None, lang) + body + footer(1, lang, "guides/")
+    return head(h["title"], h["desc"], "guides/", 1, ld, og_type="website", image="Assets/og/guides.jpg", lang=lang) + navbar(1, None, lang) + body + footer(1, lang, "guides/")
 
 
 def generate(root, lang="en"):

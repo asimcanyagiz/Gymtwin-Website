@@ -1,0 +1,22 @@
+{
+  "ex.faq.musclesQ": "{name}ではどの筋肉を鍛えられますか？",
+  "ex.faq.equipmentQ": "{name}にはどんな器具が必要ですか？",
+  "ex.faq.setsQ": "{name}は何セット、何回やればいいですか？",
+  "ex.faq.setsA": "プラン「{plan}」では、{sets}セット、{low}〜{high}回で、セット間の休憩は{rest}です。",
+  "ex.hub.byMuscle": "部位別の種目",
+  "ex.hub.byEquipment": "器具別の種目",
+  "mh.title": "{muscle}の筋トレ種目：{n}種目をフォーム解説つきで | Gym Twins",
+  "mh.titleShort": "{muscle}の筋トレ種目 | Gym Twins",
+  "mh.desc": "{muscle}を鍛える{n}種目を、ステップ別のフォーム解説つきで紹介（{examples}など）。鍛えられる筋肉と、各種目に必要な器具もわかります。",
+  "mh.descShort": "{muscle}を鍛える{n}種目を、ステップ別のフォーム解説つきで紹介。鍛えられる筋肉と必要な器具もわかります。",
+  "mh.h1": "{muscle}の筋トレ種目",
+  "mh.lead": "主働筋として鍛える種目が{n}種目、補助筋として使う種目がさらに{m}種目あります。",
+  "mh.main": "{muscle}を鍛える主な種目",
+  "mh.also": "{muscle}を補助的に使う種目",
+  "eh.title": "{equipment}の筋トレ種目：{n}種目をフォーム解説つきで | Gym Twins",
+  "eh.titleShort": "{equipment}の筋トレ種目 | Gym Twins",
+  "eh.desc": "{equipment}の筋トレ{n}種目を、ステップ別のフォーム解説（{examples}など）と鍛えられる筋肉つきで紹介します。",
+  "eh.descShort": "{equipment}の筋トレ{n}種目を、ステップ別のフォーム解説と鍛えられる筋肉つきで紹介します。",
+  "eh.h1": "{equipment}の筋トレ種目",
+  "eh.lead": "ライブラリにある{equipment}の種目をすべて、全{n}種目、それぞれステップ別のフォーム解説つきで紹介します。"
+}

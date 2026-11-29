@@ -1,0 +1,22 @@
+{
+  "ex.faq.musclesQ": "Quali muscoli lavora l'esercizio {name}?",
+  "ex.faq.equipmentQ": "Che attrezzatura serve per l'esercizio {name}?",
+  "ex.faq.setsQ": "Quante serie e ripetizioni devo fare per l'esercizio {name}?",
+  "ex.faq.setsA": "Nella scheda {plan} sono {sets} serie da {low} a {high} ripetizioni, con {rest} di recupero tra le serie.",
+  "ex.hub.byMuscle": "Esercizi per muscolo",
+  "ex.hub.byEquipment": "Esercizi per attrezzo",
+  "mh.title": "Esercizi per {muscle}: {n} movimenti con guide | Gym Twins",
+  "mh.titleShort": "Esercizi per {muscle} | Gym Twins",
+  "mh.desc": "{n} esercizi per {muscle} con guide passo passo all'esecuzione, tra cui {examples}. Cosa fa questo muscolo e l'attrezzo che serve a ogni movimento.",
+  "mh.descShort": "{n} esercizi per {muscle} con guide passo passo all'esecuzione, i muscoli coinvolti e l'attrezzatura che serve.",
+  "mh.h1": "Esercizi per {muscle}",
+  "mh.lead": "{n} esercizi lo allenano come muscolo principale e altri {m} lo usano come supporto.",
+  "mh.main": "Esercizi principali per {muscle}",
+  "mh.also": "Esercizi con {muscle} come muscolo secondario",
+  "eh.title": "Esercizi con {equipment}: {n} movimenti con guide | Gym Twins",
+  "eh.titleShort": "Esercizi con {equipment} | Gym Twins",
+  "eh.desc": "{n} esercizi con {equipment}, tra cui {examples}, ognuno con una guida passo passo all'esecuzione e i muscoli che lavora.",
+  "eh.descShort": "{n} esercizi con {equipment}, ognuno con una guida passo passo all'esecuzione e i muscoli che lavora.",
+  "eh.h1": "Esercizi con {equipment}",
+  "eh.lead": "Tutti gli esercizi con {equipment} della libreria, {n} in totale, ognuno con una guida passo passo all'esecuzione."
+}

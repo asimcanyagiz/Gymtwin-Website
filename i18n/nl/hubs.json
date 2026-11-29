@@ -1,0 +1,22 @@
+{
+  "ex.faq.musclesQ": "Welke spieren train je met de oefening {name}?",
+  "ex.faq.equipmentQ": "Welk materiaal heb je nodig voor de oefening {name}?",
+  "ex.faq.setsQ": "Hoeveel sets en herhalingen moet ik doen van de oefening {name}?",
+  "ex.faq.setsA": "In het schema {plan} zijn dat {sets} sets van {low} tot {high} herhalingen, met {rest} rust tussen de sets.",
+  "ex.hub.byMuscle": "Oefeningen per spiergroep",
+  "ex.hub.byEquipment": "Oefeningen per materiaal",
+  "mh.title": "Oefeningen voor {muscle}: {n} oefeningen met uitleg | Gym Twins",
+  "mh.titleShort": "Oefeningen voor {muscle} | Gym Twins",
+  "mh.desc": "{n} oefeningen voor {muscle} met stapsgewijze uitleg, waaronder {examples}. Wat deze spier doet en welk materiaal elke oefening nodig heeft.",
+  "mh.descShort": "{n} oefeningen voor {muscle} met stapsgewijze uitleg, de spieren die ze trainen en het materiaal dat je nodig hebt.",
+  "mh.h1": "Oefeningen voor {muscle}",
+  "mh.lead": "{n} oefeningen trainen deze spiergroep als hoofdspier, en bij {m} andere oefeningen helpt ze mee.",
+  "mh.main": "Belangrijkste oefeningen voor {muscle}",
+  "mh.also": "Oefeningen met {muscle} als hulpspier",
+  "eh.title": "Oefeningen met {equipment}: {n} oefeningen met uitleg | Gym Twins",
+  "eh.titleShort": "Oefeningen met {equipment} | Gym Twins",
+  "eh.desc": "{n} oefeningen met {equipment} en stapsgewijze uitleg, waaronder {examples}, plus de spieren die elke oefening traint.",
+  "eh.descShort": "{n} oefeningen met {equipment} en stapsgewijze uitleg, plus de spieren die elke oefening traint.",
+  "eh.h1": "Oefeningen met {equipment}",
+  "eh.lead": "Alle oefeningen met {equipment} uit de bibliotheek, {n} in totaal, elk met stapsgewijze uitleg."
+}

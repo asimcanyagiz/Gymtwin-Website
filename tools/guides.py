@@ -145,7 +145,7 @@ def page(p, lang="en"):
       </div>
     </article>
 '''
-    return head(p["title"], p["desc"], en_path, 1, ld, lang=lang) + navbar(1, None, lang) + body + footer(1, lang, en_path)
+    return head(p["title"], p["desc"], en_path, 1, ld, image=f"Assets/og/{en_path[:-1]}.jpg", lang=lang) + navbar(1, None, lang) + body + footer(1, lang, en_path)
 
 
 def generate(root, lang="en"):

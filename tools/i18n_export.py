@@ -80,6 +80,9 @@ def slugs(app):
             out[f"exercises/{x['id']}/"] = x["id"] + "/"
         for t in d["templates"]:
             out[exercises.program_key(t)] = exercises.slug(t["name"]) + "/"
+        import hubs
+        for key in hubs.keys(d):
+            out[key] = key[len("exercises/"):]
     return out
 
 

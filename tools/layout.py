@@ -56,6 +56,12 @@ def hreflang(page):
     return "\n" + "\n".join(rows)
 
 
+def og_size(image):
+    if image.startswith("Assets/og/"):
+        return '\n    <meta property="og:image:width" content="1200">\n    <meta property="og:image:height" content="630">'
+    return ""
+
+
 def og_locale(page, lang):
     alts = i18n.alternates(page)
     rows = [f'    <meta property="og:locale" content="{i18n.OG_LOCALE[lang]}">']
@@ -96,7 +102,7 @@ def head(title, desc, canon, depth, ld=None, og_type="article", image="Assets/og
     <meta property="og:url" content="{own}">
     <meta property="og:title" content="{e(title)}">
     <meta property="og:description" content="{e(desc)}">
-    <meta property="og:image" content="{SITE}{image}">{og_locale(canon, lang)}
+    <meta property="og:image" content="{SITE}{image}">{og_size(image)}{og_locale(canon, lang)}
     <meta name="twitter:card" content="summary_large_image">
     <link rel="icon" type="image/png" href="{up}Assets/favicon.png">
     <link rel="apple-touch-icon" href="{up}Assets/apple-touch-icon.png">
