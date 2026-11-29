@@ -132,3 +132,30 @@ test("percentage table: rounded to the plate step, reps from Epley", () => {
   assert.equal(c.percentTable(101, "kg")[0].weight, 100, "kg rounds to 2.5");
   assert.equal(c.percentTable(227, "lb")[0].weight, 225, "lb rounds to 5");
 });
+
+test("healthy weight range for a height (BMI 18.5 to 24.9)", () => {
+  const r = c.healthyWeightRange(180);
+  near(r.low, 59.94, 0.01);
+  near(r.high, 80.68, 0.01);
+  assert.equal(c.healthyWeightRange(90), null, "outside the app's height range");
+});
+
+test("protein: the app's grams per kg by goal (NutritionRules)", () => {
+  assert.equal(c.proteinGrams(80, "buildMuscle"), 144);
+  assert.equal(c.proteinGrams(80, "loseFat"), 160);
+  assert.equal(c.proteinGrams(80, "getStronger"), 144);
+  assert.equal(c.proteinGrams(80, "stayFit"), 128);
+  assert.equal(c.proteinGrams(72.5, "buildMuscle"), 131);
+  assert.equal(c.proteinGrams(301, "stayFit"), null);
+  assert.equal(c.proteinGrams(80, "buildMuscle"), c.macros(2640, 80, "buildMuscle").protein, "same as the calorie page");
+});
+
+test("plates per side, largest first", () => {
+  assert.deepEqual(c.plates(100, 20, "kg"), { perSide: [25, 15], loaded: 100 });
+  assert.deepEqual(c.plates(102.5, 20, "kg"), { perSide: [25, 15, 1.25], loaded: 102.5 });
+  assert.deepEqual(c.plates(225, 45, "lb"), { perSide: [45, 45], loaded: 225 });
+  assert.deepEqual(c.plates(97, 20, "kg"), { perSide: [25, 10, 2.5], loaded: 95 }, "closest load at or under the target");
+  assert.deepEqual(c.plates(20, 20, "kg"), { perSide: [], loaded: 20 });
+  assert.equal(c.plates(15, 20, "kg"), null, "lighter than the bar");
+  assert.equal(c.plates(NaN, 20, "kg"), null);
+});

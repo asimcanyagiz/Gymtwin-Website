@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#FFFFFF">
+    <title>BMI-Rechner: Body-Mass-Index und gesundes Gewicht</title>
+    <meta name="description" content="Berechne deinen BMI in kg und cm oder lb und Zoll, sieh die WHO-Kategorie und dein gesundes Gewicht für deine Größe, plus was der BMI beim Krafttraining übersieht.">
+    <link rel="canonical" href="https://gymtwins.com/de/bmi-rechner/">
+    <link rel="alternate" hreflang="en" href="https://gymtwins.com/bmi-calculator/">
+    <link rel="alternate" hreflang="de" href="https://gymtwins.com/de/bmi-rechner/">
+    <link rel="alternate" hreflang="fr" href="https://gymtwins.com/fr/calculateur-imc/">
+    <link rel="alternate" hreflang="ja" href="https://gymtwins.com/ja/bmi-keisan/">
+    <link rel="alternate" hreflang="ko" href="https://gymtwins.com/ko/bmi-gyesangi/">
+    <link rel="alternate" hreflang="pt-BR" href="https://gymtwins.com/pt-br/calculadora-de-imc/">
+    <link rel="alternate" hreflang="es" href="https://gymtwins.com/es/calculadora-imc/">
+    <link rel="alternate" hreflang="it" href="https://gymtwins.com/it/calcolo-bmi/">
+    <link rel="alternate" hreflang="nl" href="https://gymtwins.com/nl/bmi-berekenen/">
+    <link rel="alternate" hreflang="x-default" href="https://gymtwins.com/bmi-calculator/">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Gym Twins">
+    <meta property="og:url" content="https://gymtwins.com/de/bmi-rechner/">
+    <meta property="og:title" content="BMI-Rechner: Body-Mass-Index und gesundes Gewicht">
+    <meta property="og:description" content="Berechne deinen BMI in kg und cm oder lb und Zoll, sieh die WHO-Kategorie und dein gesundes Gewicht für deine Größe, plus was der BMI beim Krafttraining übersieht.">
+    <meta property="og:image" content="https://gymtwins.com/Assets/og/bmi-calculator.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:locale" content="de_DE">
+    <meta property="og:locale:alternate" content="en_US">
+    <meta property="og:locale:alternate" content="fr_FR">
+    <meta property="og:locale:alternate" content="ja_JP">
+    <meta property="og:locale:alternate" content="ko_KR">
+    <meta property="og:locale:alternate" content="pt_BR">
+    <meta property="og:locale:alternate" content="es_ES">
+    <meta property="og:locale:alternate" content="it_IT">
+    <meta property="og:locale:alternate" content="nl_NL">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="icon" type="image/png" href="/Assets/favicon.png">
+    <link rel="apple-touch-icon" href="/Assets/apple-touch-icon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/css/style.css">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "BMI-Rechner", "url": "https://gymtwins.com/de/bmi-rechner/", "description": "Berechne deinen BMI in kg und cm oder lb und Zoll, sieh die WHO-Kategorie und dein gesundes Gewicht für deine Größe, plus was der BMI beim Krafttraining übersieht.", "applicationCategory": "HealthApplication", "operatingSystem": "Any", "browserRequirements": "Requires JavaScript", "inLanguage": "de", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Was ist ein gesunder BMI?", "acceptedAnswer": {"@type": "Answer", "text": "Bei Erwachsenen sieht die Weltgesundheitsorganisation einen BMI von 18,5 bis 24,9 als gesund an."}}, {"@type": "Question", "name": "Ist der BMI aussagekräftig, wenn ich Krafttraining mache?", "acceptedAnswer": {"@type": "Answer", "text": "Nur bedingt. Muskeln sind schwer, deshalb kann der BMI bei jemandem mit wenig Körperfett Übergewicht anzeigen. Besser ist eine Körperfett-Schätzung per Maßband."}}, {"@type": "Question", "name": "Können Kinder diesen BMI-Rechner nutzen?", "acceptedAnswer": {"@type": "Answer", "text": "Nein. Kinder und Jugendliche brauchen BMI-Tabellen für ihr Alter und Geschlecht. Dieser Rechner ist für Erwachsene."}}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Start", "item": "https://gymtwins.com/de/"}, {"@type": "ListItem", "position": 2, "name": "Rechner", "item": "https://gymtwins.com/de/rechner/"}, {"@type": "ListItem", "position": 3, "name": "BMI-Rechner"}]}</script>
+</head>
+<body>
+    <a href="#main" class="skip-link">Zum Inhalt springen</a>
+    <nav class="navbar" aria-label="Hauptnavigation">
+        <div class="container navbar-container">
+            <a href="/de/" class="navbar-brand" aria-label="Gym Twins Startseite">
+                <img src="/Assets/icon.png" alt="" class="navbar-logo" width="38" height="38">
+                <span class="navbar-name">Gym Twins</span>
+            </a>
+            <div class="navbar-menu" id="navbarMenu">
+                <a href="/de/#features" class="navbar-link">Funktionen</a>
+                <a href="/de/uebungen/" class="navbar-link">Übungen</a>
+                <a href="/de/trainingsplaene/" class="navbar-link">Pläne</a>
+                <a href="/de/kontakt/" class="navbar-link">Support</a>
+                <a href="/de/#get" class="navbar-cta">Bald verfügbar</a>
+            </div>
+            <button class="navbar-toggle" id="navbarToggle" aria-label="Menü öffnen" aria-expanded="false" aria-controls="navbarMenu">
+                <span class="navbar-toggle-icon"></span>
+            </button>
+        </div>
+    </nav>
+
+    <main id="main">
+    <article class="ex">
+      <div class="container ex-wrap">
+        <nav class="crumbs" aria-label="Brotkrumennavigation"><a href="/de/">Start</a> / <a href="/de/rechner/">Rechner</a></nav>
+        <header class="ex-head">
+          <div class="ex-art card guide-twin"><div class="sprite" role="img" aria-label="Ein Zwilling auf Level 1 steht bereit" style="background-image: url('/Assets/sprites/twin-lv1-idle.png'); --frames: 6;"></div></div>
+          <div>
+            <span class="section-kicker">Rechner</span>
+            <h1>BMI-Rechner</h1>
+            <p class="ex-answer">Der BMI ist dein Gewicht in Kilogramm geteilt durch deine Größe in Metern zum Quadrat. Die Weltgesundheitsorganisation nennt bei Erwachsenen 18,5 bis 24,9 ein gesundes Gewicht. Dieser Rechner zeigt deinen BMI, seine Kategorie und den Gewichtsbereich, der bei deiner Größe einen gesunden BMI ergibt. Der BMI kann Muskeln nicht von Fett unterscheiden. Wenn du Krafttraining machst, prüf also auch dein Körperfett.</p>
+          </div>
+        </header>
+        <section class="calc card" aria-label="BMI-Rechner">
+        <form class="calc-form" data-calc="bmi" novalidate><fieldset class="calc-seg"><legend>Einheiten</legend><label><input type="radio" name="units" value="metric" checked><span>Metrisch (kg, cm)</span></label><label><input type="radio" name="units" value="imperial"><span>US (lb, in)</span></label></fieldset><div class="calc-grid"><div class="calc-field"><label for="heightCm">Größe</label><div class="calc-input" data-show="metric"><input id="heightCm" name="heightCm" type="text" inputmode="decimal" autocomplete="off"><span class="calc-unit">cm</span></div><div class="calc-input calc-input--pair" data-show="imperial" hidden><input id="heightFt" name="heightFt" type="text" inputmode="numeric" autocomplete="off" aria-label="Größe, Fuß"><span class="calc-unit">ft</span><input name="heightIn" type="text" inputmode="decimal" autocomplete="off" aria-label="Größe, Zoll"><span class="calc-unit">in</span></div></div><div class="calc-field"><label for="weight">Gewicht</label><div class="calc-input"><input id="weight" name="weight" type="text" inputmode="decimal" autocomplete="off"><span class="calc-unit" data-metric="kg" data-imperial="lb">kg</span></div></div></div></form>
+          <div class="calc-out" aria-live="polite"><p class="calc-hint">Fülle die Felder aus, um dein Ergebnis zu sehen.</p></div>
+          <noscript><p class="calc-hint">Dieser Rechner braucht JavaScript.</p></noscript>
+          <p class="calc-note">Eine Schätzung für Erwachsene, keine medizinische Beratung.</p>
+        </section>
+        <aside class="calc-bridge card"><div><h2>Dein Körper in Gym Twins</h2><p>Beim Einrichten von Gym Twins schätzt „Für mich berechnen“ dein Körperfett aus Größe, Gewicht und Alter, ausgehend vom selben BMI.</p></div><a class="store-badge" data-store-badge data-ct="calc-bmi"><img src="/Assets/icon.png" alt="" class="store-badge__icon" width="40" height="40"><span class="store-badge__text"><small>Bald verfügbar</small><strong>im App Store</strong></span></a></aside>
+        <section class="ex-block card"><h2>BMI-Kategorien für Erwachsene</h2><table class="calc-table"><caption>Weltgesundheitsorganisation</caption><thead><tr><th scope="col">BMI</th><th scope="col">Kategorie</th></tr></thead><tbody><tr><td>Unter 18,5</td><td>Untergewicht</td></tr><tr><td>18,5 bis 24,9</td><td>Normalgewicht</td></tr><tr><td>25 bis 29,9</td><td>Übergewicht</td></tr><tr><td>30 und mehr</td><td>Adipositas</td></tr></tbody></table></section><section class="ex-block card"><h2>Was der BMI übersieht</h2><ul><li><strong>Muskeln.</strong> Der BMI sieht nur das Gewicht. Wer viel Muskelmasse hat, kann bei niedrigem Körperfett trotzdem als übergewichtig gelten.</li><li><strong>Wo das Fett sitzt.</strong> Zwei Menschen mit gleichem BMI können ihr Fett sehr unterschiedlich verteilt haben.</li><li><strong>Alter und Lebensphase.</strong> Diese Kategorien gelten für Erwachsene. Kinder und Jugendliche brauchen alters- und geschlechtsspezifische Tabellen, und in der Schwangerschaft ist der BMI nicht anwendbar.</li></ul></section><section class="ex-block card"><h2>BMI oder Körperfett?</h2><p>Nutz den BMI für einen schnellen Check und um einen Trend zu verfolgen. Wenn du mit Gewichten trainierst, sagt dir eine <a href="/de/koerperfett-rechner/">Körperfett-Schätzung</a> per Maßband mehr über deinen Fortschritt als der BMI.</p></section><section class="ex-block card"><h2>BMI in Gym Twins</h2><p>Beim Einrichten von Gym Twins schätzt „Für mich berechnen“ dein Körperfett aus Größe, Gewicht und Alter, und diese Schätzung geht vom selben BMI aus. Sie gilt ab 18 Jahren.</p></section>
+        <aside class="ex-cta card"><div><h2>Probier es in Gym Twins aus</h2><p>Plane deine Trainingstage, halte deine Serie und sieh zu, wie dein Pixel-Zwilling wächst, vom Einsteiger bis zum Bestien-Modus.</p></div><a class="store-badge" data-store-badge data-ct="calc-bmi"><img src="/Assets/icon.png" alt="" class="store-badge__icon" width="40" height="40"><span class="store-badge__text"><small>Bald verfügbar</small><strong>im App Store</strong></span></a></aside>
+        <section class="faq guide-faq"><h2>Fragen</h2><details class="card"><summary>Was ist ein gesunder BMI?</summary><div class="faq-answer"><p>Bei Erwachsenen sieht die Weltgesundheitsorganisation einen BMI von 18,5 bis 24,9 als gesund an.</p></div></details><details class="card"><summary>Ist der BMI aussagekräftig, wenn ich Krafttraining mache?</summary><div class="faq-answer"><p>Nur bedingt. Muskeln sind schwer, deshalb kann der BMI bei jemandem mit wenig Körperfett Übergewicht anzeigen. Besser ist eine Körperfett-Schätzung per Maßband.</p></div></details><details class="card"><summary>Können Kinder diesen BMI-Rechner nutzen?</summary><div class="faq-answer"><p>Nein. Kinder und Jugendliche brauchen BMI-Tabellen für ihr Alter und Geschlecht. Dieser Rechner ist für Erwachsene.</p></div></details></section>
+        <section class="ex-related"><h2>Als Nächstes lesen</h2><ul class="guide-links"><li><a href="/de/koerperfett-rechner/">Körperfettrechner</a></li><li><a href="/de/kalorienrechner/">Kalorien- und Makrorechner</a></li><li><a href="/de/kontakt/">Support und FAQ</a></li></ul></section>
+      </div>
+    </article>
+    <script type="module" src="/js/calculators.mjs"></script>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <img src="/Assets/icon.png" alt="" class="footer-logo" width="44" height="44">
+                    <div>
+                        <span class="footer-name">Gym Twins</span>
+                        <span class="footer-tag">Gym-Serien-Tracker für iPhone</span>
+                    </div>
+                </div>
+                <nav class="footer-links" aria-label="Fußbereich">
+                    <a href="/de/uebungen/">Übungen</a>
+                    <a href="/de/trainingsplaene/">Pläne</a>
+                    <a href="/de/workout-serien-tracker/">Workout-Serien-Tracker</a>
+                    <a href="/de/ratgeber/">Ratgeber</a>
+                    <a href="/de/rechner/">Rechner</a>
+                    <a href="/de/kontakt/">Support</a>
+                    <a href="/privacy.html">Datenschutzerklärung (Englisch)</a>
+                    <a href="/consumer-health-data.html">Datenschutzerklärung für Verbrauchergesundheitsdaten (Englisch)</a>
+                    <a href="/terms.html">Nutzungsbedingungen (Englisch)</a>
+                </nav>
+            </div>
+            <nav class="lang-switch" aria-label="Sprache"><a href="/bmi-calculator/" hreflang="en" lang="en">English</a><a href="/de/bmi-rechner/" hreflang="de" lang="de" aria-current="page">Deutsch</a><a href="/fr/calculateur-imc/" hreflang="fr" lang="fr">Français</a><a href="/ja/bmi-keisan/" hreflang="ja" lang="ja">日本語</a><a href="/ko/bmi-gyesangi/" hreflang="ko" lang="ko">한국어</a><a href="/pt-br/calculadora-de-imc/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a><a href="/es/calculadora-imc/" hreflang="es" lang="es">Español</a><a href="/it/calcolo-bmi/" hreflang="it" lang="it">Italiano</a><a href="/nl/bmi-berekenen/" hreflang="nl" lang="nl">Nederlands</a></nav>
+            <p class="footer-copyright">&copy; 2026 Asım Can Yağız. Alle Rechte vorbehalten.</p>
+        </div>
+    </footer>
+
+    <script id="gt-i18n" type="application/json">{"calc.bmiLabel": "BMI", "calc.healthyRange": "Gesundes Gewicht für deine Größe: {low} bis {high} {unit}", "calc.proteinPerDay": "Eiweiß pro Tag", "calc.perMeal": "Etwa {g} g pro Mahlzeit bei {meals} Mahlzeiten", "calc.perKg": "{rate} g pro kg Körpergewicht", "calc.perSide": "auf jeder Seite", "calc.justBar": "Nur die Stange", "calc.loaded": "Auf der Stange: {total} {unit}", "calc.closest": "Am nächsten mit Standardscheiben: {total} {unit}, also {diff} {unit} unter deinem Ziel.", "calc.lighterThanBar": "Gib ein Gewicht ein, das schwerer als die Stange ist.", "badge.download": "Laden", "badge.qrAlt": "QR-Code: Scanne ihn mit der iPhone-Kamera, um Gym Twins im App Store zu laden", "badge.aria": "Gym Twins im App Store laden", "badge.alt": "Laden im App Store", "calc.tapeNeedsSex": "Die Maßband-Methode hat eine Formel für Männer und eine für Frauen. Wähl eine aus oder nutz die Methode mit Größe und Gewicht.", "calc.adultsEstimate": "Diese Schätzung gilt für Erwachsene ab 18 Jahren.", "calc.adultsCalculator": "Dieser Rechner ist für Erwachsene ab 18 Jahren.", "calc.bodyFat": "Körperfett", "calc.about": "Etwa {n} %", "calc.percent": "{n} %", "calc.bmiLine": "BMI {bmi}: {category}", "calc.perDay": "pro Tag", "calc.kcal": "{n} kcal", "calc.protein": "Eiweiß", "calc.carbs": "Kohlenhydrate", "calc.fat": "Fett", "calc.grams": "{n} g", "calc.maintenance": "Erhaltungsbedarf (TDEE): {n} kcal", "calc.bmr": "Grundumsatz (BMR): {n} kcal", "calc.floor": "Auf das Minimum von {n} Kalorien pro Tag angehoben.", "calc.lowBmi": "Dein BMI liegt unter 18,5, deshalb bleibt es beim Erhaltungsbedarf statt bei einem Defizit.", "calc.repsRange": "Gib 1 bis 12 Wiederholungen ein. Darüber werden die Formeln unzuverlässig.", "calc.oneRm": "geschätztes Einwiederholungsmaximum", "calc.brzycki": "Brzycki: {value}", "calc.weightUnit": "{n} {unit}", "calc.tableCaption": "Trainingsgewichte", "calc.tablePct": "% vom 1RM", "calc.tableWeight": "Gewicht", "calc.tableReps": "Etwa so viele Wiederholungen", "cat.Underweight": "Untergewicht", "cat.Healthy weight": "Normalgewicht", "cat.Overweight": "Übergewicht", "cat.Obesity": "Adipositas", "cat.Essential fat": "Essenzielles Fett", "cat.Athletes": "Leistungssport", "cat.Fitness": "Fitness", "cat.Average": "Durchschnitt", "cat.Obese": "Adipös"}</script>
+<script src="/js/main.js"></script>
+</body>
+</html>

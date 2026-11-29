@@ -29,6 +29,16 @@ const DEFAULTS = {
   "calc.tablePct": "% of 1RM",
   "calc.tableWeight": "Weight",
   "calc.tableReps": "About this many reps",
+  "calc.bmiLabel": "BMI",
+  "calc.healthyRange": "Healthy weight for your height: {low} to {high} {unit}",
+  "calc.proteinPerDay": "of protein a day",
+  "calc.perMeal": "About {g} g per meal over {meals} meals",
+  "calc.perKg": "{rate} g per kg of body weight",
+  "calc.perSide": "on each side",
+  "calc.justBar": "Just the bar",
+  "calc.loaded": "On the bar: {total} {unit}",
+  "calc.closest": "Closest with standard plates: {total} {unit}, {diff} {unit} under your target.",
+  "calc.lighterThanBar": "Enter a weight heavier than the bar.",
   "cat.Underweight": "Underweight",
   "cat.Healthy weight": "Healthy weight",
   "cat.Overweight": "Overweight",
@@ -73,7 +83,7 @@ function heightCm(form, units) {
 const kg = (form, name, units) => (units === "imperial" ? calc.kgFromLb(value(form, name)) : value(form, name));
 const cm = (form, name, units) => (units === "imperial" ? calc.cmFromIn(value(form, name)) : value(form, name));
 
-const WEIGHTS = ["weight", "lifted"];
+const WEIGHTS = ["weight", "lifted", "target"];
 const LENGTHS = ["neck", "waist", "hip"];
 
 /** Keeps what was typed when the Units switch flips: converts every filled field. */
@@ -112,7 +122,43 @@ function bmiLine(h, w) {
   return Number.isFinite(b) && b > 8 && b < 90 ? [t("calc.bmiLine", { bmi: fmt(b, 1), category: cat(calc.bmiCategory(b)) })] : [];
 }
 
+const RATE = { loseFat: 2.0, buildMuscle: 1.8, getStronger: 1.8, stayFit: 1.6 };
+
 const RENDER = {
+  bmi(form) {
+    const units = choice(form, "units");
+    const h = heightCm(form, units);
+    const w = kg(form, "weight", units);
+    const b = calc.bmi(h, w);
+    if (!(Number.isFinite(b) && b > 8 && b < 90)) return "";
+    const range = calc.healthyWeightRange(h);
+    const unit = units === "imperial" ? "lb" : "kg";
+    const show = (v) => fmt(units === "imperial" ? calc.lbFromKg(v) : v, 1);
+    return big(fmt(b, 1), t("calc.bmiLabel"), cat(calc.bmiCategory(b))) +
+      list(range ? [t("calc.healthyRange", { low: show(range.low), high: show(range.high), unit })] : []);
+  },
+  protein(form) {
+    const units = choice(form, "units");
+    const goal = form.elements.goal.value;
+    const g = calc.proteinGrams(kg(form, "weight", units), goal);
+    if (g === null) return "";
+    const meals = Number(form.elements.meals.value);
+    return big(t("calc.grams", { n: fmt(g) }), t("calc.proteinPerDay")) +
+      list([t("calc.perMeal", { g: fmt(Math.round(g / meals)), meals }), t("calc.perKg", { rate: fmt(RATE[goal], 1) })]);
+  },
+  plates(form) {
+    const unit = choice(form, "units") === "imperial" ? "lb" : "kg";
+    const target = value(form, "target");
+    const bar = Number(unit === "lb" ? form.elements.barLb.value : form.elements.barKg.value);
+    if (!Number.isFinite(target)) return "";
+    const r = calc.plates(target, bar, unit);
+    if (!r) return hint(t("calc.lighterThanBar"));
+    const w = (n) => n.toLocaleString(LANG, { maximumFractionDigits: 2 }); // 2.5 and 1.25, never 2.50
+    const sideText = r.perSide.length ? r.perSide.map((p) => t("calc.weightUnit", { n: w(p), unit })).join(" + ") : t("calc.justBar");
+    const lines = [t("calc.loaded", { total: w(r.loaded), unit })];
+    if (r.loaded < target) lines.push(t("calc.closest", { total: w(r.loaded), diff: w(Math.round((target - r.loaded) * 100) / 100), unit }));
+    return big(sideText, r.perSide.length ? t("calc.perSide") : "") + list(lines);
+  },
   bodyfat(form) {
     const units = choice(form, "units");
     const sex = choice(form, "sex");

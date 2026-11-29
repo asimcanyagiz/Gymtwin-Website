@@ -1,0 +1,5 @@
+{
+ "bmi-calculator/": "calcolo-bmi/",
+ "protein-calculator/": "calcolo-proteine/",
+ "plate-calculator/": "calcolo-dischi-bilanciere/"
+}

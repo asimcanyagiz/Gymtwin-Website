@@ -136,3 +136,31 @@ export function percentTable(oneRm, unit) {
   }
   return rows;
 }
+
+/** The weight range of a healthy BMI (18.5 to 24.9) for a height. */
+export function healthyWeightRange(heightCm) {
+  if (!within(heightCm, HEIGHT_CM)) return null;
+  const m2 = (heightCm / 100) ** 2;
+  return { low: 18.5 * m2, high: 24.9 * m2 };
+}
+
+/** Daily protein in grams: the app's grams per kg of body weight for the goal (NutritionRules.proteinPerKg). */
+export function proteinGrams(weightKg, goal) {
+  if (!within(weightKg, WEIGHT_KG)) return null;
+  return Math.round(weightKg * (PROTEIN_PER_KG[goal] ?? 1.6));
+}
+
+const PLATES = { kg: [25, 20, 15, 10, 5, 2.5, 1.25], lb: [45, 35, 25, 10, 5, 2.5] };
+
+/** Plates for each side of the bar, largest first, loading as close to the target as possible without going over. */
+export function plates(target, bar, unit) {
+  if (!(Number.isFinite(target) && Number.isFinite(bar)) || bar <= 0 || target < bar) return null;
+  let left = Math.round(((target - bar) / 2) * 100); // hundredths, so 1.25 adds up exactly
+  const perSide = [];
+  for (const p of PLATES[unit] ?? PLATES.kg) {
+    const w = Math.round(p * 100);
+    while (left >= w) { perSide.push(p); left -= w; }
+  }
+  const side = perSide.reduce((s, p) => s + Math.round(p * 100), 0) / 100;
+  return { perSide, loaded: bar + 2 * side };
+}
