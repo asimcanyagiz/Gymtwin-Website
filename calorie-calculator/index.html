@@ -13,6 +13,7 @@
     <meta property="og:title" content="Calorie Calculator for Gym Training: TDEE and Macros">
     <meta property="og:description" content="Work out your daily calories and your protein, carbs and fat from your training days and goal, with the Mifflin-St Jeor formula the Gym Twins app also uses.">
     <meta property="og:image" content="https://gymtwins.com/Assets/og-image.png">
+    <meta property="og:locale" content="en_US">
     <meta name="twitter:card" content="summary_large_image">
     <link rel="icon" type="image/png" href="../Assets/favicon.png">
     <link rel="apple-touch-icon" href="../Assets/apple-touch-icon.png">
@@ -20,7 +21,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800;900&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="../css/style.css">
-    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Calorie and macro calculator", "url": "https://gymtwins.com/calorie-calculator/", "description": "Work out your daily calories and your protein, carbs and fat from your training days and goal, with the Mifflin-St Jeor formula the Gym Twins app also uses.", "applicationCategory": "HealthApplication", "operatingSystem": "Any", "browserRequirements": "Requires JavaScript", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Calorie and macro calculator", "url": "https://gymtwins.com/calorie-calculator/", "description": "Work out your daily calories and your protein, carbs and fat from your training days and goal, with the Mifflin-St Jeor formula the Gym Twins app also uses.", "applicationCategory": "HealthApplication", "operatingSystem": "Any", "browserRequirements": "Requires JavaScript", "inLanguage": "en", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script>
     <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is TDEE?", "acceptedAnswer": {"@type": "Answer", "text": "Total daily energy expenditure: the calories you burn in a day, your resting energy (BMR) times an activity factor. Eating about that much keeps your weight steady."}}, {"@type": "Question", "name": "How many calories do I need to build muscle?", "acceptedAnswer": {"@type": "Answer", "text": "A small surplus works for most people. This calculator adds 10% to your maintenance calories for the build muscle goal."}}, {"@type": "Question", "name": "Why won't the calculator go below 1,200 calories?", "acceptedAnswer": {"@type": "Answer", "text": "Very low intakes are hard to sustain and can be unsafe without supervision, so the target stops at 1,200 calories a day for women and 1,500 for everyone else."}}]}</script>
     <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://gymtwins.com/"}, {"@type": "ListItem", "position": 2, "name": "Calculators", "item": "https://gymtwins.com/calculators/"}, {"@type": "ListItem", "position": 3, "name": "Calorie and macro calculator"}]}</script>
 </head>
@@ -58,26 +59,7 @@
           </div>
         </header>
         <section class="calc card" aria-label="Calorie and macro calculator">
-        <form class="calc-form" data-calc="calories" novalidate>
-          <fieldset class="calc-seg"><legend>Units</legend>
-            <label><input type="radio" name="units" value="metric" checked><span>Metric (kg, cm)</span></label>
-            <label><input type="radio" name="units" value="imperial"><span>US (lb, in)</span></label>
-          </fieldset>
-          <fieldset class="calc-seg"><legend>Sex</legend>
-            <label><input type="radio" name="sex" value="male" checked><span>Male</span></label>
-            <label><input type="radio" name="sex" value="female"><span>Female</span></label>
-            <label><input type="radio" name="sex" value="unspecified"><span>Prefer not to say</span></label>
-          </fieldset>
-          <div class="calc-grid">
-          <div class="calc-field"><label for="age">Age</label><div class="calc-input"><input id="age" name="age" type="number" inputmode="numeric" step="1" min="18" max="120"><span class="calc-unit">years</span></div></div>
-          <div class="calc-field"><label for="heightCm">Height</label><div class="calc-input" data-show="metric"><input id="heightCm" name="heightCm" type="number" inputmode="decimal" step="any" min="0"><span class="calc-unit">cm</span></div><div class="calc-input calc-input--pair" data-show="imperial" hidden><input id="heightFt" name="heightFt" type="number" inputmode="numeric" step="1" min="0" aria-label="Height, feet"><span class="calc-unit">ft</span><input name="heightIn" type="number" inputmode="decimal" step="any" min="0" aria-label="Height, inches"><span class="calc-unit">in</span></div></div>
-          <div class="calc-field"><label for="weight">Weight</label><div class="calc-input"><input id="weight" name="weight" type="number" inputmode="decimal" step="any" min="0" ><span class="calc-unit" data-metric="kg" data-imperial="lb">kg</span></div></div>
-          <div class="calc-field"><label for="trainingDays">Training days a week</label><select id="trainingDays" name="trainingDays"><option value="0">0</option><option value="1">1</option><option value="2">2</option><option value="3" selected>3</option><option value="4">4</option><option value="5">5</option><option value="6">6</option><option value="7">7</option></select></div>
-          <div class="calc-field"><label for="goal">Goal</label><select id="goal" name="goal">
-            <option value="buildMuscle">Build muscle</option><option value="loseFat">Lose fat</option>
-            <option value="getStronger">Get stronger</option><option value="stayFit" selected>Stay fit</option></select></div>
-          </div>
-        </form>
+        <form class="calc-form" data-calc="calories" novalidate><fieldset class="calc-seg"><legend>Units</legend><label><input type="radio" name="units" value="metric" checked><span>Metric (kg, cm)</span></label><label><input type="radio" name="units" value="imperial"><span>US (lb, in)</span></label></fieldset><fieldset class="calc-seg"><legend>Sex</legend><label><input type="radio" name="sex" value="male" checked><span>Male</span></label><label><input type="radio" name="sex" value="female"><span>Female</span></label><label><input type="radio" name="sex" value="unspecified"><span>Prefer not to say</span></label></fieldset><div class="calc-grid"><div class="calc-field"><label for="age">Age</label><div class="calc-input"><input id="age" name="age" type="text" inputmode="numeric" autocomplete="off"><span class="calc-unit">years</span></div></div><div class="calc-field"><label for="heightCm">Height</label><div class="calc-input" data-show="metric"><input id="heightCm" name="heightCm" type="text" inputmode="decimal" autocomplete="off"><span class="calc-unit">cm</span></div><div class="calc-input calc-input--pair" data-show="imperial" hidden><input id="heightFt" name="heightFt" type="text" inputmode="numeric" autocomplete="off" aria-label="Height, feet"><span class="calc-unit">ft</span><input name="heightIn" type="text" inputmode="decimal" autocomplete="off" aria-label="Height, inches"><span class="calc-unit">in</span></div></div><div class="calc-field"><label for="weight">Weight</label><div class="calc-input"><input id="weight" name="weight" type="text" inputmode="decimal" autocomplete="off"><span class="calc-unit" data-metric="kg" data-imperial="lb">kg</span></div></div><div class="calc-field"><label for="trainingDays">Training days a week</label><select id="trainingDays" name="trainingDays"><option value="0">0</option><option value="1">1</option><option value="2">2</option><option value="3" selected>3</option><option value="4">4</option><option value="5">5</option><option value="6">6</option><option value="7">7</option></select></div><div class="calc-field"><label for="goal">Goal</label><select id="goal" name="goal"><option value="buildMuscle">Build muscle</option><option value="loseFat">Lose fat</option><option value="getStronger">Get stronger</option><option value="stayFit" selected>Stay fit</option></select></div></div></form>
           <div class="calc-out" aria-live="polite"><p class="calc-hint">Fill in the fields to see your result.</p></div>
           <noscript><p class="calc-hint">This calculator needs JavaScript.</p></noscript>
           <p class="calc-note">An estimate for adults, not medical advice.</p>

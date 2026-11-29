@@ -16,16 +16,73 @@ const APP_STORE_URL = '';
 const APPLE_BADGE_SRC =
     'https://toolbox.marketingtools.apple.com/api/v2/badges/download-on-the-app-store/black/en-us';
 
+/* ---------------------------------------------------------------
+   Strings. English defaults live here (tools/i18n_export.py reads the
+   block between the markers as the source for translators); a page in
+   another language carries its own strings in <script id="gt-i18n">.
+--------------------------------------------------------------- */
+/* i18n-defaults:start */
+const DEFAULTS = {
+    "badge.aria": "Download Gym Twins on the App Store",
+    "badge.alt": "Download on the App Store",
+    "demo.levels": ["Beginner", "Starter Pump", "Consistent Grinder", "Iron Mode", "Beast Mode"],
+    "demo.ariaTwin": "Your twin at level {level}, {name}",
+    "demo.ariaTwinTired": "Your twin at level {level}, {name}, looking tired",
+    "demo.level": "Lv {level} · {name}",
+    "demo.streakAria.one": "Streak: {n} day",
+    "demo.streakAria.other": "Streak: {n} days",
+    "demo.tired.one": "💤 Tired · {n} day left",
+    "demo.tired.other": "💤 Tired · {n} days left",
+    "demo.maxLevel": "Max level",
+    "demo.next": "Next: {name}",
+    "demo.today": "Today: {day} · {kind}",
+    "demo.gymDay": "gym day",
+    "demo.restDay": "rest day",
+    "demo.noShrink": "Three days without a workout. Your twin is already a Beginner, so it can't shrink further.",
+    "demo.shrank": "Three days without a workout. Your twin shrank to Lv {level} {name}.",
+    "demo.recovered": "Workout logged. Your twin recovered and kept its level. Streak: {n}.",
+    "demo.logged": "Workout logged. +XP, and your streak is {n}.",
+    "demo.recoveredEvolved": "Recovered and evolved! Your twin is now Lv {level} {name}.",
+    "demo.evolved": "Evolution! Your twin is now Lv {level} {name}.",
+    "demo.checkedIn": "Rest day checked in. Streak: {n}.",
+    "demo.checkedInTired": "Rest day checked in. Streak: {n}. Still tired: only a workout brings it back.",
+    "demo.missedAgain.one": "Another missed day. Log a workout within {n} day or your twin shrinks.",
+    "demo.missedAgain.other": "Another missed day. Log a workout within {n} days or your twin shrinks.",
+    "demo.broken": "Streak broken. Your twin is tired. A workout in the next 3 days brings it back.",
+    "demo.nothing": "Nothing to lose yet. Start a streak with your next workout or check-in."
+};
+/* i18n-defaults:end */
+
+const LANG = document.documentElement.lang || 'en';
+const STRINGS = (() => {
+    const island = document.getElementById('gt-i18n');
+    try { return island ? JSON.parse(island.textContent) : {}; } catch (_) { return {}; }
+})();
+const PLURAL = new Intl.PluralRules(LANG);
+
+/* A string by key, with {name} placeholders filled from vars */
+function t(key, vars) {
+    const raw = STRINGS[key] ?? DEFAULTS[key] ?? key;
+    if (!vars || typeof raw !== 'string') return raw;
+    return raw.replace(/\{(\w+)\}/g, (_, k) => (k in vars ? String(vars[k]) : ''));
+}
+
+/* The .one / .other form of a key for the count n */
+function tn(key, n, vars) {
+    const form = PLURAL.select(n) === 'one' ? 'one' : 'other';
+    return t(key + '.' + form, { n, ...vars });
+}
+
 function initStoreBadges() {
     if (!APP_STORE_URL) return; // still "coming soon": keep the placeholder pill
 
     document.querySelectorAll('[data-store-badge]').forEach((badge) => {
         badge.setAttribute('href', APP_STORE_URL);
-        badge.setAttribute('aria-label', 'Download Gym Twins on the App Store');
+        badge.setAttribute('aria-label', t('badge.aria'));
         badge.classList.add('is-live');
         const img = document.createElement('img');
         img.src = APPLE_BADGE_SRC;
-        img.alt = 'Download on the App Store';
+        img.alt = t('badge.alt');
         img.width = 160;
         img.height = 54;
         badge.replaceChildren(img);
@@ -163,10 +220,12 @@ function initSmoothScroll() {
    The demo uses 2 workouts per level so visitors can see an evolution
    quickly. Real XP comes from the minutes you train.
 --------------------------------------------------------------- */
-const LEVEL_NAMES = ['Beginner', 'Starter Pump', 'Consistent Grinder', 'Iron Mode', 'Beast Mode'];
+const LEVEL_NAMES = t('demo.levels');
 // Frames per sheet, read from the PNG widths (64px per frame)
 const SHEET_FRAMES = { idle: [6, 7, 6, 8, 6], flex: [7, 8, 5, 9, 8] };
-const WEEK_DAYS = ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'];
+// Monday first; 2024-01-01 was a Monday
+const WEEK_DAYS = Array.from({ length: 7 }, (_, i) =>
+    new Intl.DateTimeFormat(LANG, { weekday: 'long', timeZone: 'UTC' }).format(new Date(Date.UTC(2024, 0, 1 + i))));
 const GYM_DAYS = [true, false, true, false, true, true, false]; // Mon, Wed, Fri, Sat
 const XP_PER_WORKOUT = 50;     // percent of the bar
 const RECOVERY_DAYS = 3;
@@ -211,10 +270,9 @@ function initTwinDemo() {
     function showSheet(kind) {
         sheetKind = kind;
         const lv = state.level;
-        el.sprite.style.backgroundImage = "url('Assets/sprites/twin-lv" + lv + '-' + kind + ".png')";
+        el.sprite.style.backgroundImage = "url('/Assets/sprites/twin-lv" + lv + '-' + kind + ".png')";
         el.sprite.style.setProperty('--frames', SHEET_FRAMES[kind][lv - 1]);
-        el.sprite.setAttribute('aria-label', 'Your twin at level ' + lv + ', ' + LEVEL_NAMES[lv - 1] +
-            (state.tired ? ', looking tired' : ''));
+        el.sprite.setAttribute('aria-label', t(state.tired ? 'demo.ariaTwinTired' : 'demo.ariaTwin', { level: lv, name: LEVEL_NAMES[lv - 1] }));
     }
 
     /* Play the flex animation for a moment, then go back to idle */
@@ -236,17 +294,17 @@ function initTwinDemo() {
     /* Draw everything from state */
     function render() {
         const isGymDay = GYM_DAYS[state.day];
-        el.level.textContent = 'Lv ' + state.level + ' · ' + LEVEL_NAMES[state.level - 1];
+        el.level.textContent = t('demo.level', { level: state.level, name: LEVEL_NAMES[state.level - 1] });
         el.streak.textContent = '🔥 ' + state.streak;
-        el.streak.setAttribute('aria-label', 'Streak: ' + state.streak + (state.streak === 1 ? ' day' : ' days'));
+        el.streak.setAttribute('aria-label', tn('demo.streakAria', state.streak));
         el.tired.hidden = !state.tired;
-        el.tired.textContent = '💤 Tired · ' + state.daysLeft + (state.daysLeft === 1 ? ' day left' : ' days left');
+        el.tired.textContent = tn('demo.tired', state.daysLeft);
         el.stage.classList.toggle('is-tired', state.tired);
 
         const maxed = state.level === 5;
         el.xpFill.style.width = (maxed ? 100 : state.xp) + '%';
         el.xpBar.setAttribute('aria-valuenow', String(maxed ? 100 : state.xp));
-        el.xpLabel.textContent = maxed ? 'Max level' : 'Next: ' + LEVEL_NAMES[state.level];
+        el.xpLabel.textContent = maxed ? t('demo.maxLevel') : t('demo.next', { name: LEVEL_NAMES[state.level] });
 
         // Week strip: plan icon, result of past days, ring on today
         el.week.forEach((li, i) => {
@@ -263,7 +321,9 @@ function initTwinDemo() {
         // Gym day: Log workout is the main action. Rest day: check-in is.
         const dayName = document.createElement('strong');
         dayName.textContent = WEEK_DAYS[state.day];
-        el.day.replaceChildren('Today: ', dayName, ' · ' + (isGymDay ? 'gym day' : 'rest day'));
+        // "Today: {day} · {kind}" with the day name in bold, wherever the language puts it
+        const [before, after] = t('demo.today', { kind: t(isGymDay ? 'demo.gymDay' : 'demo.restDay'), day: '\u0000' }).split('\u0000');
+        el.day.replaceChildren(before, dayName, after ?? '');
         el.btnCheckin.hidden = isGymDay;
         el.btnWorkout.classList.toggle('btn--primary', isGymDay);
         el.btnWorkout.classList.toggle('btn--block', isGymDay);
@@ -285,12 +345,12 @@ function initTwinDemo() {
         if (state.daysLeft > 0) return null;
         state.tired = false;
         if (state.level === 1) {
-            return 'Three days without a workout. Your twin is already a Beginner, so it can\'t shrink further.';
+            return t('demo.noShrink');
         }
         state.level -= 1;
         state.xp = 0;
         playEffect('is-shrinking', 1000);
-        return 'Three days without a workout. Your twin shrank to Lv ' + state.level + ' ' + LEVEL_NAMES[state.level - 1] + '.';
+        return t('demo.shrank', { level: state.level, name: LEVEL_NAMES[state.level - 1] });
     }
 
     function logWorkout() {
@@ -300,9 +360,9 @@ function initTwinDemo() {
         state.streak += 1;
         state.tired = false;
         if (recovered) {
-            msg = 'Workout logged. Your twin recovered and kept its level. Streak: ' + state.streak + '.';
+            msg = t('demo.recovered', { n: state.streak });
         } else {
-            msg = 'Workout logged. +XP, and your streak is ' + state.streak + '.';
+            msg = t('demo.logged', { n: state.streak });
         }
 
         if (state.level < 5) {
@@ -311,8 +371,7 @@ function initTwinDemo() {
                 state.level += 1;
                 state.xp = 0;
                 // Keep the recovery news when both happen on the same workout
-                msg = (recovered ? 'Recovered and evolved! ' : 'Evolution! ') +
-                    'Your twin is now Lv ' + state.level + ' ' + LEVEL_NAMES[state.level - 1] + '.';
+                msg = t(recovered ? 'demo.recoveredEvolved' : 'demo.evolved', { level: state.level, name: LEVEL_NAMES[state.level - 1] });
                 playEffect('is-evolving', 1400);
             }
         }
@@ -323,29 +382,27 @@ function initTwinDemo() {
     function restCheckIn() {
         state.marks[state.day] = 'rested';
         state.streak += 1;
-        const msg = 'Rest day checked in. Streak: ' + state.streak + '.';
         if (state.tired) {
             // A check-in keeps the day, but only a workout cures tiredness
-            return countDownTired() || msg + ' Still tired: only a workout brings it back.';
+            return countDownTired() || t('demo.checkedInTired', { n: state.streak });
         }
-        return msg;
+        return t('demo.checkedIn', { n: state.streak });
     }
 
     function skipDay() {
         state.marks[state.day] = 'missed';
         if (state.tired) {
             state.streak = 0;
-            return countDownTired() || 'Another missed day. Log a workout within ' + state.daysLeft +
-                (state.daysLeft === 1 ? ' day' : ' days') + ' or your twin shrinks.';
+            return countDownTired() || tn('demo.missedAgain', state.daysLeft);
         }
         if (state.streak >= 1) {
             state.streak = 0;
             state.tired = true;
             state.daysLeft = RECOVERY_DAYS;
             showSheet('idle');
-            return 'Streak broken. Your twin is tired. A workout in the next 3 days brings it back.';
+            return t('demo.broken');
         }
-        return 'Nothing to lose yet. Start a streak with your next workout or check-in.';
+        return t('demo.nothing');
     }
 
     // Wire the buttons: run the action, move to the next day, redraw

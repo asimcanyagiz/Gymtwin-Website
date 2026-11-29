@@ -7,6 +7,7 @@
 - the use-case guides (tools/guides.py), the articles and the guides hub (tools/articles.py)
 - the calculators and their hub (tools/calculators.py; the math is js/calc.mjs, tested by tools/test_calc.mjs)
 - contact.html: the FAQPage JSON-LD block, read from the page's own <details> FAQ
+- every other language (tools/i18n.py): /de/, /fr/, ... from i18n/<lang>/*.json, with hreflang in the pages and the sitemap
 - sitemap.xml: every indexable page, lastmod from the last git commit that touched it
 
 GitHub Pages serves the repository as it is, so the output is committed.
@@ -39,22 +40,42 @@ def url_for(rel):
     return SITE + rel
 
 
+_DATES = None
+
+
 def lastmod(rel):
-    """Date of the last commit that touched the file; today for a file with uncommitted changes."""
-    path = ROOT / rel
-    dirty = subprocess.run(["git", "status", "--porcelain", "--", rel], cwd=ROOT, capture_output=True, text=True).stdout.strip()
-    if not dirty:
-        d = subprocess.run(["git", "log", "-1", "--format=%cs", "--", rel], cwd=ROOT, capture_output=True, text=True).stdout.strip()
-        if d:
-            return d
-    return datetime.date.today().isoformat()
+    """Date of the last commit that touched the file; today for a file with uncommitted or new changes."""
+    global _DATES
+    if _DATES is None:
+        dirty = subprocess.run(["git", "status", "--porcelain", "--untracked-files=all"], cwd=ROOT, capture_output=True, text=True).stdout
+        _DATES = {"dirty": {line[3:].strip().strip('"') for line in dirty.splitlines()}, "dated": {}}
+        log = subprocess.run(["git", "log", "--format=%x00%cs", "--name-only"], cwd=ROOT, capture_output=True, text=True).stdout
+        date = None
+        for line in log.splitlines():
+            if line.startswith("\x00"):
+                date = line[1:]
+            elif line and line not in _DATES["dated"]:
+                _DATES["dated"][line] = date
+    if rel in _DATES["dirty"] or any(rel.startswith(d) for d in _DATES["dirty"] if d.endswith("/")):
+        return datetime.date.today().isoformat()
+    return _DATES["dated"].get(rel) or datetime.date.today().isoformat()
 
 
 def build_sitemap():
+    import i18n
     rows = []
     for rel in page_files():
-        rows.append(f"  <url>\n    <loc>{html.escape(url_for(rel))}</loc>\n    <lastmod>{lastmod(rel)}</lastmod>\n  </url>")
-    xml = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "\n".join(rows) + "\n</urlset>\n"
+        u = url_for(rel)
+        en_path = i18n.OWNER.get(u[len(SITE):], u[len(SITE):])
+        alts = i18n.alternates(en_path)
+        links = ""
+        if len(alts) > 1:
+            ordered = sorted(alts.items(), key=lambda x: i18n.LANGS.index(x[0]))
+            links = "".join(f'\n    <xhtml:link rel="alternate" hreflang="{l}" href="{html.escape(a)}"/>' for l, a in ordered)
+            links += f'\n    <xhtml:link rel="alternate" hreflang="x-default" href="{html.escape(alts["en"])}"/>'
+        rows.append(f"  <url>\n    <loc>{html.escape(u)}</loc>\n    <lastmod>{lastmod(rel)}</lastmod>{links}\n  </url>")
+    xml = ('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '
+           'xmlns:xhtml="http://www.w3.org/1999/xhtml">\n' + "\n".join(rows) + "\n</urlset>\n")
     (ROOT / "sitemap.xml").write_text(xml, encoding="utf-8")
     return len(rows)
 
@@ -68,12 +89,12 @@ FAQ_START = "<!-- faq-jsonld:start (tools/build.py) -->"
 FAQ_END = "<!-- faq-jsonld:end -->"
 
 
-def build_faq_jsonld():
-    path = ROOT / "contact.html"
+def build_faq_jsonld(path=None):
+    path = path or ROOT / "contact.html"
     src = path.read_text(encoding="utf-8")
     pairs = re.findall(r"<summary>(.*?)</summary>\s*<div class=\"faq-answer\">(.*?)</div>\s*</details>", src, re.S)
     if not pairs:
-        raise SystemExit("contact.html: no FAQ found")
+        raise SystemExit(f"{path}: no FAQ found")
     data = {
         "@context": "https://schema.org",
         "@type": "FAQPage",
@@ -91,21 +112,52 @@ def build_faq_jsonld():
     return len(pairs)
 
 
+def register_routes(app, langs):
+    """Every page's path in every language, before any page is written (links and hreflang need all of them)."""
+    import i18n, guides, articles, calculators, exercises
+    pages = ["", "contact.html", "guides/", "calculators/"] + [p["slug"] + "/" for p in guides.PAGES + articles.ARTICLES + calculators.CALCS]
+    for lang in langs:
+        slugs = json.loads((i18n.I18N / lang / "slugs.json").read_text(encoding="utf-8"))
+        for en_path in pages:
+            if en_path == "":
+                i18n.register("", lang, i18n.DIR[lang])
+                continue
+            if en_path not in slugs:
+                raise SystemExit(f"{lang}: no slug for {en_path!r} in i18n/{lang}/slugs.json")
+            i18n.register(en_path, lang, i18n.DIR[lang] + slugs[en_path])
+        exercises.register_routes(app, lang, slugs)
+
+
 def main():
+    import shutil
+    import i18n
     ap = argparse.ArgumentParser()
-    ap.add_argument("--app", help="path to the Gym Twins app repository (regenerates exercises/)")
+    ap.add_argument("--app", help="path to the Gym Twins app repository (regenerates exercises/ and every other language)")
     args = ap.parse_args()
-    if args.app:
+    langs = [l for l in i18n.FOREIGN if (i18n.I18N / l / "slugs.json").exists()]
+    app = pathlib.Path(args.app).resolve() if args.app else None
+    if langs and not app:
+        raise SystemExit("other languages need --app (their exercise pages come from the app's translations)")
+    register_routes(app, langs)
+    for lang in i18n.FOREIGN:
+        folder = ROOT / i18n.DIR[lang]
+        if folder.is_dir():
+            shutil.rmtree(folder)
+    import guides, articles, calculators, static_i18n
+    if app:
         import exercises
-        n = exercises.generate(pathlib.Path(args.app).resolve(), ROOT)
-        print(f"exercises: {n} pages")
-    import guides
+        print(f"exercises: {exercises.generate(app, ROOT)} pages")
     print(f"guides: {guides.generate(ROOT)} pages")
-    import articles
     print(f"articles: {articles.generate(ROOT)} pages (with the guides hub)")
-    import calculators
     print(f"calculators: {calculators.generate(ROOT)} pages (with the calculators hub)")
+    static_i18n.update_english(ROOT)
     print(f"faq: {build_faq_jsonld()} questions")
+    for lang in langs:
+        import exercises
+        n = exercises.generate_lang(app, ROOT, lang) + guides.generate(ROOT, lang) + articles.generate(ROOT, lang) + calculators.generate(ROOT, lang)
+        static_i18n.localize(ROOT, "index.html", lang)
+        build_faq_jsonld(static_i18n.localize(ROOT, "contact.html", lang))
+        print(f"{lang}: {n + 2} pages")
     print(f"sitemap: {build_sitemap()} urls")
 
 

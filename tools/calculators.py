@@ -4,35 +4,9 @@ The math lives in js/calc.mjs (tested by tools/test_calc.mjs with node); js/calc
 BMI body-fat rules are the Gym Twins app's own, so the site and the app give the same numbers. Every fact about the app here is also
 on the home page or the support page (same rule as tools/guides.py); change them together.
 """
-from layout import e, head, navbar, footer, store_badge, breadcrumbs, frames, SITE
-from guides import faq_ld, TWIN
-
-UNITS = """<fieldset class="calc-seg"><legend>Units</legend>
-            <label><input type="radio" name="units" value="metric" checked><span>Metric (kg, cm)</span></label>
-            <label><input type="radio" name="units" value="imperial"><span>US (lb, in)</span></label>
-          </fieldset>"""
-
-SEX = """<fieldset class="calc-seg"><legend>Sex</legend>
-            <label><input type="radio" name="sex" value="male" checked><span>Male</span></label>
-            <label><input type="radio" name="sex" value="female"><span>Female</span></label>
-            <label><input type="radio" name="sex" value="unspecified"><span>Prefer not to say</span></label>
-          </fieldset>"""
-
-
-def num(name, label, unit_metric, unit_imperial, attrs="", extra=""):
-    """A number field whose unit suffix follows the Units switch."""
-    return (f'<div class="calc-field"{extra}><label for="{name}">{label}</label><div class="calc-input">'
-            f'<input id="{name}" name="{name}" type="number" inputmode="decimal" step="any" min="0" {attrs}>'
-            f'<span class="calc-unit" data-metric="{unit_metric}" data-imperial="{unit_imperial}">{unit_metric}</span></div></div>')
-
-
-HEIGHT = ('<div class="calc-field"><label for="heightCm">Height</label>'
-          '<div class="calc-input" data-show="metric"><input id="heightCm" name="heightCm" type="number" inputmode="decimal" step="any" min="0"><span class="calc-unit">cm</span></div>'
-          '<div class="calc-input calc-input--pair" data-show="imperial" hidden>'
-          '<input id="heightFt" name="heightFt" type="number" inputmode="numeric" step="1" min="0" aria-label="Height, feet"><span class="calc-unit">ft</span>'
-          '<input name="heightIn" type="number" inputmode="decimal" step="any" min="0" aria-label="Height, inches"><span class="calc-unit">in</span></div></div>')
-
-AGE = '<div class="calc-field"{extra}><label for="age">Age</label><div class="calc-input"><input id="age" name="age" type="number" inputmode="numeric" step="1" min="18" max="120"><span class="calc-unit">years</span></div></div>'
+import i18n
+from layout import e, head, navbar, footer, store_badge, breadcrumbs, frames, link, ui, SITE
+from guides import faq_ld, twin, cta
 
 ACE_TABLE = """<table class="calc-table"><caption>Body fat ranges (American Council on Exercise)</caption>
 <thead><tr><th scope="col">Range</th><th scope="col">Men</th><th scope="col">Women</th></tr></thead>
@@ -44,12 +18,72 @@ ACTIVITY_TABLE = """<table class="calc-table"><caption>Activity factor by traini
 <thead><tr><th scope="col">Training days a week</th><th scope="col">Factor</th></tr></thead>
 <tbody><tr><td>0</td><td>1.2</td></tr><tr><td>1-2</td><td>1.375</td></tr><tr><td>3-4</td><td>1.55</td></tr><tr><td>5-6</td><td>1.725</td></tr><tr><td>7</td><td>1.8</td></tr></tbody></table>"""
 
-GOALS = """<div class="calc-field"><label for="goal">Goal</label><select id="goal" name="goal">
-            <option value="buildMuscle">Build muscle</option><option value="loseFat">Lose fat</option>
-            <option value="getStronger">Get stronger</option><option value="stayFit" selected>Stay fit</option></select></div>"""
+def L(lang, key, english):
+    return e(ui(lang, f"ui.calc.{key}", english))
 
-DAYS = ('<div class="calc-field"><label for="trainingDays">Training days a week</label><select id="trainingDays" name="trainingDays">'
-        + "".join(f'<option value="{d}"{" selected" if d == 3 else ""}>{d}</option>' for d in range(8)) + '</select></div>')
+
+def seg(lang, legend_key, legend, name, options, checked):
+    opts = "".join(f'<label><input type="radio" name="{name}" value="{v}"{" checked" if v == checked else ""}><span>{L(lang, k, t)}</span></label>'
+                   for v, k, t in options)
+    return f'<fieldset class="calc-seg"><legend>{L(lang, legend_key, legend)}</legend>{opts}</fieldset>'
+
+
+def units(lang, short=False):
+    if short:
+        return seg(lang, "units", "Units", "units", [("metric", "kg", "kg"), ("imperial", "lb", "lb")], "metric")
+    return seg(lang, "units", "Units", "units", [("metric", "metric", "Metric (kg, cm)"), ("imperial", "us", "US (lb, in)")], "metric")
+
+
+def sex(lang):
+    return seg(lang, "sex", "Sex", "sex", [("male", "male", "Male"), ("female", "female", "Female"), ("unspecified", "unspecified", "Prefer not to say")], "male")
+
+
+def num(lang, name, key, label, unit_metric, unit_imperial, extra=""):
+    """A number field whose unit suffix follows the Units switch."""
+    return (f'<div class="calc-field"{extra}><label for="{name}">{L(lang, key, label)}</label><div class="calc-input">'
+            f'<input id="{name}" name="{name}" type="text" inputmode="decimal" autocomplete="off">'
+            f'<span class="calc-unit" data-metric="{unit_metric}" data-imperial="{unit_imperial}">{unit_metric}</span></div></div>')
+
+
+def height(lang):
+    return (f'<div class="calc-field"><label for="heightCm">{L(lang, "height", "Height")}</label>'
+            '<div class="calc-input" data-show="metric"><input id="heightCm" name="heightCm" type="text" inputmode="decimal" autocomplete="off"><span class="calc-unit">cm</span></div>'
+            '<div class="calc-input calc-input--pair" data-show="imperial" hidden>'
+            f'<input id="heightFt" name="heightFt" type="text" inputmode="numeric" autocomplete="off" aria-label="{L(lang, "heightFt", "Height, feet")}"><span class="calc-unit">ft</span>'
+            f'<input name="heightIn" type="text" inputmode="decimal" autocomplete="off" aria-label="{L(lang, "heightIn", "Height, inches")}"><span class="calc-unit">in</span></div></div>')
+
+
+def age(lang, extra=""):
+    return (f'<div class="calc-field"{extra}><label for="age">{L(lang, "age", "Age")}</label><div class="calc-input"><input id="age" name="age" type="text" '
+            f'inputmode="numeric" autocomplete="off"><span class="calc-unit">{L(lang, "years", "years")}</span></div></div>')
+
+
+def goals(lang):
+    opts = [("buildMuscle", "goalBuild", "Build muscle"), ("loseFat", "goalLose", "Lose fat"), ("getStronger", "goalStronger", "Get stronger"), ("stayFit", "goalFit", "Stay fit")]
+    return (f'<div class="calc-field"><label for="goal">{L(lang, "goal", "Goal")}</label><select id="goal" name="goal">'
+            + "".join(f'<option value="{v}"{" selected" if v == "stayFit" else ""}>{L(lang, k, t)}</option>' for v, k, t in opts) + "</select></div>")
+
+
+def days(lang):
+    return (f'<div class="calc-field"><label for="trainingDays">{L(lang, "days", "Training days a week")}</label><select id="trainingDays" name="trainingDays">'
+            + "".join(f'<option value="{d}"{" selected" if d == 3 else ""}>{d}</option>' for d in range(8)) + '</select></div>')
+
+
+def form(kind, lang):
+    if kind == "bodyfat":
+        method = seg(lang, "method", "Method", "method", [("tape", "tape", "Tape measure"), ("bmi", "hw", "Height and weight")], "tape")
+        fields = (age(lang, ' data-method="bmi" hidden') + height(lang) + num(lang, "weight", "weight", "Weight", "kg", "lb")
+                  + num(lang, "neck", "neck", "Neck", "cm", "in", ' data-method="tape"') + num(lang, "waist", "waist", "Waist", "cm", "in", ' data-method="tape"')
+                  + num(lang, "hip", "hips", "Hips", "cm", "in", ' data-method="tape" data-sex="female" hidden'))
+        return f'<form class="calc-form" data-calc="bodyfat" novalidate>{units(lang)}{method}{sex(lang)}<div class="calc-grid">{fields}</div></form>'
+    if kind == "calories":
+        fields = age(lang) + height(lang) + num(lang, "weight", "weight", "Weight", "kg", "lb") + days(lang) + goals(lang)
+        return f'<form class="calc-form" data-calc="calories" novalidate>{units(lang)}{sex(lang)}<div class="calc-grid">{fields}</div></form>'
+    reps = (f'<div class="calc-field"><label for="reps">{L(lang, "reps", "Reps")}</label><div class="calc-input"><input id="reps" name="reps" type="text" '
+            'inputmode="numeric" autocomplete="off"><span class="calc-unit">1-12</span></div></div>')
+    fields = num(lang, "lifted", "lifted", "Weight lifted", "kg", "lb") + reps
+    return f'<form class="calc-form" data-calc="onerm" novalidate>{units(lang, short=True)}<div class="calc-grid">{fields}</div></form>'
+
 
 CALCS = [
     {
@@ -61,22 +95,7 @@ CALCS = [
         "h1": "Body fat calculator",
         "twin": ("twin-lv4-flex", "A level 4 twin flexing"),
         "answer": "Pick a method. The tape measure method (US Navy) uses your height, neck and waist, plus your hips for women, and is usually the closer of the two. The height and weight method estimates body fat from your BMI, age and sex: it's quick, but it can't tell muscle from fat. Both give an estimate, not a measurement.",
-        "form": f"""<form class="calc-form" data-calc="bodyfat" novalidate>
-          {UNITS}
-          <fieldset class="calc-seg"><legend>Method</legend>
-            <label><input type="radio" name="method" value="tape" checked><span>Tape measure</span></label>
-            <label><input type="radio" name="method" value="bmi"><span>Height and weight</span></label>
-          </fieldset>
-          {SEX}
-          <div class="calc-grid">
-          {AGE.format(extra=' data-method="bmi" hidden')}
-          {HEIGHT}
-          {num("weight", "Weight", "kg", "lb")}
-          {num("neck", "Neck", "cm", "in", extra=' data-method="tape"')}
-          {num("waist", "Waist", "cm", "in", extra=' data-method="tape"')}
-          {num("hip", "Hips", "cm", "in", extra=' data-method="tape" data-sex="female" hidden')}
-          </div>
-        </form>""",
+        "form": "bodyfat",
         "sections": [
             ("How to measure for the tape method", "<ul><li><strong>Neck:</strong> just below the Adam's apple, with the tape sloping slightly down to the front.</li><li><strong>Waist:</strong> men at the navel; women at the narrowest point, usually above the navel.</li><li><strong>Hips</strong> (women): at the widest point of the buttocks.</li><li>Keep the tape snug but not pressing into the skin, stand relaxed and don't pull your stomach in.</li><li>Measure in the morning before you eat, take each reading twice and use the average.</li></ul>"),
             ("What the result means", f"<p>Body fat ranges are wide, and a number in the middle of the table is normal. Use the same method each time and watch the trend over a few weeks rather than a single reading.</p>{ACE_TABLE}"),
@@ -99,17 +118,7 @@ CALCS = [
         "h1": "Calorie and macro calculator for gym training",
         "twin": ("twin-lv3-idle", "A level 3 twin ready to eat"),
         "answer": "Your daily calories start from your resting energy (BMR, from the Mifflin-St Jeor formula), multiplied by how many days a week you train, then adjusted for your goal: 10% more to build muscle, 15% less to lose fat. Protein follows your body weight, fat is a quarter of the calories and carbs fill the rest. It's the same method the Gym Twins app uses for its daily target.",
-        "form": f"""<form class="calc-form" data-calc="calories" novalidate>
-          {UNITS}
-          {SEX}
-          <div class="calc-grid">
-          {AGE.format(extra='')}
-          {HEIGHT}
-          {num("weight", "Weight", "kg", "lb")}
-          {DAYS}
-          {GOALS}
-          </div>
-        </form>""",
+        "form": "calories",
         "sections": [
             ("How the number is worked out", f"<p><strong>BMR</strong> (Mifflin-St Jeor): 10 × weight in kg + 6.25 × height in cm − 5 × age, plus 5 for men or minus 161 for women. Without a sex it uses the midpoint, minus 78.</p><p><strong>Maintenance (TDEE)</strong> is BMR times an activity factor from your training days:</p>{ACTIVITY_TABLE}<p><strong>Your target</strong> is maintenance times 1.10 to build muscle, 1.05 to get stronger, 0.85 to lose fat or 1.0 to stay fit, rounded to the nearest 10 calories.</p>"),
             ("Built-in safety rails", "<ul><li>The target never goes below 1,200 calories a day for women and 1,500 for everyone else.</li><li>With a BMI under 18.5, the lose fat goal keeps you at maintenance instead of a deficit.</li><li>It's for adults 18 and over. It isn't medical advice: if you are pregnant, have a medical condition or a history of disordered eating, talk to a doctor or dietitian first.</li></ul>"),
@@ -133,16 +142,7 @@ CALCS = [
         "h1": "One-rep max calculator",
         "twin": ("twin-lv5-flex", "A level 5 twin flexing"),
         "answer": "Enter a weight and how many clean reps you did with it, up to 12. The calculator estimates the most you could lift once with the Epley formula, with Brzycki for comparison, then lists training weights from 55% to 100% of it with the reps to expect. You never have to test a true max to use it.",
-        "form": f"""<form class="calc-form" data-calc="onerm" novalidate>
-          <fieldset class="calc-seg"><legend>Units</legend>
-            <label><input type="radio" name="units" value="metric" checked><span>kg</span></label>
-            <label><input type="radio" name="units" value="imperial"><span>lb</span></label>
-          </fieldset>
-          <div class="calc-grid">
-          {num("lifted", "Weight lifted", "kg", "lb")}
-          <div class="calc-field"><label for="reps">Reps</label><div class="calc-input"><input id="reps" name="reps" type="number" inputmode="numeric" step="1" min="1" max="12"><span class="calc-unit">1-12</span></div></div>
-          </div>
-        </form>""",
+        "form": "onerm",
         "sections": [
             ("How it's calculated", "<ul><li><strong>Epley:</strong> weight × (1 + reps ÷ 30).</li><li><strong>Brzycki:</strong> weight × 36 ÷ (37 − reps).</li></ul><p>The two agree closely at low reps and drift apart as the reps go up. Past about 12 reps neither is reliable, so the calculator stops there. A set of 3 to 6 reps gives the best estimate.</p>"),
             ("Get a good input", "<p>Use a recent set with good form that ended close to failure, with one or two reps left at most. Count the bar: the weight is everything you lifted, bar and plates. Work out each lift on its own; a bench press max says nothing about your squat.</p>"),
@@ -159,24 +159,28 @@ CALCS = [
 ]
 
 
-def app_ld(c):
-    url = f"{SITE}{c['slug']}/"
+def app_ld(c, lang="en"):
+    url = i18n.url(f"{c['slug']}/", lang) if lang != "en" else f"{SITE}{c['slug']}/"
     return {"@context": "https://schema.org", "@type": "WebApplication", "name": c["name"], "url": url, "description": c["desc"],
             "applicationCategory": "HealthApplication", "operatingSystem": "Any", "browserRequirements": "Requires JavaScript",
-            "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}
+            "inLanguage": lang, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}
 
 
-def page(c):
+def page(c, lang="en"):
+    en_path = f'{c["slug"]}/'
+    c = i18n.localized_page(c, lang)
     sheet, label = c["twin"]
     sections = "".join(f'<section class="ex-block card"><h2>{e(h)}</h2>{body}</section>' for h, body in c["sections"])
     faq = "".join(f'<details class="card"><summary>{e(q)}</summary><div class="faq-answer"><p>{e(ans)}</p></div></details>' for q, ans in c["faq"])
-    more = "".join(f'<li><a href="../{href}">{e(text)}</a></li>' for href, text in c["links"])
-    ld = [app_ld(c), faq_ld(c["faq"]), breadcrumbs([("Home", SITE), ("Calculators", f"{SITE}calculators/"), (c["name"], None)])]
+    more = "".join(f'<li><a href="{link(lang, 1, href)}">{e(text)}</a></li>' for href, text in c["links"])
+    home, calcs = ui(lang, "ui.home", "Home"), ui(lang, "ui.calculators", "Calculators")
+    hub_url = i18n.url("calculators/", lang) if lang != "en" else f"{SITE}calculators/"
+    ld = [app_ld(c, lang), faq_ld(c["faq"]), breadcrumbs([(home, i18n.home_url(lang)), (calcs, hub_url), (c["name"], None)])]
     body = f'''    <article class="ex">
       <div class="container ex-wrap">
-        <nav class="crumbs" aria-label="Breadcrumb"><a href="../">Home</a> / <a href="../calculators/">Calculators</a></nav>
+        <nav class="crumbs" aria-label="{ui(lang, "ui.breadcrumb", "Breadcrumb")}"><a href="{link(lang, 1, "")}">{home}</a> / <a href="{link(lang, 1, "calculators/")}">{calcs}</a></nav>
         <header class="ex-head">
-          <div class="ex-art card guide-twin">{TWIN.format(label=label, sheet=sheet, frames=frames(sheet))}</div>
+          <div class="ex-art card guide-twin">{twin(sheet, label, lang)}</div>
           <div>
             <span class="section-kicker">{e(c["kicker"])}</span>
             <h1>{e(c["h1"])}</h1>
@@ -184,54 +188,76 @@ def page(c):
           </div>
         </header>
         <section class="calc card" aria-label="{e(c["name"])}">
-        {c["form"]}
-          <div class="calc-out" aria-live="polite"><p class="calc-hint">Fill in the fields to see your result.</p></div>
-          <noscript><p class="calc-hint">This calculator needs JavaScript.</p></noscript>
-          <p class="calc-note">An estimate for adults, not medical advice.</p>
+        {form(c["form"], lang)}
+          <div class="calc-out" aria-live="polite"><p class="calc-hint">{L(lang, "empty", "Fill in the fields to see your result.")}</p></div>
+          <noscript><p class="calc-hint">{L(lang, "noscript", "This calculator needs JavaScript.")}</p></noscript>
+          <p class="calc-note">{L(lang, "note", "An estimate for adults, not medical advice.")}</p>
         </section>
         {sections}
-        <aside class="ex-cta card"><div><h2>Try it in Gym Twins</h2><p>Plan your gym days, keep the streak and watch your pixel twin grow, from Beginner to Beast Mode.</p></div>{store_badge(1)}</aside>
-        <section class="faq guide-faq"><h2>Questions</h2>{faq}</section>
-        <section class="ex-related"><h2>Read next</h2><ul class="guide-links">{more}</ul></section>
+        {cta(lang)}
+        <section class="faq guide-faq"><h2>{ui(lang, "ui.questions", "Questions")}</h2>{faq}</section>
+        <section class="ex-related"><h2>{ui(lang, "ui.readNext", "Read next")}</h2><ul class="guide-links">{more}</ul></section>
       </div>
     </article>
-    <script type="module" src="../js/calculators.mjs"></script>
+    <script type="module" src="{"../" if lang == "en" else "/"}js/calculators.mjs"></script>
 '''
-    return head(c["title"], c["desc"], f'{c["slug"]}/', 1, ld) + navbar(1) + body + footer(1)
+    return head(c["title"], c["desc"], en_path, 1, ld, lang=lang) + navbar(1, None, lang) + body + footer(1, lang, en_path, strings=("badge.", "calc.", "cat."))
 
 
-def hub():
-    items = "".join(f'<li><a href="../{c["slug"]}/">{e(c["name"])}</a><br><span class="hub-desc">{e(c["desc"])}</span></li>' for c in CALCS)
-    title = "Free Gym Calculators: Body Fat, Calories and 1RM | Gym Twins"
-    desc = "Free gym calculators: body fat and BMI, daily calories and macros for your training days and goal, and a one-rep max calculator with training percentages."
-    ld = [{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Gym calculators", "url": f"{SITE}calculators/",
+HUB = {
+    "title": "Free Gym Calculators: Body Fat, Calories and 1RM | Gym Twins",
+    "desc": "Free gym calculators: body fat and BMI, daily calories and macros for your training days and goal, and a one-rep max calculator with training percentages.",
+    "h1": "Gym calculators",
+    "answer": "Quick numbers for training: your body fat and BMI, how much to eat for your goal, and how heavy to go from your one-rep max. Free, in your browser, nothing is sent anywhere.",
+    "twin": "A level 2 twin flexing",
+    "list": "Calculators",
+    "guidesTitle": "Guides",
+    "guidesText": 'Want the why behind the numbers? Read the <a href="../guides/">gym guides</a>.',
+}
+
+
+def hub_keys():
+    return {f"hub.calculators.{k}": v for k, v in HUB.items()}
+
+
+def hub(lang="en"):
+    h = HUB if lang == "en" else {k: i18n.T(lang)(f"hub.calculators.{k}") for k in HUB}
+    if lang != "en":
+        h["guidesText"] = i18n.localize_links(h["guidesText"], "calculators/", lang)
+    calcs = [i18n.localized_page(c, lang) for c in CALCS]
+    items = "".join(f'<li><a href="{link(lang, 1, c["slug"] + "/")}">{e(c["name"])}</a><br><span class="hub-desc">{e(c["desc"])}</span></li>' for c in calcs)
+    page_url = (lambda s: i18n.url(s, lang)) if lang != "en" else (lambda s: f"{SITE}{s}")
+    home = ui(lang, "ui.home", "Home")
+    ld = [{"@context": "https://schema.org", "@type": "CollectionPage", "name": h["h1"], "url": page_url("calculators/"), "inLanguage": lang,
            "mainEntity": {"@type": "ItemList", "itemListElement": [
-               {"@type": "ListItem", "position": i + 1, "url": f"{SITE}{c['slug']}/", "name": c["name"]} for i, c in enumerate(CALCS)]}},
-          breadcrumbs([("Home", SITE), ("Calculators", None)])]
+               {"@type": "ListItem", "position": i + 1, "url": page_url(f"{c['slug']}/"), "name": c["name"]} for i, c in enumerate(calcs)]}},
+          breadcrumbs([(home, i18n.home_url(lang)), (ui(lang, "ui.calculators", "Calculators"), None)])]
     body = f'''    <article class="ex">
       <div class="container ex-wrap">
-        <nav class="crumbs" aria-label="Breadcrumb"><a href="../">Home</a></nav>
+        <nav class="crumbs" aria-label="{ui(lang, "ui.breadcrumb", "Breadcrumb")}"><a href="{link(lang, 1, "")}">{home}</a></nav>
         <header class="ex-head">
-          <div class="ex-art card guide-twin">{TWIN.format(label="A level 2 twin flexing", sheet="twin-lv2-flex", frames=frames("twin-lv2-flex"))}</div>
+          <div class="ex-art card guide-twin">{twin("twin-lv2-flex", h["twin"], lang)}</div>
           <div>
-            <span class="section-kicker">Calculators</span>
-            <h1>Gym calculators</h1>
-            <p class="ex-answer">Quick numbers for training: your body fat and BMI, how much to eat for your goal, and how heavy to go from your one-rep max. Free, in your browser, nothing is sent anywhere.</p>
+            <span class="section-kicker">{ui(lang, "ui.calculators", "Calculators")}</span>
+            <h1>{e(h["h1"])}</h1>
+            <p class="ex-answer">{h["answer"]}</p>
           </div>
         </header>
-        <section class="ex-block card"><h2>Calculators</h2><ul class="guide-links">{items}</ul></section>
-        <section class="ex-block card"><h2>Guides</h2><p>Want the why behind the numbers? Read the <a href="../guides/">gym guides</a>.</p></section>
-        <aside class="ex-cta card"><div><h2>Try it in Gym Twins</h2><p>Plan your gym days, keep the streak and watch your pixel twin grow, from Beginner to Beast Mode.</p></div>{store_badge(1)}</aside>
+        <section class="ex-block card"><h2>{e(h["list"])}</h2><ul class="guide-links">{items}</ul></section>
+        <section class="ex-block card"><h2>{e(h["guidesTitle"])}</h2><p>{h["guidesText"]}</p></section>
+        {cta(lang)}
       </div>
     </article>
 '''
-    return head(title, desc, "calculators/", 1, ld, og_type="website") + navbar(1) + body + footer(1)
+    return head(h["title"], h["desc"], "calculators/", 1, ld, og_type="website", lang=lang) + navbar(1, None, lang) + body + footer(1, lang, "calculators/")
 
 
-def generate(root):
+def generate(root, lang="en"):
     for c in CALCS:
-        (root / c["slug"]).mkdir(exist_ok=True)
-        (root / c["slug"] / "index.html").write_text(page(c), encoding="utf-8")
-    (root / "calculators").mkdir(exist_ok=True)
-    (root / "calculators" / "index.html").write_text(hub(), encoding="utf-8")
+        out = i18n.out_dir(root, f'{c["slug"]}/', lang)
+        out.mkdir(parents=True, exist_ok=True)
+        (out / "index.html").write_text(page(c, lang), encoding="utf-8")
+    out = i18n.out_dir(root, "calculators/", lang)
+    out.mkdir(parents=True, exist_ok=True)
+    (out / "index.html").write_text(hub(lang), encoding="utf-8")
     return len(CALCS) + 1

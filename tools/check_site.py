@@ -9,6 +9,8 @@
 - every <img> has an alt attribute; every JSON-LD block is valid JSON with an @context
 - sitemap.xml lists exactly the indexable pages; robots.txt names the sitemap
 - every sprite's --frames equals the frames in its sheet (the PNG width over the 64 px frame)
+- <html lang> matches the language folder; hreflang alternates include the page itself and x-default, and every alternate
+  is a page of this site in that language
 """
 import html.parser, json, pathlib, re, struct, sys, urllib.parse
 
@@ -30,11 +32,17 @@ class Page(html.parser.HTMLParser):
         self.imgs_without_alt = 0
         self.jsonld = []
         self._buf = []
+        self.lang = None
+        self.alternates = {}
 
     def handle_starttag(self, tag, attrs):
         a = dict(attrs)
         if "id" in a:
             self.ids.add(a["id"])
+        if tag == "html":
+            self.lang = a.get("lang")
+        if tag == "link" and a.get("rel") == "alternate" and "hreflang" in a:
+            self.alternates[a["hreflang"]] = a.get("href")
         if tag == "h1":
             self.h1 += 1
         elif tag == "title":
@@ -48,7 +56,7 @@ class Page(html.parser.HTMLParser):
         elif tag == "img" and "alt" not in a:
             self.imgs_without_alt += 1
         for key in ("href", "src"):
-            if key in a and a[key] is not None and not (tag == "link" and a.get("rel") == "canonical"):
+            if key in a and a[key] is not None and not (tag == "link" and a.get("rel") in ("canonical", "alternate")):
                 self.links.append(a[key])
 
     def handle_data(self, data):
@@ -78,14 +86,32 @@ def main():
             continue
         pages[rel] = parse(path)
     indexable = set(page_files())
+    import i18n
+    folder_lang = {i18n.DIR[l].rstrip("/"): l for l in i18n.FOREIGN}
     for rel, p in pages.items():
         err = lambda m: errors.append(f"{rel}: {m}")
+        expected_lang = folder_lang.get(rel.split("/")[0], "en")
+        if p.lang != expected_lang:
+            err(f'<html lang="{p.lang}">, expected "{expected_lang}"')
+        if p.alternates:
+            if p.alternates.get(expected_lang) != p.canonical:
+                err(f"hreflang {expected_lang} is not the page itself")
+            if "x-default" not in p.alternates:
+                err("hreflang without x-default")
+            for hl, target in p.alternates.items():
+                trel = target[len(SITE):] if target.startswith(SITE) else None
+                tfile = (trel + "index.html") if trel is not None and (trel == "" or trel.endswith("/")) else trel
+                if tfile is None or tfile not in pages:
+                    err(f"hreflang {hl} points at {target!r}, not a page of this site")
+                elif hl != "x-default" and pages[tfile].lang != hl:
+                    err(f"hreflang {hl} points at a page in {pages[tfile].lang}")
+        short_ok = expected_lang in ("ja", "ko")
         if p.h1 != 1:
             err(f"{p.h1} <h1> elements, expected 1")
         if not p.title or len(p.title) > 65:
             err(f"title {len(p.title)} chars: {p.title!r}")
         desc = p.meta.get("description", "")
-        if not 50 <= len(desc) <= 165:
+        if not (25 if short_ok else 50) <= len(desc) <= 165:
             err(f"meta description {len(desc)} chars (50-165)")
         if rel in indexable and p.canonical != url_for(rel):
             err(f"canonical {p.canonical!r} != {url_for(rel)!r}")
@@ -103,7 +129,7 @@ def main():
             u = urllib.parse.urlsplit(link)
             if u.scheme in ("http", "https", "mailto", "tel", "data") or link.startswith("//"):
                 continue
-            if rel == "404.html" and link.startswith("/"):
+            if link.startswith("/"):
                 target = ROOT / u.path.lstrip("/")
             else:
                 target = (base / u.path) if u.path else ROOT / rel

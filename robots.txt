@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://gymtwins.com/sitemap.xml
+Disallow: /i18n/
