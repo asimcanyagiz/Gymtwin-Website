@@ -5,6 +5,7 @@
 
 - exercises/: the exercise library, from the Gym Twins app's JSON files (only with --app)
 - the use-case guides (tools/guides.py), the articles and the guides hub (tools/articles.py)
+- the calculators and their hub (tools/calculators.py; the math is js/calc.mjs, tested by tools/test_calc.mjs)
 - contact.html: the FAQPage JSON-LD block, read from the page's own <details> FAQ
 - sitemap.xml: every indexable page, lastmod from the last git commit that touched it
 
@@ -102,6 +103,8 @@ def main():
     print(f"guides: {guides.generate(ROOT)} pages")
     import articles
     print(f"articles: {articles.generate(ROOT)} pages (with the guides hub)")
+    import calculators
+    print(f"calculators: {calculators.generate(ROOT)} pages (with the calculators hub)")
     print(f"faq: {build_faq_jsonld()} questions")
     print(f"sitemap: {build_sitemap()} urls")
 

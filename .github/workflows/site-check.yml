@@ -23,3 +23,5 @@ jobs:
           persist-credentials: false
       - name: Titles, descriptions, canonicals, links, JSON-LD and sitemap
         run: python3 tools/check_site.py
+      - name: Calculator math (js/calc.mjs)
+        run: node --test tools/test_calc.mjs
