@@ -162,6 +162,7 @@ def footer(depth, lang="en", page=None, strings=("badge.",)):
                 </nav>
             </div>{lang_switch(page, lang) if page is not None else ""}
             <p class="footer-copyright">&copy; 2026 Asım Can Yağız. {ui(lang, "ui.footer.rights", "All rights reserved.")}</p>
+            <p class="footer-legal">{ui(lang, "ui.footer.artwork", "The Gym Twins characters, pixel art and illustrations are protected by copyright. Do not copy, download or reuse them without our written permission.")}</p>
         </div>
     </footer>
 
