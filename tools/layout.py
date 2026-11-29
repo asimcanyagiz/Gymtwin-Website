@@ -90,6 +90,7 @@ def footer(depth):
                     <a href="{up}programs/">Programs</a>
                     <a href="{up}workout-streak-tracker/">Workout streak tracker</a>
                     <a href="{up}guides/">Guides</a>
+                    <a href="{up}calculators/">Calculators</a>
                     <a href="{up}contact.html">Support</a>
                     <a href="{up}privacy.html">Privacy Policy</a>
                     <a href="{up}consumer-health-data.html">Consumer Health Data Privacy Policy</a>
