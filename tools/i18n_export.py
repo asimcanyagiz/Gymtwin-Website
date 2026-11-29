@@ -41,6 +41,8 @@ def ui_keys(app):
         if app:
             import exercises
             exercises.generate(app, tmp)
+        import exercises
+        exercises.one_rm_line({"equipment": ["barbell"]}, "en", 2)  # used only on exercise pages, which need --app
     rec, layout.RECORD = layout.RECORD, None
     for label, key in layout.NAV_KEYS.items():
         rec[key] = label

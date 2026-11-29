@@ -104,7 +104,7 @@
                 </p>
                 <div class="hero-cta">
                     <!-- Store badge placeholder: js/main.js turns it into Apple's badge once APP_STORE_URL is set -->
-                    <a class="store-badge" data-store-badge>
+                    <a class="store-badge" data-store-badge data-ct="home-hero">
                         <img src="/Assets/icon.png" alt="" class="store-badge__icon" width="40" height="40"> <span class="store-badge__text"><small>Binnenkort</small><strong>in de App Store</strong></span>
                     </a>
                     <span class="hero-note">Voor iPhone · Abonnement</span>
@@ -407,6 +407,24 @@
         </div>
     </section>
 
+    <!-- ============================= FREE TOOLS ============================= -->
+    <section class="section" id="tools">
+        <div class="container">
+            <header class="section-head">
+                <span class="section-kicker">Gratis tools</span>
+                <h2 class="section-title">Plan je training, ook zonder de app</h2>
+            </header>
+            <ul class="tools-grid">
+                <li><a class="tool-card card" href="/nl/vetpercentage-berekenen/"><strong>Vetpercentage berekenen</strong><span>Met een meetlint of uit lengte en gewicht, samen met je BMI.</span></a></li>
+                <li><a class="tool-card card" href="/nl/caloriecalculator/"><strong>Calorie- en macrocalculator</strong><span>Dagelijkse calorieën, eiwitten, koolhydraten en vetten voor je trainingsdagen en je doel.</span></a></li>
+                <li><a class="tool-card card" href="/nl/1rm-berekenen/"><strong>One-rep-max-calculator</strong><span>Je geschatte maximum en trainingsgewichten van 55% tot 100%.</span></a></li>
+                <li><a class="tool-card card" href="/nl/oefeningen/"><strong>Oefeningenbibliotheek</strong><span>96 oefeningen met stap-voor-stap-uitleg en de spieren die ze trainen.</span></a></li>
+                <li><a class="tool-card card" href="/nl/trainingsschemas/"><strong>Trainingsschema's</strong><span>8 gratis schema's met sets, herhalingen en rusttijden.</span></a></li>
+                <li><a class="tool-card card" href="/nl/gidsen/"><strong>Sportgidsen</strong><span>Consequent blijven, gemiste dagen, rustdagen en een sportapp kiezen.</span></a></li>
+            </ul>
+        </div>
+    </section>
+
     <!-- ============================= PRIVACY BAND ============================= -->
     <section class="section" id="privacy" aria-labelledby="privacyTitle">
         <div class="container">
@@ -430,7 +448,7 @@
                  style="background-image: url('/Assets/sprites/twin-lv5-idle.png'); --frames: 6;"></div>
             <h2>Je twin wacht.</h2>
             <p>Gym Twins komt binnenkort naar de App Store voor iPhone.</p>
-            <a class="store-badge" data-store-badge>
+            <a class="store-badge" data-store-badge data-ct="home-final">
                 <img src="/Assets/icon.png" alt="" class="store-badge__icon" width="40" height="40"> <span class="store-badge__text"><small>Binnenkort</small><strong>in de App Store</strong></span>
             </a>
             <p class="fine-print">Gym Twins is een automatisch verlengend abonnement: per week met een gratis proefperiode van 3 dagen, of per jaar, en in de app kan ook een maandabonnement worden aangeboden. Prijzen zie je in de app voordat je koopt. Spot, Eten en AI-programma's zijn voor 18 jaar en ouder. Zie de <a href="/terms.html">gebruiksvoorwaarden (Engels)</a> en het <a href="/privacy.html">privacybeleid (Engels)</a>.</p>
@@ -470,7 +488,7 @@
     </footer>
 
     <!-- Scripts -->
-    <script id="gt-i18n" type="application/json">{"badge.aria": "Download Gym Twins in de App Store", "badge.alt": "Download in de App Store", "demo.levels": ["Beginner", "Startpomp", "Constante doorzetter", "IJzermodus", "Beestmodus"], "demo.ariaTwin": "Je twin op level {level}, {name}", "demo.ariaTwinTired": "Je twin op level {level}, {name}, ziet er moe uit", "demo.level": "Lv {level} · {name}", "demo.streakAria.one": "Reeks: {n} dag", "demo.streakAria.other": "Reeks: {n} dagen", "demo.tired.one": "💤 Moe · nog {n} dag", "demo.tired.other": "💤 Moe · nog {n} dagen", "demo.maxLevel": "Maxlevel", "demo.next": "Volgende: {name}", "demo.today": "Vandaag: {day} · {kind}", "demo.gymDay": "sportdag", "demo.restDay": "rustdag", "demo.noShrink": "Drie dagen zonder training. Je twin is al Beginner, dus hij kan niet verder krimpen.", "demo.shrank": "Drie dagen zonder training. Je twin is gekrompen naar Lv {level} {name}.", "demo.recovered": "Training gelogd. Je twin is hersteld en houdt zijn level. Reeks: {n}.", "demo.logged": "Training gelogd. +XP, en je reeks staat op {n}.", "demo.recoveredEvolved": "Hersteld en geëvolueerd! Je twin is nu Lv {level} {name}.", "demo.evolved": "Evolutie! Je twin is nu Lv {level} {name}.", "demo.checkedIn": "Rustdag ingecheckt. Reeks: {n}.", "demo.checkedInTired": "Rustdag ingecheckt. Reeks: {n}. Nog steeds moe: alleen een training brengt hem terug.", "demo.missedAgain.one": "Weer een gemiste dag. Log binnen {n} dag een training, anders krimpt je twin.", "demo.missedAgain.other": "Weer een gemiste dag. Log binnen {n} dagen een training, anders krimpt je twin.", "demo.broken": "Reeks gebroken. Je twin is moe. Een training in de komende 3 dagen brengt hem terug.", "demo.nothing": "Nog niets te verliezen. Start een reeks met je volgende training of check-in."}</script>
+    <script id="gt-i18n" type="application/json">{"badge.download": "Downloaden", "badge.qrAlt": "QR-code: scan met de camera van je iPhone om Gym Twins in de App Store te halen", "badge.aria": "Download Gym Twins in de App Store", "badge.alt": "Download in de App Store", "demo.levels": ["Beginner", "Startpomp", "Constante doorzetter", "IJzermodus", "Beestmodus"], "demo.ariaTwin": "Je twin op level {level}, {name}", "demo.ariaTwinTired": "Je twin op level {level}, {name}, ziet er moe uit", "demo.level": "Lv {level} · {name}", "demo.streakAria.one": "Reeks: {n} dag", "demo.streakAria.other": "Reeks: {n} dagen", "demo.tired.one": "💤 Moe · nog {n} dag", "demo.tired.other": "💤 Moe · nog {n} dagen", "demo.maxLevel": "Maxlevel", "demo.next": "Volgende: {name}", "demo.today": "Vandaag: {day} · {kind}", "demo.gymDay": "sportdag", "demo.restDay": "rustdag", "demo.noShrink": "Drie dagen zonder training. Je twin is al Beginner, dus hij kan niet verder krimpen.", "demo.shrank": "Drie dagen zonder training. Je twin is gekrompen naar Lv {level} {name}.", "demo.recovered": "Training gelogd. Je twin is hersteld en houdt zijn level. Reeks: {n}.", "demo.logged": "Training gelogd. +XP, en je reeks staat op {n}.", "demo.recoveredEvolved": "Hersteld en geëvolueerd! Je twin is nu Lv {level} {name}.", "demo.evolved": "Evolutie! Je twin is nu Lv {level} {name}.", "demo.checkedIn": "Rustdag ingecheckt. Reeks: {n}.", "demo.checkedInTired": "Rustdag ingecheckt. Reeks: {n}. Nog steeds moe: alleen een training brengt hem terug.", "demo.missedAgain.one": "Weer een gemiste dag. Log binnen {n} dag een training, anders krimpt je twin.", "demo.missedAgain.other": "Weer een gemiste dag. Log binnen {n} dagen een training, anders krimpt je twin.", "demo.broken": "Reeks gebroken. Je twin is moe. Een training in de komende 3 dagen brengt hem terug.", "demo.nothing": "Nog niets te verliezen. Start een reeks met je volgende training of check-in."}</script>
     <script src="/js/main.js"></script>
 </body>
 </html>

@@ -1,0 +1,21 @@
+{
+  "html.c5cd918215e1": "Kostenlose Tools",
+  "html.d3228b3294a9": "Plane dein Training, auch ohne die App",
+  "html.a3210d332c15": "<a class=\"tool-card card\" href=\"body-fat-calculator/\"><strong>Körperfettrechner</strong><span>Mit Maßband oder aus Größe und Gewicht, samt BMI.</span></a>",
+  "html.a3baa27aa715": "<a class=\"tool-card card\" href=\"calorie-calculator/\"><strong>Kalorien- und Makrorechner</strong><span>Tägliche Kalorien, Eiweiß, Kohlenhydrate und Fett für deine Trainingstage und dein Ziel.</span></a>",
+  "html.95369fc49c86": "<a class=\"tool-card card\" href=\"one-rep-max-calculator/\"><strong>Einwiederholungsmaximum-Rechner</strong><span>Dein geschätztes Maximum und Trainingsgewichte von 55 % bis 100 %.</span></a>",
+  "html.805c9c1d14b7": "<a class=\"tool-card card\" href=\"exercises/\"><strong>Übungsbibliothek</strong><span>96 Übungen mit Schritt-für-Schritt-Anleitungen und den beanspruchten Muskeln.</span></a>",
+  "html.46c40a25be7b": "<a class=\"tool-card card\" href=\"programs/\"><strong>Trainingspläne</strong><span>8 kostenlose Pläne mit Sätzen, Wiederholungen und Pausenzeiten.</span></a>",
+  "html.d53419191da7": "<a class=\"tool-card card\" href=\"guides/\"><strong>Gym-Ratgeber</strong><span>Dranbleiben, verpasste Tage, Ruhetage und die Wahl einer Gym-App.</span></a>",
+  "badge.download": "Laden",
+  "badge.qrAlt": "QR-Code: Scanne ihn mit der iPhone-Kamera, um Gym Twins im App Store zu laden",
+  "hub.guides.toolsTitle": "Kostenlose Rechner",
+  "hub.guides.toolsText": "Bring Zahlen ins Spiel: der <a href=\"../body-fat-calculator/\">Körperfettrechner</a>, der <a href=\"../calorie-calculator/\">Kalorien- und Makrorechner</a> und der <a href=\"../one-rep-max-calculator/\">Einwiederholungsmaximum-Rechner</a>.",
+  "ui.calc.bridge.bodyfat.body": "Beim Einrichten von Gym Twins fragt die App nach deinem Körperfett. „Für mich berechnen“ nutzt dieselbe Methode aus Größe und Gewicht wie diese Seite.",
+  "ui.calc.bridge.bodyfat.title": "Dein Körperfett in Gym Twins",
+  "ui.calc.bridge.calories.body": "Der Tab „Essen“ in Gym Twins legt dein tägliches Kalorienziel mit derselben Formel fest, aus deinem Profil und den Trainingstagen deines Plans, mit Zielen für Eiweiß, Kohlenhydrate und Fett daneben.",
+  "ui.calc.bridge.calories.title": "Verfolge dieses Ziel in Gym Twins",
+  "ui.calc.bridge.onerm.body": "In Gym Twins trägst du Gewicht und Wiederholungen jedes Satzes ein, und ein Programmtag startet mit den Sätzen, die du zuletzt geloggt hast.",
+  "ui.calc.bridge.onerm.title": "Schlag deine letzten Sätze in Gym Twins",
+  "ui.ex.oneRm": "Wie schwer solltest du gehen? <a href=\"{href}\">Schätze dein Einwiederholungsmaximum</a> aus einem aktuellen Satz."
+}

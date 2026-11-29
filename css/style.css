@@ -771,3 +771,20 @@ h1, h2, h3, h4 { font-weight: 900; line-height: 1.1; letter-spacing: -0.02em; co
 :lang(ja) { font-family: 'Nunito', 'Hiragino Sans', 'Hiragino Kaku Gothic ProN', 'Noto Sans JP', 'Yu Gothic', Meiryo, system-ui, sans-serif; }
 :lang(ko) { font-family: 'Nunito', 'Apple SD Gothic Neo', 'Noto Sans KR', 'Malgun Gothic', system-ui, sans-serif; }
 :lang(ja) .ex-head h1, :lang(ko) .ex-head h1, :lang(ja) .hero h1, :lang(ko) .hero h1 { word-break: keep-all; overflow-wrap: anywhere; }
+
+/* ---------------------------------------------------------------
+   21. Funnel: home tools grid, calculator-to-app bridge, desktop QR
+--------------------------------------------------------------- */
+.tools-grid { list-style: none; padding: 0; display: grid; gap: 14px; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); }
+.tool-card { display: flex; flex-direction: column; gap: 6px; padding: 20px; height: 100%; text-decoration: none; color: var(--ink-2); }
+.tool-card strong { font-size: 1.15rem; font-weight: 900; color: var(--orange-text); }
+.tool-card:hover { border-color: var(--border-warm); }
+.calc-bridge { display: grid; gap: 16px; align-items: center; padding: 22px 28px; margin-bottom: 16px; border-color: var(--border-warm); }
+.calc-bridge h2 { font-size: 1.2rem; margin-bottom: 6px; }
+.calc-bridge p { color: var(--ink-2); }
+@media (min-width: 720px) { .calc-bridge { grid-template-columns: 1fr auto; } }
+.ex-1rm { margin-top: 10px; }
+.ex-1rm a { color: var(--orange-text); font-weight: 800; }
+.store-live { display: inline-flex; align-items: center; gap: 14px; }
+.store-qr { display: none; }
+@media (min-width: 900px) and (hover: hover) { .store-qr { display: block; border-radius: 8px; background: #fff; } }

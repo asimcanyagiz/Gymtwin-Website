@@ -1,0 +1,21 @@
+{
+  "html.c5cd918215e1": "무료 도구",
+  "html.d3228b3294a9": "앱이 없어도 운동 계획을 세워요",
+  "html.a3210d332c15": "<a class=\"tool-card card\" href=\"body-fat-calculator/\"><strong>체지방 계산기</strong><span>줄자 또는 키와 몸무게로 계산하고, BMI도 확인해요.</span></a>",
+  "html.a3baa27aa715": "<a class=\"tool-card card\" href=\"calorie-calculator/\"><strong>칼로리와 영양소 계산기</strong><span>운동하는 날과 목표에 맞춘 하루 칼로리, 단백질, 탄수화물, 지방.</span></a>",
+  "html.95369fc49c86": "<a class=\"tool-card card\" href=\"one-rep-max-calculator/\"><strong>1RM 계산기</strong><span>추정 최대 중량과 55%부터 100%까지의 훈련 중량.</span></a>",
+  "html.805c9c1d14b7": "<a class=\"tool-card card\" href=\"exercises/\"><strong>운동 라이브러리</strong><span>96가지 운동을 단계별 자세 가이드와 자극되는 근육과 함께 소개해요.</span></a>",
+  "html.46c40a25be7b": "<a class=\"tool-card card\" href=\"programs/\"><strong>운동 루틴</strong><span>세트, 횟수, 휴식 시간이 담긴 무료 루틴 8개.</span></a>",
+  "html.d53419191da7": "<a class=\"tool-card card\" href=\"guides/\"><strong>헬스 가이드</strong><span>꾸준히 하는 법, 빠진 날, 휴식일, 헬스 앱 고르기.</span></a>",
+  "badge.download": "다운로드",
+  "badge.qrAlt": "QR 코드: iPhone 카메라로 스캔해서 App Store에서 Gym Twins를 받아 보세요",
+  "hub.guides.toolsTitle": "무료 계산기",
+  "hub.guides.toolsText": "숫자로 확인해 보세요: <a href=\"../body-fat-calculator/\">체지방 계산기</a>, <a href=\"../calorie-calculator/\">칼로리와 영양소 계산기</a>, <a href=\"../one-rep-max-calculator/\">1RM 계산기</a>.",
+  "ui.calc.bridge.bodyfat.body": "Gym Twins를 설정할 때 체지방률을 물어봐요. “자동 계산”은 이 페이지와 같은 키와 몸무게 방식을 사용해요.",
+  "ui.calc.bridge.bodyfat.title": "Gym Twins에서의 체지방",
+  "ui.calc.bridge.calories.body": "Gym Twins의 식단 탭은 이 공식과 같은 방식으로 프로필과 플랜의 운동하는 날을 바탕으로 하루 칼로리 목표를 정하고, 단백질, 탄수화물, 지방 목표도 함께 보여 줘요.",
+  "ui.calc.bridge.calories.title": "Gym Twins에서 이 목표를 기록하세요",
+  "ui.calc.bridge.onerm.body": "Gym Twins에서는 세트마다 중량과 횟수를 기록하고, 루틴의 운동하는 날은 지난번에 기록한 세트에서 시작해요.",
+  "ui.calc.bridge.onerm.title": "Gym Twins에서 지난 세트를 넘어서 보세요",
+  "ui.ex.oneRm": "얼마나 무겁게 들어야 할까요? 최근 세트로 <a href=\"{href}\">1RM을 추정</a>해 보세요."
+}

@@ -6,15 +6,16 @@
 
 /* ---------------------------------------------------------------
    App Store link
-   Gym Twins is not on the App Store yet. Leave this empty until launch;
-   when the app is live, paste its URL here (for example
-   'https://apps.apple.com/app/id0000000000') and every
-   [data-store-badge] element turns into Apple's official badge.
+   Before launch every [data-store-badge] is a "Coming soon" pill. Once
+   the app is live, tools/config.py puts <meta name="gt-store"> on every
+   page (the App Store URL with pt), and each badge becomes Apple's badge
+   in the page's language with its own campaign name: data-ct plus the
+   language (calc-1rm-de), so App Store Connect shows which pages bring
+   downloads. Desktop visitors also get a QR code next to the badge.
 --------------------------------------------------------------- */
-const APP_STORE_URL = '';
-
-const APPLE_BADGE_SRC =
-    'https://toolbox.marketingtools.apple.com/api/v2/badges/download-on-the-app-store/black/en-us';
+const STORE_META = document.querySelector('meta[name="gt-store"]');
+const APP_STORE_URL = STORE_META ? STORE_META.content : '';
+const BADGE_LOCALE = { en: 'en-us', de: 'de-de', fr: 'fr-fr', ja: 'ja-jp', ko: 'ko-kr', 'pt-BR': 'pt-br', es: 'es-es', it: 'it-it', nl: 'nl-nl' };
 
 /* ---------------------------------------------------------------
    Strings. English defaults live here (tools/i18n_export.py reads the
@@ -25,6 +26,8 @@ const APPLE_BADGE_SRC =
 const DEFAULTS = {
     "badge.aria": "Download Gym Twins on the App Store",
     "badge.alt": "Download on the App Store",
+    "badge.download": "Download",
+    "badge.qrAlt": "QR code: scan with your iPhone camera to get Gym Twins on the App Store",
     "demo.levels": ["Beginner", "Starter Pump", "Consistent Grinder", "Iron Mode", "Beast Mode"],
     "demo.ariaTwin": "Your twin at level {level}, {name}",
     "demo.ariaTwinTired": "Your twin at level {level}, {name}, looking tired",
@@ -73,19 +76,42 @@ function tn(key, n, vars) {
     return t(key + '.' + form, { n, ...vars });
 }
 
+function storeLink(ct) {
+    return APP_STORE_URL + '&ct=' + encodeURIComponent(ct + '-' + LANG);
+}
+
 function initStoreBadges() {
     if (!APP_STORE_URL) return; // still "coming soon": keep the placeholder pill
+    const badgeSrc = 'https://toolbox.marketingtools.apple.com/api/v2/badges/download-on-the-app-store/black/' + (BADGE_LOCALE[LANG] || 'en-us');
+    const desktop = window.matchMedia('(min-width: 900px) and (hover: hover)').matches;
 
     document.querySelectorAll('[data-store-badge]').forEach((badge) => {
-        badge.setAttribute('href', APP_STORE_URL);
+        badge.setAttribute('href', storeLink(badge.dataset.ct || 'site'));
         badge.setAttribute('aria-label', t('badge.aria'));
         badge.classList.add('is-live');
         const img = document.createElement('img');
-        img.src = APPLE_BADGE_SRC;
+        img.src = badgeSrc;
         img.alt = t('badge.alt');
         img.width = 160;
         img.height = 54;
         badge.replaceChildren(img);
+        if (desktop && !badge.parentElement.classList.contains('store-live')) {
+            // badge and QR side by side, in the badge's own place in the layout
+            const wrap = document.createElement('span');
+            wrap.className = 'store-live';
+            const qr = document.createElement('img');
+            qr.className = 'store-qr';
+            qr.src = '/Assets/qr-app-store.svg';
+            qr.alt = t('badge.qrAlt');
+            qr.width = 96;
+            qr.height = 96;
+            badge.before(wrap);
+            wrap.append(badge, qr);
+        }
+    });
+    document.querySelectorAll('.navbar-cta').forEach((cta) => {
+        cta.textContent = t('badge.download');
+        cta.setAttribute('href', storeLink('nav'));
     });
 }
 
@@ -110,7 +136,7 @@ function initTikTokWorkaround() {
             window.history.replaceState({}, '', newUrl);
         }
     } else if (fromTikTok) {
-        window.location.href = APP_STORE_URL;
+        window.location.href = storeLink('tiktok');
     }
 }
 

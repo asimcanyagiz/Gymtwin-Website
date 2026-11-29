@@ -305,7 +305,7 @@ def page(a, lang="en"):
           </div>
         </header>
         {sections}
-        {cta(lang)}
+        {cta(lang, ct="article")}
         <section class="faq guide-faq"><h2>{ui(lang, "ui.questions", "Questions")}</h2>{faq}</section>
         <section class="ex-related"><h2>{ui(lang, "ui.readNext", "Read next")}</h2><ul class="guide-links">{more}</ul></section>
       </div>
@@ -327,6 +327,8 @@ HUB = {
     "h1": "Gym guides",
     "answer": "Straight answers to the questions that come up when you train: how to stay consistent, what to do after a missed day, how to pick a program that fits your gym, and what to check before you pay for a gym app.",
     "twin": "A level 3 twin flexing",
+    "toolsTitle": "Free calculators",
+    "toolsText": 'Put numbers on it: the <a href="../body-fat-calculator/">body fat calculator</a>, the <a href="../calorie-calculator/">calorie and macro calculator</a> and the <a href="../one-rep-max-calculator/">one-rep max calculator</a>.',
 }
 
 
@@ -343,6 +345,7 @@ def hub(lang="en"):
     if missing or len(listed) != len(set(listed)):
         raise SystemExit(f"guides hub: every guide once, missing {missing}")
     h = HUB if lang == "en" else {k: i18n.T(lang)(f"hub.guides.{k}") for k in HUB}
+    tools_text = h["toolsText"] if lang == "en" else i18n.localize_links(h["toolsText"], "guides/", lang)
     group_name = lambda i, name: name if lang == "en" else i18n.T(lang)(f"hub.guides.group{i}")
     groups = "".join(
         f'<section class="ex-block card"><h2>{e(group_name(i, name))}</h2><ul class="guide-links">'
@@ -366,7 +369,8 @@ def hub(lang="en"):
           </div>
         </header>
         {groups}
-        {cta(lang)}
+        <section class="ex-block card"><h2>{e(h["toolsTitle"])}</h2><p>{tools_text}</p></section>
+        {cta(lang, ct="hub-guides")}
       </div>
     </article>
 '''

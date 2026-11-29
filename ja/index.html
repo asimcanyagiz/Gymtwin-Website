@@ -104,7 +104,7 @@
                 </p>
                 <div class="hero-cta">
                     <!-- Store badge placeholder: js/main.js turns it into Apple's badge once APP_STORE_URL is set -->
-                    <a class="store-badge" data-store-badge>
+                    <a class="store-badge" data-store-badge data-ct="home-hero">
                         <img src="/Assets/icon.png" alt="" class="store-badge__icon" width="40" height="40"> <span class="store-badge__text"><small>近日公開</small><strong>App Storeで</strong></span>
                     </a>
                     <span class="hero-note">iPhone向け · サブスクリプション</span>
@@ -407,6 +407,24 @@
         </div>
     </section>
 
+    <!-- ============================= FREE TOOLS ============================= -->
+    <section class="section" id="tools">
+        <div class="container">
+            <header class="section-head">
+                <span class="section-kicker">無料ツール</span>
+                <h2 class="section-title">アプリなしでも、トレーニングを計画できます</h2>
+            </header>
+            <ul class="tools-grid">
+                <li><a class="tool-card card" href="/ja/taishibouritsu-keisan/"><strong>体脂肪率計算機</strong><span>メジャー、または身長と体重から計算。BMIもわかります。</span></a></li>
+                <li><a class="tool-card card" href="/ja/karori-keisan/"><strong>カロリーとマクロ栄養素の計算機</strong><span>トレーニング日と目標に合わせた、1日のカロリー、たんぱく質、炭水化物、脂質。</span></a></li>
+                <li><a class="tool-card card" href="/ja/1rm-keisan/"><strong>1RM計算機</strong><span>推定最大重量と、55%から100%までのトレーニング重量。</span></a></li>
+                <li><a class="tool-card card" href="/ja/shumoku/"><strong>種目ライブラリ</strong><span>96種目を、ステップごとのフォームガイドと鍛えられる筋肉つきで紹介します。</span></a></li>
+                <li><a class="tool-card card" href="/ja/puroguramu/"><strong>ワークアウトプラン</strong><span>セット数、レップ数、休憩時間つきの無料プラン8つ。</span></a></li>
+                <li><a class="tool-card card" href="/ja/gaido/"><strong>ジムガイド</strong><span>続けるコツ、休んだ日、休養日、ジムアプリの選び方。</span></a></li>
+            </ul>
+        </div>
+    </section>
+
     <!-- ============================= PRIVACY BAND ============================= -->
     <section class="section" id="privacy" aria-labelledby="privacyTitle">
         <div class="container">
@@ -430,7 +448,7 @@
                  style="background-image: url('/Assets/sprites/twin-lv5-idle.png'); --frames: 6;"></div>
             <h2>ツインが待っています。</h2>
             <p>Gym Twinsは、iPhone向けにApp Storeへ近日登場します。</p>
-            <a class="store-badge" data-store-badge>
+            <a class="store-badge" data-store-badge data-ct="home-final">
                 <img src="/Assets/icon.png" alt="" class="store-badge__icon" width="40" height="40"> <span class="store-badge__text"><small>近日公開</small><strong>App Storeで</strong></span>
             </a>
             <p class="fine-print">Gym Twinsは自動更新サブスクリプションです。3日間の無料トライアルつきの週額プランか年額プランがあり、アプリ内で月額プランが提示されることもあります。購入前にアプリ内で料金が表示されます。Spot、食事、AIプログラムは18歳以上向けです。<a href="/terms.html">利用規約（英語）</a>と<a href="/privacy.html">プライバシーポリシー（英語）</a>をご覧ください。</p>
@@ -470,7 +488,7 @@
     </footer>
 
     <!-- Scripts -->
-    <script id="gt-i18n" type="application/json">{"badge.aria": "App StoreでGym Twinsをダウンロード", "badge.alt": "App Storeでダウンロード", "demo.levels": ["初級", "スターターパンプ", "コツコツ継続者", "アイアンモード", "ビーストモード"], "demo.ariaTwin": "レベル{level}のツイン、{name}", "demo.ariaTwinTired": "レベル{level}のツイン、{name}、疲れています", "demo.level": "Lv {level} · {name}", "demo.streakAria.one": "連続記録：{n}日", "demo.streakAria.other": "連続記録：{n}日", "demo.tired.one": "💤 疲れ気味 · 残り{n}日", "demo.tired.other": "💤 疲れ気味 · 残り{n}日", "demo.maxLevel": "最高レベル", "demo.next": "次：{name}", "demo.today": "今日：{day} · {kind}", "demo.gymDay": "ジムの日", "demo.restDay": "休息日", "demo.noShrink": "3日間ワークアウトなし。ツインはすでに初級なので、これ以上は小さくなりません。", "demo.shrank": "3日間ワークアウトなし。ツインはLv {level}の{name}に戻りました。", "demo.recovered": "ワークアウトを記録しました。ツインは元気を取り戻し、レベルもそのままです。連続記録：{n}日。", "demo.logged": "ワークアウトを記録しました。XPを獲得し、連続記録は{n}日です。", "demo.recoveredEvolved": "元気を取り戻して進化しました。ツインはLv {level}の{name}になりました。", "demo.evolved": "進化しました。ツインはLv {level}の{name}になりました。", "demo.checkedIn": "休息日にチェックインしました。連続記録：{n}日。", "demo.checkedInTired": "休息日にチェックインしました。連続記録：{n}日。まだ疲れています。元気になるのはワークアウトだけです。", "demo.missedAgain.one": "また休んでしまいました。{n}日以内にワークアウトを記録しないと、ツインが小さくなります。", "demo.missedAgain.other": "また休んでしまいました。{n}日以内にワークアウトを記録しないと、ツインが小さくなります。", "demo.broken": "連続記録が途切れ、ツインが疲れています。3日以内にワークアウトをすれば元気になります。", "demo.nothing": "まだ失うものはありません。次のワークアウトかチェックインで連続記録を始めましょう。"}</script>
+    <script id="gt-i18n" type="application/json">{"badge.download": "ダウンロード", "badge.qrAlt": "QRコード：iPhoneのカメラで読み取って、App StoreでGym Twinsを入手", "badge.aria": "App StoreでGym Twinsをダウンロード", "badge.alt": "App Storeでダウンロード", "demo.levels": ["初級", "スターターパンプ", "コツコツ継続者", "アイアンモード", "ビーストモード"], "demo.ariaTwin": "レベル{level}のツイン、{name}", "demo.ariaTwinTired": "レベル{level}のツイン、{name}、疲れています", "demo.level": "Lv {level} · {name}", "demo.streakAria.one": "連続記録：{n}日", "demo.streakAria.other": "連続記録：{n}日", "demo.tired.one": "💤 疲れ気味 · 残り{n}日", "demo.tired.other": "💤 疲れ気味 · 残り{n}日", "demo.maxLevel": "最高レベル", "demo.next": "次：{name}", "demo.today": "今日：{day} · {kind}", "demo.gymDay": "ジムの日", "demo.restDay": "休息日", "demo.noShrink": "3日間ワークアウトなし。ツインはすでに初級なので、これ以上は小さくなりません。", "demo.shrank": "3日間ワークアウトなし。ツインはLv {level}の{name}に戻りました。", "demo.recovered": "ワークアウトを記録しました。ツインは元気を取り戻し、レベルもそのままです。連続記録：{n}日。", "demo.logged": "ワークアウトを記録しました。XPを獲得し、連続記録は{n}日です。", "demo.recoveredEvolved": "元気を取り戻して進化しました。ツインはLv {level}の{name}になりました。", "demo.evolved": "進化しました。ツインはLv {level}の{name}になりました。", "demo.checkedIn": "休息日にチェックインしました。連続記録：{n}日。", "demo.checkedInTired": "休息日にチェックインしました。連続記録：{n}日。まだ疲れています。元気になるのはワークアウトだけです。", "demo.missedAgain.one": "また休んでしまいました。{n}日以内にワークアウトを記録しないと、ツインが小さくなります。", "demo.missedAgain.other": "また休んでしまいました。{n}日以内にワークアウトを記録しないと、ツインが小さくなります。", "demo.broken": "連続記録が途切れ、ツインが疲れています。3日以内にワークアウトをすれば元気になります。", "demo.nothing": "まだ失うものはありません。次のワークアウトかチェックインで連続記録を始めましょう。"}</script>
     <script src="/js/main.js"></script>
 </body>
 </html>
