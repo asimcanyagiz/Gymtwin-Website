@@ -116,6 +116,15 @@ def mid(name, lang):
     return name
 
 
+def mid_label(name, lang):
+    """A muscle or equipment name inside a sentence. Like mid(), and in German a leading adjective goes lower case
+    ("Vordere Schultern" -> "vordere Schultern"); exercise names never go through this (die Kniebeuge stays a noun)."""
+    first, _, rest = name.partition(" ")
+    if lang == "de" and rest and first.lower().endswith(("e", "er", "es", "en", "em")):
+        return first[0].lower() + first[1:] + " " + rest
+    return mid(name, lang)
+
+
 def join_words(items, lang, word="and"):
     """"a, b and c" in the language's own way. word is the key of the conjunction ("and" or "or")."""
     items = list(items)

@@ -136,7 +136,9 @@ def register_routes(app, langs):
     import i18n, guides, articles, calculators, exercises
     pages = ["", "contact.html", "guides/", "calculators/"] + [p["slug"] + "/" for p in guides.PAGES + articles.ARTICLES + calculators.CALCS]
     for lang in langs:
-        slugs = json.loads((i18n.I18N / lang / "slugs.json").read_text(encoding="utf-8"))
+        slugs = {}
+        for f in sorted((i18n.I18N / lang).glob("slugs*.json")):  # a language may split its slugs (slugs-hubs.json)
+            slugs.update(json.loads(f.read_text(encoding="utf-8")))
         for en_path in pages:
             if en_path == "":
                 i18n.register("", lang, i18n.DIR[lang])

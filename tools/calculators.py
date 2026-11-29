@@ -217,7 +217,7 @@ def page(c, lang="en"):
     </article>
     <script type="module" src="{"../" if lang == "en" else "/"}js/calculators.mjs"></script>
 '''
-    return head(c["title"], c["desc"], en_path, 1, ld, lang=lang) + navbar(1, None, lang) + body + footer(1, lang, en_path, strings=("badge.", "calc.", "cat."))
+    return head(c["title"], c["desc"], en_path, 1, ld, image=f"Assets/og/{en_path[:-1]}.jpg", lang=lang) + navbar(1, None, lang) + body + footer(1, lang, en_path, strings=("badge.", "calc.", "cat."))
 
 
 HUB = {
@@ -265,7 +265,7 @@ def hub(lang="en"):
       </div>
     </article>
 '''
-    return head(h["title"], h["desc"], "calculators/", 1, ld, og_type="website", lang=lang) + navbar(1, None, lang) + body + footer(1, lang, "calculators/")
+    return head(h["title"], h["desc"], "calculators/", 1, ld, og_type="website", image="Assets/og/calculators.jpg", lang=lang) + navbar(1, None, lang) + body + footer(1, lang, "calculators/")
 
 
 def generate(root, lang="en"):

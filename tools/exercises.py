@@ -7,6 +7,7 @@ sources (LearnNames.swift, GymEquipment+Text.swift) so the site says what the ap
 """
 import hashlib, json, re, shutil
 from layout import e, head, navbar, footer, store_badge, breadcrumbs, link as page_link, ui, SITE
+import hubs, i18n
 
 WEIGHTED = {"barbell", "dumbbell", "cable", "machine", "kettlebell"}
 
@@ -105,8 +106,14 @@ def exercise_page(d, x, by_region, used_in):
         howto["tool"] = [{"@type": "HowToTool", "name": d["equipment"][p]} for p in opts[0]]
     crumbs = breadcrumbs([("Home", SITE), ("Exercises", f"{SITE}exercises/"), (region, f"{SITE}exercises/#{x['primaryRegion']}"), (n, None)])
     gear = ", ".join(d["equipment"][p] for p in opts[0]) if opts else "Bodyweight"
-    chips = "".join(f'<li class="chip chip--level">{e(mus[m])}</li>' for m in g["primaryMuscles"])
-    chips += "".join(f'<li class="chip">{e(mus[m])}</li>' for m in g["secondaryMuscles"])
+    chips = hubs.chip_links(d, "en", mus, g, 2)
+    plan = None
+    if used_in.get(i):
+        tp = used_in[i][0]
+        row = next(y for day in tp["days"] for y in day["exercises"] if y["exerciseId"] == i)
+        plan = (tp["name"], row["sets"], row["repsLow"], row["repsHigh"], rest(row["restSeconds"]))
+    muscle_answer = f"The {n.lower()} mainly works your {words(prim)}" + (f", with help from your {words(sec)}" if sec else "") + "."
+    faq = hubs.faq("en", i18n.T("en"), n.lower(), muscle_answer, equipment_text(d, i), plan)
     muscles = "".join(f'<dt>{e(mus[m])} <span>main</span></dt><dd>{e(d["muscle_line"][m])}</dd>' for m in g["primaryMuscles"])
     muscles += "".join(f'<dt>{e(mus[m])}</dt><dd>{e(d["muscle_line"][m])}</dd>' for m in g["secondaryMuscles"])
     related = [y for y in by_region[x["primaryRegion"]] if y["id"] != i][:6]
@@ -133,11 +140,12 @@ def exercise_page(d, x, by_region, used_in):
         {plans}
         <aside class="ex-cta card"><div><h2>Log your {e(n.lower())} in Gym Twins</h2><p>Track sets, reps and weight, keep a daily gym streak, and watch your pixel twin grow. This guide is in the app too, and works offline.</p></div>{store_badge(2, "en", "ex")}</aside>
         <section class="ex-related"><h2>More {region.lower()} exercises</h2><ul class="ex-grid">{"".join(tile(f"../{y['id']}/", f"../img/{y['id']}.webp", y["name"]) for y in related)}</ul></section>
+        {hubs.faq_html("en", faq)}
         {NOTE}
       </div>
     </article>
 '''
-    return head(title, desc, f"exercises/{i}/", 2, [howto, crumbs], image=f"exercises/img/{i}.png") + navbar(2, "exercises") + body + footer(2)
+    return head(title, desc, f"exercises/{i}/", 2, [howto, crumbs, hubs.faq_ld(faq)], image=f"Assets/og/ex-{i}.jpg") + navbar(2, "exercises") + body + footer(2)
 
 
 def exercises_hub(d, by_region):
@@ -154,13 +162,14 @@ def exercises_hub(d, by_region):
       <p>{n} gym and home exercises, each with a step-by-step form guide, form tips and the muscles it works.</p>
       <p class="ex-jump">{jump}</p></div></section>
     <div class="container ex-wrap">{secs}
+      {hubs.hub_links(d, "en", d["muscle"], d["muscle"], 1)}
       <aside class="ex-cta card"><div><h2>Put them in a plan</h2><p>See the <a href="../programs/">workout plans</a> built from these exercises, or log any of them in Gym Twins and keep your gym streak going.</p></div>{store_badge(1, "en", "hub-ex")}</aside>
       {NOTE}
     </div>
 '''
     return (head(f"Exercise Library: {n} Exercises with Form Guides | Gym Twins",
                  f"Step-by-step form guides for {n} gym and home exercises: chest, back, shoulders, arms, legs and core, with muscles worked and form tips.",
-                 "exercises/", 1, ld, og_type="website") + navbar(1, "exercises") + body + footer(1))
+                 "exercises/", 1, ld, og_type="website", image="Assets/og/exercises.jpg") + navbar(1, "exercises") + body + footer(1))
 
 
 def plan_gear(d, t):
@@ -213,7 +222,7 @@ def program_page(d, t, names):
       </div>
     </article>
 '''
-    return head(title, desc, f"programs/{s}/", 2, ld) + navbar(2, "programs") + body + footer(2)
+    return head(title, desc, f"programs/{s}/", 2, ld, image=f"Assets/og/program-{t['id']}.png") + navbar(2, "programs") + body + footer(2)
 
 
 def programs_hub(d):
@@ -232,7 +241,7 @@ def programs_hub(d):
 '''
     return (head("Free Workout Plans: Full Body, PPL, Upper Lower | Gym Twins",
                  f"{len(d['templates'])} free workout plans with sets, reps and rest: full body, machines, dumbbell only, bodyweight, push pull legs and upper lower.",
-                 "programs/", 1, ld, og_type="website") + navbar(1, "programs") + body + footer(1))
+                 "programs/", 1, ld, og_type="website", image="Assets/og/programs.jpg") + navbar(1, "programs") + body + footer(1))
 
 
 def generate(app, root):
@@ -263,6 +272,9 @@ def generate(app, root):
         (root / "programs" / slug(t["name"])).mkdir(parents=True)
         (root / "programs" / slug(t["name"]) / "index.html").write_text(program_page(d, t, names), encoding="utf-8")
     (root / "programs" / "index.html").write_text(programs_hub(d), encoding="utf-8")
+    n_hubs = hubs.generate(d, root, "en", {x["id"]: x["name"] for x in d["catalog"]}, d["muscle"], d["muscle"], d["muscle_line"])
+    import og
+    og.generate(root, d)
     (root / "exercises" / "source.json").write_text(json.dumps({"guidesSha256": d["signoff"]["guidesSha256"], "signedOff": d["signoff"]["reviewedOn"]}, indent=2) + "\n", encoding="utf-8")
     return len(d["catalog"]) + len(d["templates"]) + 2
 
@@ -321,6 +333,22 @@ def register_routes(app, lang, slugs):
         key = program_key(t)
         s = slugs.get(key) or i18n.slugify(o["templates"][t["id"]]["name"], lang) + "/"
         i18n.register(key, lang, i18n.DIR[lang] + hub_pl + s)
+    tr = i18n.T(lang)
+    look = app_strings(app)
+    for m in hubs.muscles(d):
+        key = hubs.muscle_key(d, m)
+        s = slugs.get(key) or i18n.slugify(hubs.cap(tr("mh.h1", muscle=i18n.mid_label(look(d["muscle"][m], lang), lang))), lang) + "/"
+        if s in seen:
+            raise SystemExit(f"{lang}: the {m} page and {seen[s]} both get the slug {s!r}; set one in slugs.json")
+        seen[s] = m
+        i18n.register(key, lang, i18n.DIR[lang] + hub_ex + s)
+    for q in hubs.EQUIPMENT:
+        key = hubs.equipment_key(d, q)
+        s = slugs.get(key) or i18n.slugify(hubs.cap(tr("eh.h1", equipment=i18n.mid_label(look(d["muscle"][q], lang), lang))), lang) + "/"
+        if s in seen:
+            raise SystemExit(f"{lang}: the {q} page and {seen[s]} both get the slug {s!r}; set one in slugs.json")
+        seen[s] = q
+        i18n.register(key, lang, i18n.DIR[lang] + hub_ex + s)
 
 
 def generate_lang(app, root, lang):
@@ -353,11 +381,14 @@ def generate_lang(app, root, lang):
         opts = d["needs"].get(ex_id, [])
         if not opts:
             return t("ex.noEquipment")
-        return t("ex.needs", items=t("list.optionSep").join(words_(mid(gear_name[p]) for p in opt) for opt in opts))
+        return t("ex.needs", items=t("list.optionSep").join(words_(i18n.mid_label(gear_name[p], lang) for p in opt) for opt in opts))
 
     def tile(en_path, i, label):
         return (f'<li><a class="ex-tile card" href="{i18n.href(en_path, lang)}"><img src="{img(i)}" alt="" width="96" height="96" loading="lazy">'
                 f'<span>{e(label)}</span></a></li>')
+
+    def rest(sec):
+        return f"{sec // 60}:{sec % 60:02d}" if sec >= 60 else t("pl.seconds", s=sec)
 
     def fit(*options, limit):
         for s in options:
@@ -370,8 +401,8 @@ def generate_lang(app, root, lang):
         i, n = x["id"], names[x["id"]]
         en_path = f"exercises/{i}/"
         g, gl = d["guides"][i], o["guides"][i]
-        prim = [mid(mus[m]) for m in g["primaryMuscles"]]
-        sec = [mid(mus[m]) for m in g["secondaryMuscles"]]
+        prim = [i18n.mid_label(mus[m], lang) for m in g["primaryMuscles"]]
+        sec = [i18n.mid_label(mus[m], lang) for m in g["secondaryMuscles"]]
         answer = t("ex.answerWith", name=n, primary=words_(prim), secondary=words_(sec)) if sec else t("ex.answer", name=n, primary=words_(prim))
         steps = gl["steps"]
         answer += f" {steps[0]} {steps[-1]}" if len(steps) > 1 else f" {steps[0]}"
@@ -388,8 +419,14 @@ def generate_lang(app, root, lang):
         crumbs = breadcrumbs([(home, i18n.home_url(lang)), (t("ex.hub.crumb"), i18n.url("exercises/", lang)),
                               (region[r], i18n.url("exercises/", lang) + f"#{r}"), (n, None)])
         gear = sep.join(gear_name[p] for p in opts[0]) if opts else t("ex.bodyweight")
-        chips = "".join(f'<li class="chip chip--level">{e(mus[m])}</li>' for m in g["primaryMuscles"])
-        chips += "".join(f'<li class="chip">{e(mus[m])}</li>' for m in g["secondaryMuscles"])
+        chips = hubs.chip_links(d, lang, mus, g, 2)
+        plan = None
+        if used_in.get(i):
+            tp0 = used_in[i][0]
+            row = next(y for day in tp0["days"] for y in day["exercises"] if y["exerciseId"] == i)
+            plan = (tname(tp0), row["sets"], row["repsLow"], row["repsHigh"], rest(row["restSeconds"]))
+        muscle_answer = t("ex.answerWith", name=n, primary=words_(prim), secondary=words_(sec)) if sec else t("ex.answer", name=n, primary=words_(prim))
+        faq = hubs.faq(lang, t, n, muscle_answer, equipment_text(i), plan)
         muscles = "".join(f'<dt>{e(mus[m])} <span>{e(t("ex.main"))}</span></dt><dd>{e(o["lines"][m])}</dd>' for m in g["primaryMuscles"])
         muscles += "".join(f'<dt>{e(mus[m])}</dt><dd>{e(o["lines"][m])}</dd>' for m in g["secondaryMuscles"])
         related = [y for y in by_region[r] if y["id"] != i][:6]
@@ -416,13 +453,14 @@ def generate_lang(app, root, lang):
         {plans}
         <aside class="ex-cta card"><div><h2>{e(t("ex.cta.title", name=n))}</h2><p>{e(t("ex.cta.body"))}</p></div>{store_badge(2, lang, "ex")}</aside>
         <section class="ex-related"><h2>{e(t("ex.more", region=mid(region[r])))}</h2><ul class="ex-grid">{"".join(tile(f"exercises/{y['id']}/", y["id"], names[y["id"]]) for y in related)}</ul></section>
+        {hubs.faq_html(lang, faq)}
         {note}
       </div>
     </article>
 '''
         dest = i18n.out_dir(root, en_path, lang)
         dest.mkdir(parents=True, exist_ok=True)
-        (dest / "index.html").write_text(head(title, desc, en_path, 2, [howto, crumbs], image=f"exercises/img/{i}.png", lang=lang)
+        (dest / "index.html").write_text(head(title, desc, en_path, 2, [howto, crumbs, hubs.faq_ld(faq)], image=f"Assets/og/ex-{i}.jpg", lang=lang)
                                          + navbar(2, "exercises", lang) + body + footer(2, lang, en_path), encoding="utf-8")
         out += 1
 
@@ -440,19 +478,18 @@ def generate_lang(app, root, lang):
       <p>{e(t("ex.hub.lead", n=count))}</p>
       <p class="ex-jump">{jump}</p></div></section>
     <div class="container ex-wrap">{secs}
+      {hubs.hub_links(d, lang, mus, mus, 1)}
       <aside class="ex-cta card"><div><h2>{e(t("ex.hub.cta.title"))}</h2><p>{i18n.localize_links(t("ex.hub.cta.body"), "exercises/", lang)}</p></div>{store_badge(1, lang, "hub-ex")}</aside>
       {note}
     </div>
 '''
     dest = i18n.out_dir(root, "exercises/", lang)
     dest.mkdir(parents=True, exist_ok=True)
-    (dest / "index.html").write_text(head(t("ex.hub.title", n=count), t("ex.hub.desc", n=count), "exercises/", 1, ld, og_type="website", lang=lang)
+    (dest / "index.html").write_text(head(t("ex.hub.title", n=count), t("ex.hub.desc", n=count), "exercises/", 1, ld, og_type="website", image="Assets/og/exercises.jpg", lang=lang)
                                      + navbar(1, "exercises", lang) + body + footer(1, lang, "exercises/"), encoding="utf-8")
     out += 1
 
     # programs
-    def rest(sec):
-        return f"{sec // 60}:{sec % 60:02d}" if sec >= 60 else t("pl.seconds", s=sec)
 
     for tp in d["templates"]:
         en_path = program_key(tp)
@@ -504,7 +541,7 @@ def generate_lang(app, root, lang):
 '''
         dest = i18n.out_dir(root, en_path, lang)
         dest.mkdir(parents=True, exist_ok=True)
-        (dest / "index.html").write_text(head(title, desc, en_path, 2, ld, lang=lang) + navbar(2, "programs", lang) + body + footer(2, lang, en_path), encoding="utf-8")
+        (dest / "index.html").write_text(head(title, desc, en_path, 2, ld, image=f"Assets/og/program-{tp['id']}.png", lang=lang) + navbar(2, "programs", lang) + body + footer(2, lang, en_path), encoding="utf-8")
         out += 1
 
     cards = "".join(
@@ -522,6 +559,6 @@ def generate_lang(app, root, lang):
 '''
     dest = i18n.out_dir(root, "programs/", lang)
     dest.mkdir(parents=True, exist_ok=True)
-    (dest / "index.html").write_text(head(t("pl.hub.title"), t("pl.hub.desc", n=len(d["templates"])), "programs/", 1, ld, og_type="website", lang=lang)
+    (dest / "index.html").write_text(head(t("pl.hub.title"), t("pl.hub.desc", n=len(d["templates"])), "programs/", 1, ld, og_type="website", image="Assets/og/programs.jpg", lang=lang)
                                      + navbar(1, "programs", lang) + body + footer(1, lang, "programs/"), encoding="utf-8")
-    return out + 1
+    return out + 1 + hubs.generate(d, root, lang, names, mus, mus, o["lines"])

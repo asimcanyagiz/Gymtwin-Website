@@ -57,6 +57,12 @@ class Text(unittest.TestCase):
     def test_mid(self):
         self.assertEqual(i18n.mid("Barbell Row", "en"), "barbell row")
         self.assertEqual(i18n.mid("Kniebeuge", "de"), "Kniebeuge")
+        self.assertEqual(i18n.mid("Kniebeuge mit Körpergewicht", "de"), "Kniebeuge mit Körpergewicht")
+        self.assertEqual(i18n.mid_label("Vordere Schultern", "de"), "vordere Schultern")
+        self.assertEqual(i18n.mid_label("Oberer Rücken", "de"), "oberer Rücken")
+        self.assertEqual(i18n.mid_label("Brust", "de"), "Brust")
+        self.assertEqual(i18n.mid_label("Upper back", "en"), "upper back")
+        self.assertEqual(i18n.mid_label("Pectoraux", "fr"), "pectoraux")
         self.assertEqual(i18n.mid("Squat au poids du corps", "fr"), "squat au poids du corps")
         self.assertEqual(i18n.mid("TRX Row", "es"), "TRX Row")
         self.assertEqual(i18n.mid("胸", "ja"), "胸")
