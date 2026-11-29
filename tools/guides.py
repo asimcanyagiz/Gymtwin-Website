@@ -4,9 +4,20 @@ and its FAQ JSON-LD is built from the same questions the page shows.
 Every fact about the app on these pages is also on the home page or the support page; change them together.
 """
 import re
-from layout import e, head, navbar, footer, store_badge, breadcrumbs, frames, SITE
+import i18n
+from layout import e, head, navbar, footer, store_badge, breadcrumbs, frames, link, ui, SITE
 
-TWIN = '<div class="sprite" role="img" aria-label="{label}" style="background-image: url(\'../Assets/sprites/{sheet}.png\'); --frames: {frames};"></div>'
+TWIN = '<div class="sprite" role="img" aria-label="{label}" style="background-image: url(\'{up}Assets/sprites/{sheet}.png\'); --frames: {frames};"></div>'
+
+
+def twin(sheet, label, lang):
+    return TWIN.format(label=e(label), sheet=sheet, frames=frames(sheet), up="../" if lang == "en" else "/")
+
+
+def cta(lang, depth=1):
+    return (f'<aside class="ex-cta card"><div><h2>{ui(lang, "ui.cta.title", "Try it in Gym Twins")}</h2><p>'
+            f'{ui(lang, "ui.cta.body", "Plan your gym days, keep the streak and watch your pixel twin grow, from Beginner to Beast Mode.")}'
+            f'</p></div>{store_badge(depth, lang)}</aside>')
 
 
 def faq_ld(faq):
@@ -107,17 +118,20 @@ PAGES = [
 ]
 
 
-def page(p):
+def page(p, lang="en"):
+    en_path = f'{p["slug"]}/'
+    p = i18n.localized_page(p, lang)
     sheet, label = p["twin"]
     sections = "".join(f'<section class="ex-block card"><h2>{e(h)}</h2>{body}</section>' for h, body in p["sections"])
     faq = "".join(f'<details class="card"><summary>{e(q)}</summary><div class="faq-answer"><p>{e(a)}</p></div></details>' for q, a in p["faq"])
-    more = "".join(f'<li><a href="../{href}">{e(label_)}</a></li>' for href, label_ in p["links"])
-    ld = [faq_ld(p["faq"]), breadcrumbs([("Home", SITE), (p["kicker"], None)])]
+    more = "".join(f'<li><a href="{link(lang, 1, href)}">{e(label_)}</a></li>' for href, label_ in p["links"])
+    home = ui(lang, "ui.home", "Home")
+    ld = [faq_ld(p["faq"]), breadcrumbs([(home, i18n.home_url(lang)), (p["kicker"], None)])]
     body = f'''    <article class="ex">
       <div class="container ex-wrap">
-        <nav class="crumbs" aria-label="Breadcrumb"><a href="../">Home</a></nav>
+        <nav class="crumbs" aria-label="{ui(lang, "ui.breadcrumb", "Breadcrumb")}"><a href="{link(lang, 1, "")}">{home}</a></nav>
         <header class="ex-head">
-          <div class="ex-art card guide-twin">{TWIN.format(label=label, sheet=sheet, frames=frames(sheet))}</div>
+          <div class="ex-art card guide-twin">{twin(sheet, label, lang)}</div>
           <div>
             <span class="section-kicker">{e(p["kicker"])}</span>
             <h1>{e(p["h1"])}</h1>
@@ -125,17 +139,18 @@ def page(p):
           </div>
         </header>
         {sections}
-        <aside class="ex-cta card"><div><h2>Try it in Gym Twins</h2><p>Plan your gym days, keep the streak and watch your pixel twin grow, from Beginner to Beast Mode.</p></div>{store_badge(1)}</aside>
-        <section class="faq guide-faq"><h2>Questions</h2>{faq}</section>
-        <section class="ex-related"><h2>Read next</h2><ul class="guide-links">{more}</ul></section>
+        {cta(lang)}
+        <section class="faq guide-faq"><h2>{ui(lang, "ui.questions", "Questions")}</h2>{faq}</section>
+        <section class="ex-related"><h2>{ui(lang, "ui.readNext", "Read next")}</h2><ul class="guide-links">{more}</ul></section>
       </div>
     </article>
 '''
-    return head(p["title"], p["desc"], f'{p["slug"]}/', 1, ld) + navbar(1) + body + footer(1)
+    return head(p["title"], p["desc"], en_path, 1, ld, lang=lang) + navbar(1, None, lang) + body + footer(1, lang, en_path)
 
 
-def generate(root):
+def generate(root, lang="en"):
     for p in PAGES:
-        (root / p["slug"]).mkdir(exist_ok=True)
-        (root / p["slug"] / "index.html").write_text(page(p), encoding="utf-8")
+        out = i18n.out_dir(root, f'{p["slug"]}/', lang)
+        out.mkdir(parents=True, exist_ok=True)
+        (out / "index.html").write_text(page(p, lang), encoding="utf-8")
     return len(PAGES)

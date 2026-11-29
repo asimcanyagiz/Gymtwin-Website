@@ -7,12 +7,31 @@
     <title>One Rep Max Calculator: Estimate Your 1RM Safely</title>
     <meta name="description" content="Estimate your one-rep max from a set of 1 to 12 reps with the Epley and Brzycki formulas, and get training weights from 55% to 100%.">
     <link rel="canonical" href="https://gymtwins.com/one-rep-max-calculator/">
+    <link rel="alternate" hreflang="en" href="https://gymtwins.com/one-rep-max-calculator/">
+    <link rel="alternate" hreflang="de" href="https://gymtwins.com/de/1rm-rechner/">
+    <link rel="alternate" hreflang="fr" href="https://gymtwins.com/fr/calculateur-1rm/">
+    <link rel="alternate" hreflang="ja" href="https://gymtwins.com/ja/1rm-keisan/">
+    <link rel="alternate" hreflang="ko" href="https://gymtwins.com/ko/1rm-gyesangi/">
+    <link rel="alternate" hreflang="pt-BR" href="https://gymtwins.com/pt-br/calculadora-de-1rm/">
+    <link rel="alternate" hreflang="es" href="https://gymtwins.com/es/calculadora-1rm/">
+    <link rel="alternate" hreflang="it" href="https://gymtwins.com/it/calcolo-massimale/">
+    <link rel="alternate" hreflang="nl" href="https://gymtwins.com/nl/1rm-berekenen/">
+    <link rel="alternate" hreflang="x-default" href="https://gymtwins.com/one-rep-max-calculator/">
     <meta property="og:type" content="article">
     <meta property="og:site_name" content="Gym Twins">
     <meta property="og:url" content="https://gymtwins.com/one-rep-max-calculator/">
     <meta property="og:title" content="One Rep Max Calculator: Estimate Your 1RM Safely">
     <meta property="og:description" content="Estimate your one-rep max from a set of 1 to 12 reps with the Epley and Brzycki formulas, and get training weights from 55% to 100%.">
     <meta property="og:image" content="https://gymtwins.com/Assets/og-image.png">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:locale:alternate" content="de_DE">
+    <meta property="og:locale:alternate" content="fr_FR">
+    <meta property="og:locale:alternate" content="ja_JP">
+    <meta property="og:locale:alternate" content="ko_KR">
+    <meta property="og:locale:alternate" content="pt_BR">
+    <meta property="og:locale:alternate" content="es_ES">
+    <meta property="og:locale:alternate" content="it_IT">
+    <meta property="og:locale:alternate" content="nl_NL">
     <meta name="twitter:card" content="summary_large_image">
     <link rel="icon" type="image/png" href="../Assets/favicon.png">
     <link rel="apple-touch-icon" href="../Assets/apple-touch-icon.png">
@@ -20,7 +39,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800;900&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="../css/style.css">
-    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "One-rep max calculator", "url": "https://gymtwins.com/one-rep-max-calculator/", "description": "Estimate your one-rep max from a set of 1 to 12 reps with the Epley and Brzycki formulas, and get training weights from 55% to 100%.", "applicationCategory": "HealthApplication", "operatingSystem": "Any", "browserRequirements": "Requires JavaScript", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "One-rep max calculator", "url": "https://gymtwins.com/one-rep-max-calculator/", "description": "Estimate your one-rep max from a set of 1 to 12 reps with the Epley and Brzycki formulas, and get training weights from 55% to 100%.", "applicationCategory": "HealthApplication", "operatingSystem": "Any", "browserRequirements": "Requires JavaScript", "inLanguage": "en", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script>
     <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How accurate is a one-rep max calculator?", "acceptedAnswer": {"@type": "Answer", "text": "It's an estimate that is usually close for sets of 3 to 6 reps and gets less reliable as reps go up. Your real max also depends on the day, sleep and technique."}}, {"@type": "Question", "name": "Should I test my real one-rep max?", "acceptedAnswer": {"@type": "Answer", "text": "You don't need to. Training from an estimated max works well, and it avoids the risk of a true max attempt. If you do test one, use a spotter or safety arms."}}, {"@type": "Question", "name": "Does the weight include the bar?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Enter the total weight you lifted, bar and plates together."}}]}</script>
     <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://gymtwins.com/"}, {"@type": "ListItem", "position": 2, "name": "Calculators", "item": "https://gymtwins.com/calculators/"}, {"@type": "ListItem", "position": 3, "name": "One-rep max calculator"}]}</script>
 </head>
@@ -58,16 +77,7 @@
           </div>
         </header>
         <section class="calc card" aria-label="One-rep max calculator">
-        <form class="calc-form" data-calc="onerm" novalidate>
-          <fieldset class="calc-seg"><legend>Units</legend>
-            <label><input type="radio" name="units" value="metric" checked><span>kg</span></label>
-            <label><input type="radio" name="units" value="imperial"><span>lb</span></label>
-          </fieldset>
-          <div class="calc-grid">
-          <div class="calc-field"><label for="lifted">Weight lifted</label><div class="calc-input"><input id="lifted" name="lifted" type="number" inputmode="decimal" step="any" min="0" ><span class="calc-unit" data-metric="kg" data-imperial="lb">kg</span></div></div>
-          <div class="calc-field"><label for="reps">Reps</label><div class="calc-input"><input id="reps" name="reps" type="number" inputmode="numeric" step="1" min="1" max="12"><span class="calc-unit">1-12</span></div></div>
-          </div>
-        </form>
+        <form class="calc-form" data-calc="onerm" novalidate><fieldset class="calc-seg"><legend>Units</legend><label><input type="radio" name="units" value="metric" checked><span>kg</span></label><label><input type="radio" name="units" value="imperial"><span>lb</span></label></fieldset><div class="calc-grid"><div class="calc-field"><label for="lifted">Weight lifted</label><div class="calc-input"><input id="lifted" name="lifted" type="text" inputmode="decimal" autocomplete="off"><span class="calc-unit" data-metric="kg" data-imperial="lb">kg</span></div></div><div class="calc-field"><label for="reps">Reps</label><div class="calc-input"><input id="reps" name="reps" type="text" inputmode="numeric" autocomplete="off"><span class="calc-unit">1-12</span></div></div></div></form>
           <div class="calc-out" aria-live="polite"><p class="calc-hint">Fill in the fields to see your result.</p></div>
           <noscript><p class="calc-hint">This calculator needs JavaScript.</p></noscript>
           <p class="calc-note">An estimate for adults, not medical advice.</p>
@@ -103,6 +113,7 @@
                     <a href="../terms.html">Terms of Use</a>
                 </nav>
             </div>
+            <nav class="lang-switch" aria-label="Language"><a href="/one-rep-max-calculator/" hreflang="en" lang="en" aria-current="page">English</a><a href="/de/1rm-rechner/" hreflang="de" lang="de">Deutsch</a><a href="/fr/calculateur-1rm/" hreflang="fr" lang="fr">Français</a><a href="/ja/1rm-keisan/" hreflang="ja" lang="ja">日本語</a><a href="/ko/1rm-gyesangi/" hreflang="ko" lang="ko">한국어</a><a href="/pt-br/calculadora-de-1rm/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a><a href="/es/calculadora-1rm/" hreflang="es" lang="es">Español</a><a href="/it/calcolo-massimale/" hreflang="it" lang="it">Italiano</a><a href="/nl/1rm-berekenen/" hreflang="nl" lang="nl">Nederlands</a></nav>
             <p class="footer-copyright">&copy; 2026 Asım Can Yağız. All rights reserved.</p>
         </div>
     </footer>

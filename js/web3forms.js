@@ -7,6 +7,22 @@
   "use strict";
 
   var SUPPORT_EMAIL = "apputopiacy@gmail.com";
+
+  /* i18n-defaults:start */
+  var DEFAULTS = {
+    "form.missing": "Please fill in your name, email, and message.",
+    "form.subject": "Gym Twins website message from {name}",
+    "form.bodyName": "Name",
+    "form.bodyEmail": "Email",
+    "form.opening": "Opening your email app... If nothing happens, write to {email}."
+  };
+  /* i18n-defaults:end */
+  var STRINGS = {};
+  try { STRINGS = JSON.parse((document.getElementById("gt-i18n") || {}).textContent || "{}"); } catch (_) { STRINGS = {}; }
+  function t(key, vars) {
+    var raw = STRINGS[key] || DEFAULTS[key] || key;
+    return raw.replace(/\{(\w+)\}/g, function (_, k) { return vars && k in vars ? String(vars[k]) : ""; });
+  }
   var form = document.getElementById("contactForm");
   if (!form) return;
 
@@ -30,18 +46,18 @@
     var message = (form.querySelector('[name="message"]') || {}).value || "";
 
     if (!name.trim() || !email.trim() || !message.trim()) {
-      setStatus("Please fill in your name, email, and message.", false);
+      setStatus(t("form.missing"), false);
       return;
     }
 
-    var subject = "Gym Twins website message from " + name;
-    var body = "Name: " + name + "\nEmail: " + email + "\n\n" + message;
+    var subject = t("form.subject", { name: name });
+    var body = t("form.bodyName") + ": " + name + "\n" + t("form.bodyEmail") + ": " + email + "\n\n" + message;
     var href =
       "mailto:" + SUPPORT_EMAIL +
       "?subject=" + encodeURIComponent(subject) +
       "&body=" + encodeURIComponent(body);
 
     window.location.href = href;
-    setStatus("Opening your email app... If nothing happens, write to " + SUPPORT_EMAIL + ".", true);
+    setStatus(t("form.opening", { email: SUPPORT_EMAIL }), true);
   });
 })();

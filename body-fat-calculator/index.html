@@ -7,12 +7,31 @@
     <title>Body Fat Calculator: Tape Measure or Height and Weight</title>
     <meta name="description" content="Free body fat calculator with two methods: the US Navy tape measure method and a height-and-weight estimate. Also shows your BMI and what the numbers mean.">
     <link rel="canonical" href="https://gymtwins.com/body-fat-calculator/">
+    <link rel="alternate" hreflang="en" href="https://gymtwins.com/body-fat-calculator/">
+    <link rel="alternate" hreflang="de" href="https://gymtwins.com/de/koerperfett-rechner/">
+    <link rel="alternate" hreflang="fr" href="https://gymtwins.com/fr/calculateur-masse-grasse/">
+    <link rel="alternate" hreflang="ja" href="https://gymtwins.com/ja/taishibouritsu-keisan/">
+    <link rel="alternate" hreflang="ko" href="https://gymtwins.com/ko/chejibang-gyesangi/">
+    <link rel="alternate" hreflang="pt-BR" href="https://gymtwins.com/pt-br/calculadora-de-gordura-corporal/">
+    <link rel="alternate" hreflang="es" href="https://gymtwins.com/es/calculadora-grasa-corporal/">
+    <link rel="alternate" hreflang="it" href="https://gymtwins.com/it/calcolo-massa-grassa/">
+    <link rel="alternate" hreflang="nl" href="https://gymtwins.com/nl/vetpercentage-berekenen/">
+    <link rel="alternate" hreflang="x-default" href="https://gymtwins.com/body-fat-calculator/">
     <meta property="og:type" content="article">
     <meta property="og:site_name" content="Gym Twins">
     <meta property="og:url" content="https://gymtwins.com/body-fat-calculator/">
     <meta property="og:title" content="Body Fat Calculator: Tape Measure or Height and Weight">
     <meta property="og:description" content="Free body fat calculator with two methods: the US Navy tape measure method and a height-and-weight estimate. Also shows your BMI and what the numbers mean.">
     <meta property="og:image" content="https://gymtwins.com/Assets/og-image.png">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:locale:alternate" content="de_DE">
+    <meta property="og:locale:alternate" content="fr_FR">
+    <meta property="og:locale:alternate" content="ja_JP">
+    <meta property="og:locale:alternate" content="ko_KR">
+    <meta property="og:locale:alternate" content="pt_BR">
+    <meta property="og:locale:alternate" content="es_ES">
+    <meta property="og:locale:alternate" content="it_IT">
+    <meta property="og:locale:alternate" content="nl_NL">
     <meta name="twitter:card" content="summary_large_image">
     <link rel="icon" type="image/png" href="../Assets/favicon.png">
     <link rel="apple-touch-icon" href="../Assets/apple-touch-icon.png">
@@ -20,7 +39,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800;900&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="../css/style.css">
-    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Body fat calculator", "url": "https://gymtwins.com/body-fat-calculator/", "description": "Free body fat calculator with two methods: the US Navy tape measure method and a height-and-weight estimate. Also shows your BMI and what the numbers mean.", "applicationCategory": "HealthApplication", "operatingSystem": "Any", "browserRequirements": "Requires JavaScript", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Body fat calculator", "url": "https://gymtwins.com/body-fat-calculator/", "description": "Free body fat calculator with two methods: the US Navy tape measure method and a height-and-weight estimate. Also shows your BMI and what the numbers mean.", "applicationCategory": "HealthApplication", "operatingSystem": "Any", "browserRequirements": "Requires JavaScript", "inLanguage": "en", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script>
     <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How accurate is a body fat calculator?", "acceptedAnswer": {"@type": "Answer", "text": "It gives an estimate. The tape method is usually closer than a height and weight estimate, and both are best used to follow a trend with the same method each time."}}, {"@type": "Question", "name": "Which body fat method should I use?", "acceptedAnswer": {"@type": "Answer", "text": "If you lift or carry a lot of muscle, use the tape measure method. The height and weight method is quicker but reads high for muscular people."}}, {"@type": "Question", "name": "What is a healthy body fat percentage?", "acceptedAnswer": {"@type": "Answer", "text": "The American Council on Exercise puts average at 18-24% for men and 25-31% for women, and fitness at 14-17% for men and 21-24% for women."}}]}</script>
     <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://gymtwins.com/"}, {"@type": "ListItem", "position": 2, "name": "Calculators", "item": "https://gymtwins.com/calculators/"}, {"@type": "ListItem", "position": 3, "name": "Body fat calculator"}]}</script>
 </head>
@@ -58,29 +77,7 @@
           </div>
         </header>
         <section class="calc card" aria-label="Body fat calculator">
-        <form class="calc-form" data-calc="bodyfat" novalidate>
-          <fieldset class="calc-seg"><legend>Units</legend>
-            <label><input type="radio" name="units" value="metric" checked><span>Metric (kg, cm)</span></label>
-            <label><input type="radio" name="units" value="imperial"><span>US (lb, in)</span></label>
-          </fieldset>
-          <fieldset class="calc-seg"><legend>Method</legend>
-            <label><input type="radio" name="method" value="tape" checked><span>Tape measure</span></label>
-            <label><input type="radio" name="method" value="bmi"><span>Height and weight</span></label>
-          </fieldset>
-          <fieldset class="calc-seg"><legend>Sex</legend>
-            <label><input type="radio" name="sex" value="male" checked><span>Male</span></label>
-            <label><input type="radio" name="sex" value="female"><span>Female</span></label>
-            <label><input type="radio" name="sex" value="unspecified"><span>Prefer not to say</span></label>
-          </fieldset>
-          <div class="calc-grid">
-          <div class="calc-field" data-method="bmi" hidden><label for="age">Age</label><div class="calc-input"><input id="age" name="age" type="number" inputmode="numeric" step="1" min="18" max="120"><span class="calc-unit">years</span></div></div>
-          <div class="calc-field"><label for="heightCm">Height</label><div class="calc-input" data-show="metric"><input id="heightCm" name="heightCm" type="number" inputmode="decimal" step="any" min="0"><span class="calc-unit">cm</span></div><div class="calc-input calc-input--pair" data-show="imperial" hidden><input id="heightFt" name="heightFt" type="number" inputmode="numeric" step="1" min="0" aria-label="Height, feet"><span class="calc-unit">ft</span><input name="heightIn" type="number" inputmode="decimal" step="any" min="0" aria-label="Height, inches"><span class="calc-unit">in</span></div></div>
-          <div class="calc-field"><label for="weight">Weight</label><div class="calc-input"><input id="weight" name="weight" type="number" inputmode="decimal" step="any" min="0" ><span class="calc-unit" data-metric="kg" data-imperial="lb">kg</span></div></div>
-          <div class="calc-field" data-method="tape"><label for="neck">Neck</label><div class="calc-input"><input id="neck" name="neck" type="number" inputmode="decimal" step="any" min="0" ><span class="calc-unit" data-metric="cm" data-imperial="in">cm</span></div></div>
-          <div class="calc-field" data-method="tape"><label for="waist">Waist</label><div class="calc-input"><input id="waist" name="waist" type="number" inputmode="decimal" step="any" min="0" ><span class="calc-unit" data-metric="cm" data-imperial="in">cm</span></div></div>
-          <div class="calc-field" data-method="tape" data-sex="female" hidden><label for="hip">Hips</label><div class="calc-input"><input id="hip" name="hip" type="number" inputmode="decimal" step="any" min="0" ><span class="calc-unit" data-metric="cm" data-imperial="in">cm</span></div></div>
-          </div>
-        </form>
+        <form class="calc-form" data-calc="bodyfat" novalidate><fieldset class="calc-seg"><legend>Units</legend><label><input type="radio" name="units" value="metric" checked><span>Metric (kg, cm)</span></label><label><input type="radio" name="units" value="imperial"><span>US (lb, in)</span></label></fieldset><fieldset class="calc-seg"><legend>Method</legend><label><input type="radio" name="method" value="tape" checked><span>Tape measure</span></label><label><input type="radio" name="method" value="bmi"><span>Height and weight</span></label></fieldset><fieldset class="calc-seg"><legend>Sex</legend><label><input type="radio" name="sex" value="male" checked><span>Male</span></label><label><input type="radio" name="sex" value="female"><span>Female</span></label><label><input type="radio" name="sex" value="unspecified"><span>Prefer not to say</span></label></fieldset><div class="calc-grid"><div class="calc-field" data-method="bmi" hidden><label for="age">Age</label><div class="calc-input"><input id="age" name="age" type="text" inputmode="numeric" autocomplete="off"><span class="calc-unit">years</span></div></div><div class="calc-field"><label for="heightCm">Height</label><div class="calc-input" data-show="metric"><input id="heightCm" name="heightCm" type="text" inputmode="decimal" autocomplete="off"><span class="calc-unit">cm</span></div><div class="calc-input calc-input--pair" data-show="imperial" hidden><input id="heightFt" name="heightFt" type="text" inputmode="numeric" autocomplete="off" aria-label="Height, feet"><span class="calc-unit">ft</span><input name="heightIn" type="text" inputmode="decimal" autocomplete="off" aria-label="Height, inches"><span class="calc-unit">in</span></div></div><div class="calc-field"><label for="weight">Weight</label><div class="calc-input"><input id="weight" name="weight" type="text" inputmode="decimal" autocomplete="off"><span class="calc-unit" data-metric="kg" data-imperial="lb">kg</span></div></div><div class="calc-field" data-method="tape"><label for="neck">Neck</label><div class="calc-input"><input id="neck" name="neck" type="text" inputmode="decimal" autocomplete="off"><span class="calc-unit" data-metric="cm" data-imperial="in">cm</span></div></div><div class="calc-field" data-method="tape"><label for="waist">Waist</label><div class="calc-input"><input id="waist" name="waist" type="text" inputmode="decimal" autocomplete="off"><span class="calc-unit" data-metric="cm" data-imperial="in">cm</span></div></div><div class="calc-field" data-method="tape" data-sex="female" hidden><label for="hip">Hips</label><div class="calc-input"><input id="hip" name="hip" type="text" inputmode="decimal" autocomplete="off"><span class="calc-unit" data-metric="cm" data-imperial="in">cm</span></div></div></div></form>
           <div class="calc-out" aria-live="polite"><p class="calc-hint">Fill in the fields to see your result.</p></div>
           <noscript><p class="calc-hint">This calculator needs JavaScript.</p></noscript>
           <p class="calc-note">An estimate for adults, not medical advice.</p>
@@ -120,6 +117,7 @@
                     <a href="../terms.html">Terms of Use</a>
                 </nav>
             </div>
+            <nav class="lang-switch" aria-label="Language"><a href="/body-fat-calculator/" hreflang="en" lang="en" aria-current="page">English</a><a href="/de/koerperfett-rechner/" hreflang="de" lang="de">Deutsch</a><a href="/fr/calculateur-masse-grasse/" hreflang="fr" lang="fr">Français</a><a href="/ja/taishibouritsu-keisan/" hreflang="ja" lang="ja">日本語</a><a href="/ko/chejibang-gyesangi/" hreflang="ko" lang="ko">한국어</a><a href="/pt-br/calculadora-de-gordura-corporal/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a><a href="/es/calculadora-grasa-corporal/" hreflang="es" lang="es">Español</a><a href="/it/calcolo-massa-grassa/" hreflang="it" lang="it">Italiano</a><a href="/nl/vetpercentage-berekenen/" hreflang="nl" lang="nl">Nederlands</a></nav>
             <p class="footer-copyright">&copy; 2026 Asım Can Yağız. All rights reserved.</p>
         </div>
     </footer>

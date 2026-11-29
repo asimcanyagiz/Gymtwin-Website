@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="google-site-verification" content="JJLfurtb8m7eNZBECvVjCWsq-p-lQZnkD-hgf3qh7qY" />
+    <meta name="theme-color" content="#FFFFFF">
+    <meta name="description" content="Gym Twins es un contador de racha y registro de entrenamientos para iPhone. Anota un entreno o un descanso cada día y tu gemelo pixelado crece. Próximamente.">
+    <meta name="keywords" content="contador de racha de gimnasio, registro de entrenamientos, app de hábitos de gimnasio, racha de ejercicio, coach de fitness con IA, contador de calorías, rutina de entrenamiento, pixel art, motivación para entrenar, app de entrenamiento para iPhone">
+    <meta name="author" content="Asım Can Yağız">
+
+    <!-- Canonical -->
+    <link rel="canonical" href="https://gymtwins.com/es/">
+    <!-- i18n-head:start (tools/build.py) -->
+    <link rel="alternate" hreflang="en" href="https://gymtwins.com/">
+    <link rel="alternate" hreflang="de" href="https://gymtwins.com/de/">
+    <link rel="alternate" hreflang="fr" href="https://gymtwins.com/fr/">
+    <link rel="alternate" hreflang="ja" href="https://gymtwins.com/ja/">
+    <link rel="alternate" hreflang="ko" href="https://gymtwins.com/ko/">
+    <link rel="alternate" hreflang="pt-BR" href="https://gymtwins.com/pt-br/">
+    <link rel="alternate" hreflang="es" href="https://gymtwins.com/es/">
+    <link rel="alternate" hreflang="it" href="https://gymtwins.com/it/">
+    <link rel="alternate" hreflang="nl" href="https://gymtwins.com/nl/">
+    <link rel="alternate" hreflang="x-default" href="https://gymtwins.com/">
+    <meta property="og:locale" content="es_ES">
+    <meta property="og:locale:alternate" content="en_US">
+    <meta property="og:locale:alternate" content="de_DE">
+    <meta property="og:locale:alternate" content="fr_FR">
+    <meta property="og:locale:alternate" content="ja_JP">
+    <meta property="og:locale:alternate" content="ko_KR">
+    <meta property="og:locale:alternate" content="pt_BR">
+    <meta property="og:locale:alternate" content="it_IT">
+    <meta property="og:locale:alternate" content="nl_NL">
+    <!-- i18n-head:end -->
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Gym Twins">
+    <meta property="og:url" content="https://gymtwins.com/es/">
+    <meta property="og:title" content="Gym Twins: tú entrenas y tu gemelo crece">
+    <meta property="og:description" content="Un contador de racha de gimnasio con un gemelo en pixel art que crece de Principiante a Modo bestia cuando entrenas y se cansa cuando faltas. Próximamente en el App Store.">
+    <meta property="og:image" content="https://gymtwins.com/Assets/og-image.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Gym Twins: tú entrenas y tu gemelo crece">
+    <meta name="twitter:description" content="Un contador de racha de gimnasio con un gemelo en pixel art que crece cuando entrenas y se cansa cuando faltas. Próximamente en el App Store.">
+    <meta name="twitter:image" content="https://gymtwins.com/Assets/og-image.png">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="/Assets/favicon.png">
+    <link rel="apple-touch-icon" href="/Assets/apple-touch-icon.png">
+
+    <!-- Font: Nunito (the web stand-in for the app's SF Pro Rounded) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800;900&display=swap" rel="stylesheet">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="/css/style.css">
+
+    <title>Gym Twins: contador de racha de gimnasio con gemelo pixelado</title>
+
+    <!-- Structured data: who publishes the site and what the app is -->
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://gymtwins.com/#org","name":"Gym Twins","url":"https://gymtwins.com/","logo":"https://gymtwins.com/Assets/icon.png"},{"@type":"WebSite","@id":"https://gymtwins.com/#site","name":"Gym Twins","url":"https://gymtwins.com/","publisher":{"@id":"https://gymtwins.com/#org"}},{"@type":"MobileApplication","name":"Gym Twins","operatingSystem":"iOS 17 or later","applicationCategory":"HealthApplication","description":"Un contador de racha de gimnasio y registro de entrenamientos para iPhone. Anota un entrenamiento en tus días de gimnasio o un check-in en los de descanso, y un gemelo en pixel art sube por cinco niveles.","image":"https://gymtwins.com/Assets/icon.png","url":"https://gymtwins.com/","publisher":{"@id":"https://gymtwins.com/#org"}}]}</script>
+</head>
+<body>
+    <!-- Skip link for keyboard users -->
+    <a href="#main" class="skip-link">Saltar al contenido</a>
+
+    <!-- Navigation Bar: brand + menu + CTA -->
+    <nav class="navbar" aria-label="Principal">
+        <div class="container navbar-container">
+            <a href="/es/" class="navbar-brand" aria-label="Gym Twins home">
+                <img src="/Assets/icon.png" alt="" class="navbar-logo" width="38" height="38">
+                <span class="navbar-name">Gym Twins</span>
+            </a>
+            <div class="navbar-menu" id="navbarMenu">
+                <a href="#levels" class="navbar-link">Niveles</a>
+                <a href="#streak" class="navbar-link">Cómo funciona</a>
+                <a href="#features" class="navbar-link">Funciones</a>
+                <a href="/es/ejercicios/" class="navbar-link">Ejercicios</a>
+                <a href="/es/programas/" class="navbar-link">Programas</a>
+                <a href="/es/contacto/" class="navbar-link">Soporte</a>
+                <a href="#get" class="navbar-cta">Próximamente</a>
+            </div>
+            <button class="navbar-toggle" id="navbarToggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="navbarMenu">
+                <span class="navbar-toggle-icon"></span>
+            </button>
+        </div>
+    </nav>
+
+    <main id="main">
+    <!-- ============================= HERO ============================= -->
+    <section class="hero">
+        <div class="container hero-content">
+            <div class="hero-text">
+                <span class="hero-eyebrow"><span aria-hidden="true">🔥</span> Contador de racha de gimnasio para iPhone</span>
+                <h1 class="hero-title">Tú entrenas.<br><span class="highlight">Tu gemelo crece.</span></h1>
+                <p class="hero-subtitle">
+                    Gym Twins convierte tu plan de entrenamiento en una racha diaria. Anota un entrenamiento en tus días de gimnasio, haz check-in en los de descanso y tu gemelo pixelado sube de Principiante a Modo bestia. Si faltas demasiado, se cansa y luego encoge. <strong>Unos pocos toques al día lo mantienen fuerte.</strong>
+                </p>
+                <div class="hero-cta">
+                    <!-- Store badge placeholder: js/main.js turns it into Apple's badge once APP_STORE_URL is set -->
+                    <a class="store-badge" data-store-badge>
+                        <img src="/Assets/icon.png" alt="" class="store-badge__icon" width="40" height="40"> <span class="store-badge__text"><small>Próximamente</small><strong>en el App Store</strong></span>
+                    </a>
+                    <span class="hero-note">Para iPhone · Suscripción</span>
+                </div>
+            </div>
+
+            <!-- Twin demo: a small copy of the app's home screen you can play with -->
+            <div class="demo card" id="twinDemo" role="group" aria-labelledby="demoTitle">
+                <h2 id="demoTitle" class="sr-only">Prueba la racha</h2>
+                <div class="demo-top">
+                    <span class="chip chip--level" data-demo="level">Nv 1 · Principiante</span>
+                    <span class="chip chip--tired" data-demo="tired" hidden></span>
+                    <span class="chip chip--streak" data-demo="streak">🔥 0</span>
+                </div>
+
+                <div class="stage">
+                    <span class="stage-tag">Tu gemelo</span>
+                    <span class="stage-zzz" aria-hidden="true">💤</span>
+                    <div class="stage-twin">
+                        <div class="sprite" role="img" aria-label="Tu gemelo en el nivel 1, Principiante"
+                             style="background-image: url('/Assets/sprites/twin-lv1-idle.png'); --frames: 6;"></div>
+                    </div>
+                    <span class="stage-flash" aria-hidden="true"></span>
+                </div>
+
+                <div class="xp">
+                    <div class="xp-row"><span>XP</span><span data-demo="xp-label">Siguiente: Primer pump</span></div>
+                    <div class="xp-bar" role="progressbar" aria-label="XP para el siguiente nivel" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+                        <span class="xp-fill"></span>
+                    </div>
+                </div>
+
+                <!-- Week strip: 💪 gym day, 🌙 rest day -->
+                <ul class="week" aria-label="Esta semana">
+                    <li translate="no"><span class="day-letter">M</span><span class="dot" aria-hidden="true">💪</span></li>
+                    <li translate="no"><span class="day-letter">T</span><span class="dot" aria-hidden="true">🌙</span></li>
+                    <li translate="no"><span class="day-letter">W</span><span class="dot" aria-hidden="true">💪</span></li>
+                    <li translate="no"><span class="day-letter">T</span><span class="dot" aria-hidden="true">🌙</span></li>
+                    <li translate="no"><span class="day-letter">F</span><span class="dot" aria-hidden="true">💪</span></li>
+                    <li translate="no"><span class="day-letter">S</span><span class="dot" aria-hidden="true">💪</span></li>
+                    <li translate="no"><span class="day-letter">S</span><span class="dot" aria-hidden="true">🌙</span></li>
+                </ul>
+
+                <p class="demo-day" data-demo="day">Hoy: <strong>lunes</strong> · día de gimnasio</p>
+
+                <div class="demo-actions">
+                    <button type="button" class="btn btn--primary btn--block" data-action="checkin" hidden>Check-in de descanso</button>
+                    <button type="button" class="btn btn--primary btn--block" data-action="workout">Anotar entrenamiento</button>
+                    <div class="demo-actions-row">
+                        <button type="button" class="btn btn--secondary" data-action="skip">Saltar hoy</button>
+                    </div>
+                </div>
+
+                <p class="demo-status" data-demo="status" aria-live="polite">Anota un entrenamiento para empezar tu racha.</p>
+                <p class="demo-caption">Una vista previa simplificada de las reglas reales de la racha.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================= LEVELS ============================= -->
+    <section class="section levels" id="levels">
+        <div class="container">
+            <header class="section-head">
+                <span class="section-kicker">Cinco niveles</span>
+                <h2 class="section-title">Un gemelo. Cinco formas.</h2>
+                <p class="section-subtitle">
+                    Los entrenamientos dan XP según los minutos que entrenas. Llena la barra y tu gemelo evoluciona en una escena a pantalla completa. Si ya levantas con experiencia, puedes empezar uno o dos niveles más arriba.
+                </p>
+            </header>
+
+            <ol class="ladder">
+                <li class="ladder-item">
+                    <div class="sprite" role="img" aria-label="Gemelo de nivel 1, Principiante"
+                         style="background-image: url('/Assets/sprites/twin-lv1-idle.png'); --frames: 6;"></div>
+                    <div class="ladder-step">
+                        <span class="ladder-lv">Nv 1</span>
+                        <h3>Principiante</h3>
+                        <p>Primer día. Todos empezamos en alguna parte.</p>
+                    </div>
+                </li>
+                <li class="ladder-item">
+                    <div class="sprite" role="img" aria-label="Gemelo de nivel 2, Primer pump"
+                         style="background-image: url('/Assets/sprites/twin-lv2-idle.png'); --frames: 7;"></div>
+                    <div class="ladder-step">
+                        <span class="ladder-lv">Nv 2</span>
+                        <h3>Primer pump</h3>
+                        <p>Las primeras semanas de constancia ya se notan.</p>
+                    </div>
+                </li>
+                <li class="ladder-item">
+                    <div class="sprite" role="img" aria-label="Gemelo de nivel 3, Constante a tope"
+                         style="background-image: url('/Assets/sprites/twin-lv3-idle.png'); --frames: 6;"></div>
+                    <div class="ladder-step">
+                        <span class="ladder-lv">Nv 3</span>
+                        <h3>Constante a tope</h3>
+                        <p>Entrenar ya es un hábito.</p>
+                    </div>
+                </li>
+                <li class="ladder-item">
+                    <div class="sprite" role="img" aria-label="Gemelo de nivel 4, Modo Hierro"
+                         style="background-image: url('/Assets/sprites/twin-lv4-idle.png'); --frames: 8;"></div>
+                    <div class="ladder-step">
+                        <span class="ladder-lv">Nv 4</span>
+                        <h3>Modo Hierro</h3>
+                        <p>Meses de trabajo constante.</p>
+                    </div>
+                </li>
+                <li class="ladder-item ladder-item--top">
+                    <div class="sprite" role="img" aria-label="Gemelo de nivel 5, Modo bestia"
+                         style="background-image: url('/Assets/sprites/twin-lv5-idle.png'); --frames: 6;"></div>
+                    <div class="ladder-step">
+                        <span class="ladder-lv">Nv 5</span>
+                        <h3>Modo bestia</h3>
+                        <p>El largo plazo, con toda su recompensa.</p>
+                    </div>
+                </li>
+            </ol>
+            <p class="levels-note">Cada nivel trae seis movimientos nuevos para que tu gemelo presuma.</p>
+        </div>
+    </section>
+
+    <!-- ============================= STREAK RULES ============================= -->
+    <section class="section" id="streak">
+        <div class="container">
+            <header class="section-head">
+                <span class="section-kicker">Cómo funciona la racha</span>
+                <h2 class="section-title">Cada día cuenta. Los de descanso también.</h2>
+                <p class="section-subtitle">Planifica tus días de entrenamiento una vez. Gym Twins te dice lo que necesita cada día.</p>
+            </header>
+
+            <div class="rules-grid">
+                <article class="rule card">
+                    <span class="rule-icon" aria-hidden="true">💪</span>
+                    <h3>Días de gimnasio</h3>
+                    <p>Elige los días en que entrenas. Esos días, anota un entrenamiento de 10 minutos o más.</p>
+                </article>
+                <article class="rule rule--rest card">
+                    <span class="rule-icon" aria-hidden="true">🌙</span>
+                    <h3>Días de descanso</h3>
+                    <p>Los demás días, un check-in de descanso rápido mantiene viva la racha. Un entrenamiento también cuenta.</p>
+                </article>
+                <article class="rule card">
+                    <span class="rule-icon" aria-hidden="true">🕒</span>
+                    <h3>Tu día termina a las 3:00</h3>
+                    <p>Una sesión tardía cuenta para el día en que empezó, y el día no se cierra hasta las 3:00.</p>
+                </article>
+            </div>
+
+            <!-- What happens after a missed day: tired, then one of two outcomes -->
+            <div class="miss">
+                <h3 class="miss-title">¿Te saltaste un día?</h3>
+                <div class="miss-flow">
+                    <div class="miss-step miss-step--tired card">
+                        <div class="sprite" role="img" aria-label="Un gemelo cansado y en gris"
+                             style="background-image: url('/Assets/sprites/twin-lv3-idle.png'); --frames: 6;"></div>
+                        <div>
+                            <h4>Tu gemelo se cansa</h4>
+                            <p>La racha se reinicia y tienes 3 días para recuperarte.</p>
+                        </div>
+                    </div>
+                    <span class="miss-arrow" aria-hidden="true">→</span>
+                    <div class="miss-outcomes">
+                        <div class="miss-step card">
+                            <div class="sprite" role="img" aria-label="El gemelo recupera todo su color"
+                                 style="background-image: url('/Assets/sprites/twin-lv3-idle.png'); --frames: 6;"></div>
+                            <div>
+                                <h4>Entrena en 3 días</h4>
+                                <p>Tu gemelo se recupera y mantiene su nivel.</p>
+                            </div>
+                        </div>
+                        <div class="miss-step miss-step--shrink card">
+                            <div class="sprite" role="img" aria-label="El gemelo, un nivel más pequeño"
+                                 style="background-image: url('/Assets/sprites/twin-lv2-idle.png'); --frames: 7;"></div>
+                            <div>
+                                <h4>Sin entrenar en 3 días</h4>
+                                <p>Tu gemelo baja un nivel. Los Principiantes no pueden bajar más.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================= FEATURES ============================= -->
+    <section class="section" id="features">
+        <div class="container">
+            <header class="section-head">
+                <span class="section-kicker">Dentro de la app</span>
+                <h2 class="section-title">Hecha para el hábito diario</h2>
+                <p class="section-subtitle">Entrena, haz check-in y haz crecer a tu gemelo. Añade un coach, amigos y algo de reto si quieres.</p>
+            </header>
+
+            <div class="features-grid">
+                <article class="feature card">
+                    <div class="feature-icon" aria-hidden="true">⚡</div>
+                    <h3>Anota en unos 10 segundos</h3>
+                    <p>Elige las zonas del cuerpo que entrenaste, indica el tiempo y cuéntanos qué tal fue. Listo.</p>
+                </article>
+                <article class="feature card">
+                    <div class="feature-icon" aria-hidden="true">⏱️</div>
+                    <h3>Entrenamientos en vivo</h3>
+                    <p>Registra series, peso y repeticiones sobre la marcha. Al terminar una serie empieza solo un descanso de 90 segundos; puedes añadir 30 segundos u omitirlo. Si la app se cierra a mitad de entrenamiento, retomas donde lo dejaste.</p>
+                </article>
+                <article class="feature card">
+                    <div class="feature-icon" aria-hidden="true">✨</div>
+                    <h3>Escenas de evolución</h3>
+                    <p>Cuando tu gemelo sube de nivel vives el momento completo: un brillo, un destello y la nueva forma. Toca para acelerarlo.</p>
+                </article>
+                <article class="feature card">
+                    <div class="feature-icon" aria-hidden="true">🤖</div>
+                    <h3>Spot, tu coach con IA</h3>
+                    <p>Charla sobre entrenamiento, recibe una sugerencia para la sesión de hoy y mira qué zonas del cuerpo has dejado de lado. Spot usa IA de OpenAI, solo funciona cuando se lo pides y solo después de que lo permitas. Para mayores de 18 años. No es un consejo médico.</p>
+                </article>
+                <article class="feature card">
+                    <div class="feature-icon" aria-hidden="true">🍽️</div>
+                    <h3>Comida</h3>
+                    <p>Haz una foto a tu plato y obtén una estimación de calorías y macros. La foto se usa una vez y nunca se guarda. También puedes añadir comidas a mano y ver tu día frente a un objetivo de calorías, con metas de proteínas, carbohidratos y grasas. Solo son estimaciones. Para mayores de 18 años.</p>
+                </article>
+                <article class="feature card">
+                    <div class="feature-icon" aria-hidden="true">📋</div>
+                    <h3>Programas para tu gimnasio</h3>
+                    <p>Añade hasta 5 gimnasios y marca su equipo de una lista de 27 aparatos habituales, o escanea un gimnasio con fotos o un video (adultos; las fotos solo se usan para encontrar equipo y no se guardan). Elige uno de 8 programas listos, que cambian un ejercicio que tu gimnasio no puede hacer, o pide a Spot un programa de 4 semanas según tus días de entrenamiento, tu tiempo y el equipo de tu gimnasio. Empieza cualquier día del programa como entrenamiento en vivo; arranca con las series que anotaste la última vez.</p>
+                </article>
+                <article class="feature card">
+                    <div class="feature-icon" aria-hidden="true">📚</div>
+                    <h3>Biblioteca de ejercicios</h3>
+                    <p>Explora más de 90 ejercicios por zona del cuerpo y equipo. Funciona sin conexión y no necesita cuenta.</p>
+                </article>
+                <article class="feature card">
+                    <div class="feature-icon" aria-hidden="true">🤝</div>
+                    <h3>Amigos y rachas compartidas</h3>
+                    <p>Invita a un amigo con un enlace y mantén con él una racha compartida. Cada uno ve el nombre del gemelo del otro, su aspecto, su nivel y si se cumplió el día, y nada más. Puedes denunciar, bloquear o salir cuando quieras.</p>
+                </article>
+                <article class="feature card">
+                    <div class="feature-icon" aria-hidden="true">💀</div>
+                    <h3>Hardmode</h3>
+                    <p>Para quien quiere algo en juego. Cada entrenamiento necesita una foto del gimnasio que se queda en tu teléfono, el XP es 1,5x y un día sin entrenar le cuesta un nivel a tu gemelo. Si faltas un día en el nivel 1, tu gemelo muere. Es opcional y puedes salir cuando quieras.</p>
+                </article>
+                <article class="feature card">
+                    <div class="feature-icon" aria-hidden="true">🎮</div>
+                    <h3>Gym Dash</h3>
+                    <p>Un juego de carrera rápido para tu temporizador de descanso: toca para saltar, desliza hacia abajo para agacharte bajo la barra de dominadas. Funciona sin conexión y no envía nada.</p>
+                </article>
+                <article class="feature card">
+                    <div class="feature-icon" aria-hidden="true">💎</div>
+                    <h3>Gemas y misiones diarias</h3>
+                    <p>Gana gemas con entrenamientos, misiones diarias e hitos. Las gemas no se pueden comprar, así que cada una demuestra que entrenaste.</p>
+                </article>
+                <article class="feature card">
+                    <div class="feature-icon" aria-hidden="true">🛡️</div>
+                    <h3>Congelación, escudo y boost</h3>
+                    <p>Gasta gemas en la Tienda en una congelación de racha, un escudo de nivel o un boost de XP. No funcionan en Hardmode.</p>
+                </article>
+                <article class="feature card">
+                    <div class="feature-icon" aria-hidden="true">🏅</div>
+                    <h3>Medallas y logros</h3>
+                    <p>Medallas por rachas largas y logros para coleccionar. Cada uno da gemas una sola vez.</p>
+                </article>
+                <article class="feature card">
+                    <div class="feature-icon" aria-hidden="true">📱</div>
+                    <h3>Widgets, Live Activity y Apple Watch</h3>
+                    <p>Un mapa de calor en tu pantalla de inicio, un widget de racha en la pantalla de bloqueo y una Live Activity de entrenamiento con tu temporizador de descanso y Serie hecha en la pantalla de bloqueo y en la Dynamic Island. En Apple Watch: tu gemelo y tu racha y, durante un entrenamiento, la serie actual, el temporizador de descanso y Serie hecha. El reloj muestra el entrenamiento de tu iPhone, así que ten el teléfono cerca.</p>
+                </article>
+                <article class="feature card">
+                    <div class="feature-icon" aria-hidden="true">🖼️</div>
+                    <h3>Tarjetas para compartir</h3>
+                    <p>Comparte una tarjeta de tu gemelo, tu racha, un entrenamiento o una evolución desde el menú de compartir de iOS. Las tarjetas nunca muestran peso, grasa corporal ni calorías.</p>
+                </article>
+                <article class="feature card">
+                    <div class="feature-icon" aria-hidden="true">❤️</div>
+                    <h3>Apple Health</h3>
+                    <p>Rellena de antemano entrenamientos y medidas corporales desde Salud. Gym Twins solo lee. Los valores de Salud se quedan en tu teléfono y solo llegan a Spot si activas un ajuste aparte.</p>
+                </article>
+                <article class="feature card">
+                    <div class="feature-icon" aria-hidden="true">☁️</div>
+                    <h3>Respalda con Apple</h3>
+                    <p>Opcional. Inicia sesión con Apple para conservar a tu gemelo al cambiar de teléfono y para jugar con amigos. Si lo omites, Gym Twins funciona igual; tu progreso solo se queda en este teléfono.</p>
+                </article>
+                <article class="feature card">
+                    <div class="feature-icon" aria-hidden="true">🔔</div>
+                    <h3>Recordatorios de racha</h3>
+                    <p>Un aviso cuando hoy aún falta un entrenamiento o un check-in, para que un día ajetreado no te cueste la racha.</p>
+                </article>
+                <article class="feature feature--wide card">
+                    <div>
+                        <div class="feature-icon" aria-hidden="true">🎨</div>
+                        <h3>Elige tu gemelo</h3>
+                        <p>Escoge uno de cinco aspectos y ponle nombre a tu gemelo. Te acompaña desde el primer entrenamiento.</p>
+                    </div>
+                    <div class="feature-looks">
+                        <div class="sprite" role="img" aria-label="Aspecto de gemelo 1" style="background-image: url('/Assets/sprites/twin-look-1.png'); --frames: 6;"></div>
+                        <div class="sprite" role="img" aria-label="Aspecto de gemelo 2" style="background-image: url('/Assets/sprites/twin-look-2.png'); --frames: 6;"></div>
+                        <div class="sprite" role="img" aria-label="Aspecto de gemelo 3" style="background-image: url('/Assets/sprites/twin-look-3.png'); --frames: 6;"></div>
+                        <div class="sprite" role="img" aria-label="Aspecto de gemelo 4" style="background-image: url('/Assets/sprites/twin-look-4.png'); --frames: 6;"></div>
+                        <div class="sprite" role="img" aria-label="Aspecto de gemelo 5" style="background-image: url('/Assets/sprites/twin-look-5.png'); --frames: 6;"></div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================= PRIVACY BAND ============================= -->
+    <section class="section" id="privacy" aria-labelledby="privacyTitle">
+        <div class="container">
+            <div class="privacy-band card">
+                <h2 id="privacyTitle">Tus datos de Salud se quedan en tu teléfono.</h2>
+                <ul class="privacy-points">
+                    <li><span aria-hidden="true">❤️</span><p>Gym Twins lee Apple Health y nunca escribe en ella. La estatura, el peso, la grasa corporal, el sexo y la fecha de nacimiento de Salud nunca se suben. Solo llegan a Spot si activas un ajuste aparte.</p></li>
+                    <li><span aria-hidden="true">🤖</span><p>Spot envía datos a OpenAI solo después de que lo permitas, solo cuando se lo pides y solo en el caso de adultos. Las fotos de Hardmode nunca salen de tu teléfono, y la foto de una comida se usa una vez y nunca se guarda.</p></li>
+                    <li><span aria-hidden="true">🚫</span><p>Sin anuncios, sin rastreo entre apps y sitios web, y nunca vendemos tus datos. Las estadísticas de uso anónimas vienen activadas por defecto y puedes desactivarlas en Ajustes.</p></li>
+                    <li><span aria-hidden="true">🗑️</span><p>Eliminar mis datos, en Ajustes, borra tu progreso de nuestros servidores y todo lo que Gym Twins guarda en tu teléfono.</p></li>
+                </ul>
+                <p><a href="/privacy.html">Lee la política de privacidad (inglés)</a> <span aria-hidden="true">&middot;</span> <a href="/consumer-health-data.html">Política de datos de salud del consumidor (inglés)</a></p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================= FINAL CTA ============================= -->
+    <section class="section final-cta" id="get">
+        <div class="container">
+            <div class="sprite" role="img" aria-label="Un gemelo en Modo bestia con el puño en alto"
+                 style="background-image: url('/Assets/sprites/twin-lv5-idle.png'); --frames: 6;"></div>
+            <h2>Tu gemelo te está esperando.</h2>
+            <p>Gym Twins llegará pronto al App Store para iPhone.</p>
+            <a class="store-badge" data-store-badge>
+                <img src="/Assets/icon.png" alt="" class="store-badge__icon" width="40" height="40"> <span class="store-badge__text"><small>Próximamente</small><strong>en el App Store</strong></span>
+            </a>
+            <p class="fine-print">Gym Twins es una suscripción de renovación automática: semanal con 3 días de prueba gratis, o anual, y puede haber un plan mensual en la app. Los precios se muestran en la app antes de comprar. Spot, Comida y los programas con IA son para mayores de 18 años. Consulta los <a href="/terms.html">Términos de uso (inglés)</a> y la <a href="/privacy.html">Política de privacidad (inglés)</a>.</p>
+        </div>
+    </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <img src="/Assets/icon.png" alt="" class="footer-logo" width="44" height="44">
+                    <div>
+                        <span class="footer-name">Gym Twins</span>
+                        <span class="footer-tag">Contador de racha de gimnasio para iPhone</span>
+                    </div>
+                </div>
+                <nav class="footer-links" aria-label="Pie de página">
+                    <a href="/es/ejercicios/">Ejercicios</a>
+                    <a href="/es/programas/">Programas</a>
+                    <a href="/es/contador-racha-entrenamiento/">Contador de racha de entrenamiento</a>
+                    <a href="/es/guias/">Guías</a>
+                    <a href="/es/calculadoras/">Calculadoras</a>
+                    <a href="#features">Funciones</a>
+                    <a href="/es/contacto/">Soporte</a>
+                    <a href="/privacy.html">Política de privacidad (inglés)</a>
+                    <a href="/consumer-health-data.html">Política de privacidad de datos de salud del consumidor (inglés)</a>
+                    <a href="/terms.html">Términos de uso (inglés)</a>
+                </nav>
+            </div>
+    <!-- lang-switch:start (tools/build.py) -->
+            <nav class="lang-switch" translate="no" aria-label="Idioma"><a href="/" hreflang="en" lang="en">English</a><a href="/de/" hreflang="de" lang="de">Deutsch</a><a href="/fr/" hreflang="fr" lang="fr">Français</a><a href="/ja/" hreflang="ja" lang="ja">日本語</a><a href="/ko/" hreflang="ko" lang="ko">한국어</a><a href="/pt-br/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a><a href="/es/" hreflang="es" lang="es" aria-current="page">Español</a><a href="/it/" hreflang="it" lang="it">Italiano</a><a href="/nl/" hreflang="nl" lang="nl">Nederlands</a></nav>
+    <!-- lang-switch:end -->
+            <p class="footer-copyright">&copy; 2026 Asım Can Yağız. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script id="gt-i18n" type="application/json">{"badge.aria": "Descarga Gym Twins en el App Store", "badge.alt": "Descargar en el App Store", "demo.levels": ["Principiante", "Primer pump", "Constante a tope", "Modo Hierro", "Modo bestia"], "demo.ariaTwin": "Tu gemelo en el nivel {level}, {name}", "demo.ariaTwinTired": "Tu gemelo en el nivel {level}, {name}, con aspecto cansado", "demo.level": "Nv {level} · {name}", "demo.streakAria.one": "Racha: {n} día", "demo.streakAria.other": "Racha: {n} días", "demo.tired.one": "💤 Cansado · queda {n} día", "demo.tired.other": "💤 Cansado · quedan {n} días", "demo.maxLevel": "Nivel máximo", "demo.next": "Siguiente: {name}", "demo.today": "Hoy: {day} · {kind}", "demo.gymDay": "día de gimnasio", "demo.restDay": "día de descanso", "demo.noShrink": "Tres días sin entrenar. Tu gemelo ya es Principiante, así que no puede bajar más.", "demo.shrank": "Tres días sin entrenar. Tu gemelo bajó al nivel {level}, {name}.", "demo.recovered": "Entrenamiento anotado. Tu gemelo se recuperó y mantuvo su nivel. Racha: {n}.", "demo.logged": "Entrenamiento anotado. Suma XP y tu racha es de {n}.", "demo.recoveredEvolved": "¡Recuperado y evolucionado! Tu gemelo ya es nivel {level}, {name}.", "demo.evolved": "Evolución. Tu gemelo ya es nivel {level}, {name}.", "demo.checkedIn": "Check-in de descanso hecho. Racha: {n}.", "demo.checkedInTired": "Check-in de descanso hecho. Racha: {n}. Sigue cansado: solo un entrenamiento lo recupera.", "demo.missedAgain.one": "Otro día sin entrenar. Anota un entrenamiento en {n} día o tu gemelo bajará de nivel.", "demo.missedAgain.other": "Otro día sin entrenar. Anota un entrenamiento en {n} días o tu gemelo bajará de nivel.", "demo.broken": "Racha rota. Tu gemelo está cansado. Un entrenamiento en los próximos 3 días lo recupera.", "demo.nothing": "Aún no hay nada que perder. Empieza una racha con tu próximo entrenamiento o check-in."}</script>
+    <script src="/js/main.js"></script>
+</body>
+</html>

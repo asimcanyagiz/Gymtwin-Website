@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#FFFFFF">
+    <title>1RM 계산기: 최대 중량을 안전하게 추정하기</title>
+    <meta name="description" content="1~12회 세트로 엡리와 브지키 공식을 써서 1RM(1회 최대 중량)을 추정하고, 55%~100% 훈련 중량까지 확인해 보세요.">
+    <link rel="canonical" href="https://gymtwins.com/ko/1rm-gyesangi/">
+    <link rel="alternate" hreflang="en" href="https://gymtwins.com/one-rep-max-calculator/">
+    <link rel="alternate" hreflang="de" href="https://gymtwins.com/de/1rm-rechner/">
+    <link rel="alternate" hreflang="fr" href="https://gymtwins.com/fr/calculateur-1rm/">
+    <link rel="alternate" hreflang="ja" href="https://gymtwins.com/ja/1rm-keisan/">
+    <link rel="alternate" hreflang="ko" href="https://gymtwins.com/ko/1rm-gyesangi/">
+    <link rel="alternate" hreflang="pt-BR" href="https://gymtwins.com/pt-br/calculadora-de-1rm/">
+    <link rel="alternate" hreflang="es" href="https://gymtwins.com/es/calculadora-1rm/">
+    <link rel="alternate" hreflang="it" href="https://gymtwins.com/it/calcolo-massimale/">
+    <link rel="alternate" hreflang="nl" href="https://gymtwins.com/nl/1rm-berekenen/">
+    <link rel="alternate" hreflang="x-default" href="https://gymtwins.com/one-rep-max-calculator/">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Gym Twins">
+    <meta property="og:url" content="https://gymtwins.com/ko/1rm-gyesangi/">
+    <meta property="og:title" content="1RM 계산기: 최대 중량을 안전하게 추정하기">
+    <meta property="og:description" content="1~12회 세트로 엡리와 브지키 공식을 써서 1RM(1회 최대 중량)을 추정하고, 55%~100% 훈련 중량까지 확인해 보세요.">
+    <meta property="og:image" content="https://gymtwins.com/Assets/og-image.png">
+    <meta property="og:locale" content="ko_KR">
+    <meta property="og:locale:alternate" content="en_US">
+    <meta property="og:locale:alternate" content="de_DE">
+    <meta property="og:locale:alternate" content="fr_FR">
+    <meta property="og:locale:alternate" content="ja_JP">
+    <meta property="og:locale:alternate" content="pt_BR">
+    <meta property="og:locale:alternate" content="es_ES">
+    <meta property="og:locale:alternate" content="it_IT">
+    <meta property="og:locale:alternate" content="nl_NL">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="icon" type="image/png" href="/Assets/favicon.png">
+    <link rel="apple-touch-icon" href="/Assets/apple-touch-icon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/css/style.css">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "1RM 계산기", "url": "https://gymtwins.com/ko/1rm-gyesangi/", "description": "1~12회 세트로 엡리와 브지키 공식을 써서 1RM(1회 최대 중량)을 추정하고, 55%~100% 훈련 중량까지 확인해 보세요.", "applicationCategory": "HealthApplication", "operatingSystem": "Any", "browserRequirements": "Requires JavaScript", "inLanguage": "ko", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "1RM 계산기는 얼마나 정확한가요?", "acceptedAnswer": {"@type": "Answer", "text": "추정치예요. 3~6회 세트에서는 보통 가깝고, 횟수가 늘수록 신뢰도가 떨어져요. 실제 최대치는 그날 컨디션, 수면, 기술에도 달려 있어요."}}, {"@type": "Question", "name": "진짜 1RM을 시험해 봐야 하나요?", "acceptedAnswer": {"@type": "Answer", "text": "그럴 필요 없어요. 추정 최대치로 훈련해도 잘 되고, 진짜 최대치 시도의 위험도 피할 수 있어요. 시험한다면 스포터나 세이프티 바를 쓰세요."}}, {"@type": "Question", "name": "무게에 바도 포함되나요?", "acceptedAnswer": {"@type": "Answer", "text": "네. 바와 원판을 합친 총 무게를 입력하세요."}}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "홈", "item": "https://gymtwins.com/ko/"}, {"@type": "ListItem", "position": 2, "name": "계산기", "item": "https://gymtwins.com/ko/gyesangi/"}, {"@type": "ListItem", "position": 3, "name": "1RM 계산기"}]}</script>
+</head>
+<body>
+    <a href="#main" class="skip-link">본문으로 건너뛰기</a>
+    <nav class="navbar" aria-label="메인">
+        <div class="container navbar-container">
+            <a href="/ko/" class="navbar-brand" aria-label="Gym Twins 홈">
+                <img src="/Assets/icon.png" alt="" class="navbar-logo" width="38" height="38">
+                <span class="navbar-name">Gym Twins</span>
+            </a>
+            <div class="navbar-menu" id="navbarMenu">
+                <a href="/ko/#features" class="navbar-link">기능</a>
+                <a href="/ko/undong-gaideu/" class="navbar-link">운동 가이드</a>
+                <a href="/ko/undong-rutin/" class="navbar-link">운동 루틴</a>
+                <a href="/ko/munui/" class="navbar-link">지원</a>
+                <a href="/ko/#get" class="navbar-cta">출시 예정</a>
+            </div>
+            <button class="navbar-toggle" id="navbarToggle" aria-label="메뉴 열기" aria-expanded="false" aria-controls="navbarMenu">
+                <span class="navbar-toggle-icon"></span>
+            </button>
+        </div>
+    </nav>
+
+    <main id="main">
+    <article class="ex">
+      <div class="container ex-wrap">
+        <nav class="crumbs" aria-label="이동 경로"><a href="/ko/">홈</a> / <a href="/ko/gyesangi/">계산기</a></nav>
+        <header class="ex-head">
+          <div class="ex-art card guide-twin"><div class="sprite" role="img" aria-label="근육을 뽐내는 레벨 5 트윈" style="background-image: url('/Assets/sprites/twin-lv5-flex.png'); --frames: 8;"></div></div>
+          <div>
+            <span class="section-kicker">계산기</span>
+            <h1>1RM 계산기</h1>
+            <p class="ex-answer">무게와 그 무게로 한 정확한 횟수(최대 12회)를 입력하세요. 엡리 공식으로 한 번 들 수 있는 최대 무게를 추정하고, 비교용으로 브지키 공식도 보여 줘요. 그리고 그 55%~100%의 훈련 중량과 예상 횟수를 표로 정리해요. 진짜 최대치를 시험해 볼 필요는 없어요.</p>
+          </div>
+        </header>
+        <section class="calc card" aria-label="1RM 계산기">
+        <form class="calc-form" data-calc="onerm" novalidate><fieldset class="calc-seg"><legend>단위</legend><label><input type="radio" name="units" value="metric" checked><span>kg</span></label><label><input type="radio" name="units" value="imperial"><span>lb</span></label></fieldset><div class="calc-grid"><div class="calc-field"><label for="lifted">든 무게</label><div class="calc-input"><input id="lifted" name="lifted" type="text" inputmode="decimal" autocomplete="off"><span class="calc-unit" data-metric="kg" data-imperial="lb">kg</span></div></div><div class="calc-field"><label for="reps">반복 횟수</label><div class="calc-input"><input id="reps" name="reps" type="text" inputmode="numeric" autocomplete="off"><span class="calc-unit">1-12</span></div></div></div></form>
+          <div class="calc-out" aria-live="polite"><p class="calc-hint">항목을 채우면 결과가 나와요.</p></div>
+          <noscript><p class="calc-hint">이 계산기는 JavaScript가 필요해요.</p></noscript>
+          <p class="calc-note">성인을 위한 추정치예요. 의학적 조언이 아니에요.</p>
+        </section>
+        <section class="ex-block card"><h2>계산 방식</h2><ul><li><strong>엡리:</strong> 무게 × (1 + 횟수 ÷ 30).</li><li><strong>브지키:</strong> 무게 × 36 ÷ (37 − 횟수).</li></ul><p>두 공식은 적은 횟수에서는 거의 일치하고 횟수가 늘수록 벌어져요. 12회를 넘으면 둘 다 믿기 어려워서 계산기가 거기서 멈춰요. 3~6회 세트가 가장 좋은 추정치를 줘요.</p></section><section class="ex-block card"><h2>좋은 입력값 고르기</h2><p>자세가 좋고 한계에 가깝게 끝낸, 최근의 세트를 쓰세요. 많아야 한두 회가 남은 정도예요. 바의 무게도 세세요. 무게는 바와 원판을 합친, 들어 올린 전부예요. 운동마다 따로 계산하세요. 벤치 프레스 최대치로는 스쿼트를 알 수 없어요.</p></section><section class="ex-block card"><h2>퍼센트 활용하기</h2><ul><li><strong>85~95%</strong>로 1~5회: 근력.</li><li><strong>65~80%</strong>로 6~12회: 근육 키우기.</li><li><strong>50~60%</strong>: 워밍업, 기술, 스피드 운동.</li></ul><p>고중량 세트는 스포터나 세이프티 바와 함께 하고, 아프면 멈추세요.</p></section><section class="ex-block card"><h2>Gym Twins에서의 내 운동</h2><p>Gym Twins는 1RM을 추정하지 않아요. 라이브 운동에서 세트마다 무게와 횟수를 기록하고, 루틴의 하루를 시작하면 지난번에 기록한 세트에서 시작해서 넘어서야 할 기록이 보여요.</p></section>
+        <aside class="ex-cta card"><div><h2>Gym Twins에서 시작해 보세요</h2><p>운동 날짜를 계획하고, 연속 기록을 이어 가고, 픽셀 트윈이 초급부터 비스트 모드까지 자라는 모습을 지켜보세요.</p></div><a class="store-badge" data-store-badge><img src="/Assets/icon.png" alt="" class="store-badge__icon" width="40" height="40"><span class="store-badge__text"><small>출시 예정</small><strong>App Store에서</strong></span></a></aside>
+        <section class="faq guide-faq"><h2>자주 묻는 질문</h2><details class="card"><summary>1RM 계산기는 얼마나 정확한가요?</summary><div class="faq-answer"><p>추정치예요. 3~6회 세트에서는 보통 가깝고, 횟수가 늘수록 신뢰도가 떨어져요. 실제 최대치는 그날 컨디션, 수면, 기술에도 달려 있어요.</p></div></details><details class="card"><summary>진짜 1RM을 시험해 봐야 하나요?</summary><div class="faq-answer"><p>그럴 필요 없어요. 추정 최대치로 훈련해도 잘 되고, 진짜 최대치 시도의 위험도 피할 수 있어요. 시험한다면 스포터나 세이프티 바를 쓰세요.</p></div></details><details class="card"><summary>무게에 바도 포함되나요?</summary><div class="faq-answer"><p>네. 바와 원판을 합친 총 무게를 입력하세요.</p></div></details></section>
+        <section class="ex-related"><h2>다음 글</h2><ul class="guide-links"><li><a href="/ko/chegyejeok-undong-rutin/">랜덤 운동일까, 체계적인 루틴일까?</a></li><li><a href="/ko/undong-aep-kg-lb-danwi/">kg과 lb 바꾸기</a></li><li><a href="/ko/munui/">지원 및 자주 묻는 질문</a></li></ul></section>
+      </div>
+    </article>
+    <script type="module" src="/js/calculators.mjs"></script>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <img src="/Assets/icon.png" alt="" class="footer-logo" width="44" height="44">
+                    <div>
+                        <span class="footer-name">Gym Twins</span>
+                        <span class="footer-tag">iPhone용 헬스 연속 기록 앱</span>
+                    </div>
+                </div>
+                <nav class="footer-links" aria-label="푸터">
+                    <a href="/ko/undong-gaideu/">운동 가이드</a>
+                    <a href="/ko/undong-rutin/">운동 루틴</a>
+                    <a href="/ko/undong-yeonsok-girok/">운동 연속 기록 앱</a>
+                    <a href="/ko/gaideu/">가이드</a>
+                    <a href="/ko/gyesangi/">계산기</a>
+                    <a href="/ko/munui/">지원</a>
+                    <a href="/privacy.html">개인정보 처리방침(영어)</a>
+                    <a href="/consumer-health-data.html">소비자 건강 데이터 개인정보 처리방침(영어)</a>
+                    <a href="/terms.html">이용약관(영어)</a>
+                </nav>
+            </div>
+            <nav class="lang-switch" aria-label="언어"><a href="/one-rep-max-calculator/" hreflang="en" lang="en">English</a><a href="/de/1rm-rechner/" hreflang="de" lang="de">Deutsch</a><a href="/fr/calculateur-1rm/" hreflang="fr" lang="fr">Français</a><a href="/ja/1rm-keisan/" hreflang="ja" lang="ja">日本語</a><a href="/ko/1rm-gyesangi/" hreflang="ko" lang="ko" aria-current="page">한국어</a><a href="/pt-br/calculadora-de-1rm/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a><a href="/es/calculadora-1rm/" hreflang="es" lang="es">Español</a><a href="/it/calcolo-massimale/" hreflang="it" lang="it">Italiano</a><a href="/nl/1rm-berekenen/" hreflang="nl" lang="nl">Nederlands</a></nav>
+            <p class="footer-copyright">&copy; 2026 Asım Can Yağız. 모든 권리 보유.</p>
+        </div>
+    </footer>
+
+    <script id="gt-i18n" type="application/json">{"badge.aria": "App Store에서 Gym Twins 다운로드", "badge.alt": "App Store에서 다운로드", "calc.tapeNeedsSex": "줄자 방식은 남성용과 여성용 공식이 달라요. 하나를 고르거나 키와 몸무게 방식을 사용해 보세요.", "calc.adultsEstimate": "이 추정치는 만 18세 이상 성인용이에요.", "calc.adultsCalculator": "이 계산기는 만 18세 이상 성인용이에요.", "calc.bodyFat": "체지방률", "calc.about": "약 {n}%", "calc.percent": "{n}%", "calc.bmiLine": "BMI {bmi}: {category}", "calc.perDay": "하루", "calc.kcal": "{n} kcal", "calc.protein": "단백질", "calc.carbs": "탄수화물", "calc.fat": "지방", "calc.grams": "{n} g", "calc.maintenance": "유지 칼로리(TDEE): {n} kcal", "calc.bmr": "기초대사량(BMR): {n} kcal", "calc.floor": "하루 최소 {n}칼로리로 맞췄어요.", "calc.lowBmi": "BMI가 18.5 미만이라 감량 대신 유지 칼로리로 계산했어요.", "calc.repsRange": "1~12회를 입력해 주세요. 12회가 넘으면 공식이 부정확해져요.", "calc.oneRm": "예상 1RM(1회 최대 중량)", "calc.brzycki": "브지키: {value}", "calc.weightUnit": "{n} {unit}", "calc.tableCaption": "훈련 중량", "calc.tablePct": "1RM 대비 %", "calc.tableWeight": "무게", "calc.tableReps": "가능한 횟수(약)", "cat.Underweight": "저체중", "cat.Healthy weight": "정상 체중", "cat.Overweight": "과체중", "cat.Obesity": "비만", "cat.Essential fat": "필수 지방", "cat.Athletes": "운동선수", "cat.Fitness": "피트니스", "cat.Average": "평균", "cat.Obese": "비만"}</script>
+<script src="/js/main.js"></script>
+</body>
+</html>

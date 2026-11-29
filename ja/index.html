@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="google-site-verification" content="JJLfurtb8m7eNZBECvVjCWsq-p-lQZnkD-hgf3qh7qY" />
+    <meta name="theme-color" content="#FFFFFF">
+    <meta name="description" content="Gym Twinsは、iPhone向けのジム連続記録トラッカー兼ワークアウト記録アプリです。毎日ワークアウトか休息日のチェックインを記録すると、ピクセルツインが育ちます。近日公開。">
+    <meta name="keywords" content="ジム 連続記録, ワークアウト 記録アプリ, 筋トレ 習慣, トレーニング記録, 筋トレ 続ける, AIコーチ, カロリー管理, トレーニングプログラム, ピクセルアート, モチベーション, iPhone 筋トレアプリ">
+    <meta name="author" content="Asım Can Yağız">
+
+    <!-- Canonical -->
+    <link rel="canonical" href="https://gymtwins.com/ja/">
+    <!-- i18n-head:start (tools/build.py) -->
+    <link rel="alternate" hreflang="en" href="https://gymtwins.com/">
+    <link rel="alternate" hreflang="de" href="https://gymtwins.com/de/">
+    <link rel="alternate" hreflang="fr" href="https://gymtwins.com/fr/">
+    <link rel="alternate" hreflang="ja" href="https://gymtwins.com/ja/">
+    <link rel="alternate" hreflang="ko" href="https://gymtwins.com/ko/">
+    <link rel="alternate" hreflang="pt-BR" href="https://gymtwins.com/pt-br/">
+    <link rel="alternate" hreflang="es" href="https://gymtwins.com/es/">
+    <link rel="alternate" hreflang="it" href="https://gymtwins.com/it/">
+    <link rel="alternate" hreflang="nl" href="https://gymtwins.com/nl/">
+    <link rel="alternate" hreflang="x-default" href="https://gymtwins.com/">
+    <meta property="og:locale" content="ja_JP">
+    <meta property="og:locale:alternate" content="en_US">
+    <meta property="og:locale:alternate" content="de_DE">
+    <meta property="og:locale:alternate" content="fr_FR">
+    <meta property="og:locale:alternate" content="ko_KR">
+    <meta property="og:locale:alternate" content="pt_BR">
+    <meta property="og:locale:alternate" content="es_ES">
+    <meta property="og:locale:alternate" content="it_IT">
+    <meta property="og:locale:alternate" content="nl_NL">
+    <!-- i18n-head:end -->
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Gym Twins">
+    <meta property="og:url" content="https://gymtwins.com/ja/">
+    <meta property="og:title" content="Gym Twins：通うほど、ツインが育つ">
+    <meta property="og:description" content="トレーニングすると初級からビーストモードまで育ち、サボると疲れてしまうピクセルアートのツインがいる、ジム連続記録トラッカー。App Storeに近日登場。">
+    <meta property="og:image" content="https://gymtwins.com/Assets/og-image.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Gym Twins：通うほど、ツインが育つ">
+    <meta name="twitter:description" content="トレーニングすると育ち、サボると疲れてしまうピクセルアートのツインがいる、ジム連続記録トラッカー。App Storeに近日登場。">
+    <meta name="twitter:image" content="https://gymtwins.com/Assets/og-image.png">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="/Assets/favicon.png">
+    <link rel="apple-touch-icon" href="/Assets/apple-touch-icon.png">
+
+    <!-- Font: Nunito (the web stand-in for the app's SF Pro Rounded) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800;900&display=swap" rel="stylesheet">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="/css/style.css">
+
+    <title>Gym Twins：ピクセルツインで続くジム連続記録アプリ</title>
+
+    <!-- Structured data: who publishes the site and what the app is -->
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://gymtwins.com/#org","name":"Gym Twins","url":"https://gymtwins.com/","logo":"https://gymtwins.com/Assets/icon.png"},{"@type":"WebSite","@id":"https://gymtwins.com/#site","name":"Gym Twins","url":"https://gymtwins.com/","publisher":{"@id":"https://gymtwins.com/#org"}},{"@type":"MobileApplication","name":"Gym Twins","operatingSystem":"iOS 17 or later","applicationCategory":"HealthApplication","description":"iPhone向けのジム連続記録トラッカー兼ワークアウト記録アプリ。ジムの日はワークアウト、休息日はチェックインを記録すると、ピクセルツインが5段階で育ちます。","image":"https://gymtwins.com/Assets/icon.png","url":"https://gymtwins.com/","publisher":{"@id":"https://gymtwins.com/#org"}}]}</script>
+</head>
+<body>
+    <!-- Skip link for keyboard users -->
+    <a href="#main" class="skip-link">本文へスキップ</a>
+
+    <!-- Navigation Bar: brand + menu + CTA -->
+    <nav class="navbar" aria-label="メイン">
+        <div class="container navbar-container">
+            <a href="/ja/" class="navbar-brand" aria-label="Gym Twins home">
+                <img src="/Assets/icon.png" alt="" class="navbar-logo" width="38" height="38">
+                <span class="navbar-name">Gym Twins</span>
+            </a>
+            <div class="navbar-menu" id="navbarMenu">
+                <a href="#levels" class="navbar-link">レベル</a>
+                <a href="#streak" class="navbar-link">使い方</a>
+                <a href="#features" class="navbar-link">機能</a>
+                <a href="/ja/shumoku/" class="navbar-link">種目</a>
+                <a href="/ja/puroguramu/" class="navbar-link">プログラム</a>
+                <a href="/ja/toiawase/" class="navbar-link">サポート</a>
+                <a href="#get" class="navbar-cta">近日公開</a>
+            </div>
+            <button class="navbar-toggle" id="navbarToggle" aria-label="メニューを開く" aria-expanded="false" aria-controls="navbarMenu">
+                <span class="navbar-toggle-icon"></span>
+            </button>
+        </div>
+    </nav>
+
+    <main id="main">
+    <!-- ============================= HERO ============================= -->
+    <section class="hero">
+        <div class="container hero-content">
+            <div class="hero-text">
+                <span class="hero-eyebrow"><span aria-hidden="true">🔥</span> iPhone向けジム連続記録トラッカー</span>
+                <h1 class="hero-title">通えば、<br><span class="highlight">ツインが育つ。</span></h1>
+                <p class="hero-subtitle">
+                    Gym Twinsは、トレーニング計画を毎日の連続記録に変えます。ジムの日はワークアウトを記録し、休息日はチェックイン。ピクセルツインが初級からビーストモードまで成長します。サボりすぎると疲れて、小さくなってしまいます。<strong>1日数タップで、強さをキープ。</strong>
+                </p>
+                <div class="hero-cta">
+                    <!-- Store badge placeholder: js/main.js turns it into Apple's badge once APP_STORE_URL is set -->
+                    <a class="store-badge" data-store-badge>
+                        <img src="/Assets/icon.png" alt="" class="store-badge__icon" width="40" height="40"> <span class="store-badge__text"><small>近日公開</small><strong>App Storeで</strong></span>
+                    </a>
+                    <span class="hero-note">iPhone向け · サブスクリプション</span>
+                </div>
+            </div>
+
+            <!-- Twin demo: a small copy of the app's home screen you can play with -->
+            <div class="demo card" id="twinDemo" role="group" aria-labelledby="demoTitle">
+                <h2 id="demoTitle" class="sr-only">連続記録を試す</h2>
+                <div class="demo-top">
+                    <span class="chip chip--level" data-demo="level">Lv 1 · 初級</span>
+                    <span class="chip chip--tired" data-demo="tired" hidden></span>
+                    <span class="chip chip--streak" data-demo="streak">🔥 0</span>
+                </div>
+
+                <div class="stage">
+                    <span class="stage-tag">あなたのツイン</span>
+                    <span class="stage-zzz" aria-hidden="true">💤</span>
+                    <div class="stage-twin">
+                        <div class="sprite" role="img" aria-label="レベル1のツイン、初級"
+                             style="background-image: url('/Assets/sprites/twin-lv1-idle.png'); --frames: 6;"></div>
+                    </div>
+                    <span class="stage-flash" aria-hidden="true"></span>
+                </div>
+
+                <div class="xp">
+                    <div class="xp-row"><span>XP</span><span data-demo="xp-label">次：スターターパンプ</span></div>
+                    <div class="xp-bar" role="progressbar" aria-label="次のレベルまでのXP" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+                        <span class="xp-fill"></span>
+                    </div>
+                </div>
+
+                <!-- Week strip: 💪 gym day, 🌙 rest day -->
+                <ul class="week" aria-label="今週">
+                    <li translate="no"><span class="day-letter">M</span><span class="dot" aria-hidden="true">💪</span></li>
+                    <li translate="no"><span class="day-letter">T</span><span class="dot" aria-hidden="true">🌙</span></li>
+                    <li translate="no"><span class="day-letter">W</span><span class="dot" aria-hidden="true">💪</span></li>
+                    <li translate="no"><span class="day-letter">T</span><span class="dot" aria-hidden="true">🌙</span></li>
+                    <li translate="no"><span class="day-letter">F</span><span class="dot" aria-hidden="true">💪</span></li>
+                    <li translate="no"><span class="day-letter">S</span><span class="dot" aria-hidden="true">💪</span></li>
+                    <li translate="no"><span class="day-letter">S</span><span class="dot" aria-hidden="true">🌙</span></li>
+                </ul>
+
+                <p class="demo-day" data-demo="day">今日：<strong>月曜日</strong> · ジムの日</p>
+
+                <div class="demo-actions">
+                    <button type="button" class="btn btn--primary btn--block" data-action="checkin" hidden>休息チェックイン</button>
+                    <button type="button" class="btn btn--primary btn--block" data-action="workout">ワークアウトを記録</button>
+                    <div class="demo-actions-row">
+                        <button type="button" class="btn btn--secondary" data-action="skip">今日はスキップ</button>
+                    </div>
+                </div>
+
+                <p class="demo-status" data-demo="status" aria-live="polite">ワークアウトを記録して、連続記録を始めましょう。</p>
+                <p class="demo-caption">実際の連続記録ルールを簡略化したプレビューです。</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================= LEVELS ============================= -->
+    <section class="section levels" id="levels">
+        <div class="container">
+            <header class="section-head">
+                <span class="section-kicker">5つのレベル</span>
+                <h2 class="section-title">1匹のツイン。5つの姿。</h2>
+                <p class="section-subtitle">
+                    ワークアウトはトレーニングした時間に応じてXPがたまります。バーが満たされると、ツインがフルスクリーンの演出で進化します。経験者は1〜2レベル上から始められます。
+                </p>
+            </header>
+
+            <ol class="ladder">
+                <li class="ladder-item">
+                    <div class="sprite" role="img" aria-label="レベル1のツイン、初級"
+                         style="background-image: url('/Assets/sprites/twin-lv1-idle.png'); --frames: 6;"></div>
+                    <div class="ladder-step">
+                        <span class="ladder-lv">Lv 1</span>
+                        <h3>初級</h3>
+                        <p>初日です。誰でも最初はここから。</p>
+                    </div>
+                </li>
+                <li class="ladder-item">
+                    <div class="sprite" role="img" aria-label="レベル2のツイン、スターターパンプ"
+                         style="background-image: url('/Assets/sprites/twin-lv2-idle.png'); --frames: 7;"></div>
+                    <div class="ladder-step">
+                        <span class="ladder-lv">Lv 2</span>
+                        <h3>スターターパンプ</h3>
+                        <p>通い始めて数週間。体に変化が出てきます。</p>
+                    </div>
+                </li>
+                <li class="ladder-item">
+                    <div class="sprite" role="img" aria-label="レベル3のツイン、コツコツ継続者"
+                         style="background-image: url('/Assets/sprites/twin-lv3-idle.png'); --frames: 6;"></div>
+                    <div class="ladder-step">
+                        <span class="ladder-lv">Lv 3</span>
+                        <h3>コツコツ継続者</h3>
+                        <p>トレーニングはもう習慣です。</p>
+                    </div>
+                </li>
+                <li class="ladder-item">
+                    <div class="sprite" role="img" aria-label="レベル4のツイン、アイアンモード"
+                         style="background-image: url('/Assets/sprites/twin-lv4-idle.png'); --frames: 8;"></div>
+                    <div class="ladder-step">
+                        <span class="ladder-lv">Lv 4</span>
+                        <h3>アイアンモード</h3>
+                        <p>何か月も続けてきた成果です。</p>
+                    </div>
+                </li>
+                <li class="ladder-item ladder-item--top">
+                    <div class="sprite" role="img" aria-label="レベル5のツイン、ビーストモード"
+                         style="background-image: url('/Assets/sprites/twin-lv5-idle.png'); --frames: 6;"></div>
+                    <div class="ladder-step">
+                        <span class="ladder-lv">Lv 5</span>
+                        <h3>ビーストモード</h3>
+                        <p>長く続けた努力が、ついに実を結びました。</p>
+                    </div>
+                </li>
+            </ol>
+            <p class="levels-note">レベルが上がるたびに、ツインが披露する新しい技が6つ増えます。</p>
+        </div>
+    </section>
+
+    <!-- ============================= STREAK RULES ============================= -->
+    <section class="section" id="streak">
+        <div class="container">
+            <header class="section-head">
+                <span class="section-kicker">連続記録のしくみ</span>
+                <h2 class="section-title">毎日がカウント対象。休息日も。</h2>
+                <p class="section-subtitle">トレーニングする日を一度決めるだけ。今日やることはGym Twinsが教えてくれます。</p>
+            </header>
+
+            <div class="rules-grid">
+                <article class="rule card">
+                    <span class="rule-icon" aria-hidden="true">💪</span>
+                    <h3>ジムの日</h3>
+                    <p>トレーニングする日を選びます。その日は10分以上のワークアウトを記録しましょう。</p>
+                </article>
+                <article class="rule rule--rest card">
+                    <span class="rule-icon" aria-hidden="true">🌙</span>
+                    <h3>休息日</h3>
+                    <p>それ以外の日は、かんたんな休息チェックインで連続記録が続きます。ワークアウトでもOKです。</p>
+                </article>
+                <article class="rule card">
+                    <span class="rule-icon" aria-hidden="true">🕒</span>
+                    <h3>1日の区切りは午前3時</h3>
+                    <p>遅い時間のトレーニングも、始めた日の分として数えられます。1日が終わるのは午前3:00です。</p>
+                </article>
+            </div>
+
+            <!-- What happens after a missed day: tired, then one of two outcomes -->
+            <div class="miss">
+                <h3 class="miss-title">1日休んでしまったら？</h3>
+                <div class="miss-flow">
+                    <div class="miss-step miss-step--tired card">
+                        <div class="sprite" role="img" aria-label="疲れてグレーになったツイン"
+                             style="background-image: url('/Assets/sprites/twin-lv3-idle.png'); --frames: 6;"></div>
+                        <div>
+                            <h4>ツインが疲れます</h4>
+                            <p>連続記録はリセットされますが、巻き返すための猶予が3日あります。</p>
+                        </div>
+                    </div>
+                    <span class="miss-arrow" aria-hidden="true">→</span>
+                    <div class="miss-outcomes">
+                        <div class="miss-step card">
+                            <div class="sprite" role="img" aria-label="フルカラーに戻ったツイン"
+                                 style="background-image: url('/Assets/sprites/twin-lv3-idle.png'); --frames: 6;"></div>
+                            <div>
+                                <h4>3日以内にトレーニング</h4>
+                                <p>ツインは元気を取り戻し、レベルもそのままです。</p>
+                            </div>
+                        </div>
+                        <div class="miss-step miss-step--shrink card">
+                            <div class="sprite" role="img" aria-label="1レベル小さくなったツイン"
+                                 style="background-image: url('/Assets/sprites/twin-lv2-idle.png'); --frames: 7;"></div>
+                            <div>
+                                <h4>3日間ワークアウトなし</h4>
+                                <p>ツインは1レベル小さくなります。初級より下にはなりません。</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================= FEATURES ============================= -->
+    <section class="section" id="features">
+        <div class="container">
+            <header class="section-head">
+                <span class="section-kicker">アプリの中身</span>
+                <h2 class="section-title">毎日の習慣のために</h2>
+                <p class="section-subtitle">トレーニングして、チェックインして、ツインを育てよう。コーチも友達も、ちょっとした緊張感も、お好みで足せます。</p>
+            </header>
+
+            <div class="features-grid">
+                <article class="feature card">
+                    <div class="feature-icon" aria-hidden="true">⚡</div>
+                    <h3>約10秒で記録</h3>
+                    <p>鍛えた部位を選んで、時間を設定し、どんな感じだったかを伝えるだけ。完了です。</p>
+                </article>
+                <article class="feature card">
+                    <div class="feature-icon" aria-hidden="true">⏱️</div>
+                    <h3>ライブワークアウト</h3>
+                    <p>セット、重量、回数をその場で記録。セットを終えると90秒の休憩が自動で始まり、30秒の延長もスキップもできます。ワークアウトの途中でアプリが閉じても、続きから再開できます。</p>
+                </article>
+                <article class="feature card">
+                    <div class="feature-icon" aria-hidden="true">✨</div>
+                    <h3>進化の演出</h3>
+                    <p>ツインがレベルアップすると、光と閃光とともに新しい姿が登場。タップすると早送りできます。</p>
+                </article>
+                <article class="feature card">
+                    <div class="feature-icon" aria-hidden="true">🤖</div>
+                    <h3>AIコーチのSpot</h3>
+                    <p>トレーニングの相談、今日のメニュー提案、サボりがちな部位のチェックができます。SpotはOpenAIのAIを使い、あなたが頼んだときだけ、許可したあとにだけ動きます。18歳以上向けです。医学的なアドバイスではありません。</p>
+                </article>
+                <article class="feature card">
+                    <div class="feature-icon" aria-hidden="true">🍽️</div>
+                    <h3>食事</h3>
+                    <p>食事を撮影すると、カロリーとマクロ栄養素の推定値がわかります。写真は一度使うだけで、保存されません。食事は手入力でも追加でき、たんぱく質・炭水化物・脂質の目標とともに、1日のカロリー目標との差を確認できます。あくまで推定値です。18歳以上向けです。</p>
+                </article>
+                <article class="feature card">
+                    <div class="feature-icon" aria-hidden="true">📋</div>
+                    <h3>あなたのジム向けのプログラム</h3>
+                    <p>ジムは最大5つまで登録でき、一般的な27種類の器具リストから設備を選べます。写真や動画でジムをスキャンすることもできます（成人のみ。写真は器具の検出にのみ使われ、保存されません）。用意された8つのプログラムから選ぶと、ジムでできない種目は自動で入れ替わります。Spotに頼めば、トレーニング日、時間、ジムの器具に合わせた4週間のプログラムも作れます。どのプログラム日もライブワークアウトとして開始でき、前回記録したセットから始まります。</p>
+                </article>
+                <article class="feature card">
+                    <div class="feature-icon" aria-hidden="true">📚</div>
+                    <h3>種目ライブラリ</h3>
+                    <p>90種目以上を部位や器具で探せます。オフラインで使え、アカウントも不要です。</p>
+                </article>
+                <article class="feature card">
+                    <div class="feature-icon" aria-hidden="true">🤝</div>
+                    <h3>友達と共有する連続記録</h3>
+                    <p>リンクで友達を招待して、一緒に連続記録を続けましょう。お互いに見えるのは、ツインの名前、見た目、レベル、その日を達成したかどうかだけです。報告、ブロック、退出はいつでもできます。</p>
+                </article>
+                <article class="feature card">
+                    <div class="feature-icon" aria-hidden="true">💀</div>
+                    <h3>Hardmode</h3>
+                    <p>緊張感がほしい人向け。ワークアウトごとにジムの写真が必要で（写真はスマホの中だけに残ります）、XPは1.5倍、休んだ日はツインのレベルが1つ下がります。レベル1で休むと、ツインは死んでしまいます。任意で、いつでもやめられます。</p>
+                </article>
+                <article class="feature card">
+                    <div class="feature-icon" aria-hidden="true">🎮</div>
+                    <h3>ジムダッシュ</h3>
+                    <p>休憩タイマーの合間に遊べるミニランナー。タップでジャンプ、下にスワイプで懸垂バーの下をくぐります。オフラインで遊べて、何も送信しません。</p>
+                </article>
+                <article class="feature card">
+                    <div class="feature-icon" aria-hidden="true">💎</div>
+                    <h3>ジェムとデイリークエスト</h3>
+                    <p>ワークアウト、デイリークエスト、マイルストーンでジェムがもらえます。ジェムは購入できないので、1つ1つが通った証です。</p>
+                </article>
+                <article class="feature card">
+                    <div class="feature-icon" aria-hidden="true">🛡️</div>
+                    <h3>フリーズ、シールド、ブースト</h3>
+                    <p>ショップで、ジェムを使って連続記録フリーズ、レベルシールド、XPブーストと交換できます。Hardmodeでは使えません。</p>
+                </article>
+                <article class="feature card">
+                    <div class="feature-icon" aria-hidden="true">🏅</div>
+                    <h3>メダルと実績</h3>
+                    <p>長い連続記録にはメダル、集めがいのある実績もあります。どれも1回だけジェムがもらえます。</p>
+                </article>
+                <article class="feature card">
+                    <div class="feature-icon" aria-hidden="true">📱</div>
+                    <h3>ウィジェット、ライブアクティビティ、Apple Watch</h3>
+                    <p>ホーム画面にはヒートマップ、ロック画面には連続記録ウィジェット、そしてロック画面とDynamic Islandには休憩タイマーと「セット完了」ボタンつきのワークアウトのライブアクティビティ。Apple Watchでは、ツインと連続記録、ワークアウト中は現在のセット、休憩タイマー、「セット完了」が表示されます。Watchにはお使いのiPhoneのワークアウトが映るので、iPhoneを近くに置いておいてください。</p>
+                </article>
+                <article class="feature card">
+                    <div class="feature-icon" aria-hidden="true">🖼️</div>
+                    <h3>シェアカード</h3>
+                    <p>ツイン、連続記録、ワークアウト、進化のカードを、iOSの共有シートから共有できます。カードに体重、体脂肪、カロリーは表示されません。</p>
+                </article>
+                <article class="feature card">
+                    <div class="feature-icon" aria-hidden="true">❤️</div>
+                    <h3>Apple Health</h3>
+                    <p>ヘルスケアから、ワークアウトや身体の測定値を自動入力できます。Gym Twinsは読み取るだけです。ヘルスケアの値はスマホの中にとどまり、別の設定をオンにしたときだけSpotに届きます。</p>
+                </article>
+                <article class="feature card">
+                    <div class="feature-icon" aria-hidden="true">☁️</div>
+                    <h3>Appleでバックアップ</h3>
+                    <p>任意です。Appleでサインインすると、機種変更してもツインを引き継げて、友達と遊べます。しなくてもGym Twinsは同じように使えますが、進捗はこのスマホの中だけに残ります。</p>
+                </article>
+                <article class="feature card">
+                    <div class="feature-icon" aria-hidden="true">🔔</div>
+                    <h3>連続記録のリマインダー</h3>
+                    <p>今日まだワークアウトやチェックインが必要なときにお知らせします。忙しい日でも連続記録を落とさずにすみます。</p>
+                </article>
+                <article class="feature feature--wide card">
+                    <div>
+                        <div class="feature-icon" aria-hidden="true">🎨</div>
+                        <h3>ツインを選ぼう</h3>
+                        <p>5つの見た目から1つ選んで、ツインに名前をつけましょう。最初のワークアウトから一緒です。</p>
+                    </div>
+                    <div class="feature-looks">
+                        <div class="sprite" role="img" aria-label="ツインの見た目1" style="background-image: url('/Assets/sprites/twin-look-1.png'); --frames: 6;"></div>
+                        <div class="sprite" role="img" aria-label="ツインの見た目2" style="background-image: url('/Assets/sprites/twin-look-2.png'); --frames: 6;"></div>
+                        <div class="sprite" role="img" aria-label="ツインの見た目3" style="background-image: url('/Assets/sprites/twin-look-3.png'); --frames: 6;"></div>
+                        <div class="sprite" role="img" aria-label="ツインの見た目4" style="background-image: url('/Assets/sprites/twin-look-4.png'); --frames: 6;"></div>
+                        <div class="sprite" role="img" aria-label="ツインの見た目5" style="background-image: url('/Assets/sprites/twin-look-5.png'); --frames: 6;"></div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================= PRIVACY BAND ============================= -->
+    <section class="section" id="privacy" aria-labelledby="privacyTitle">
+        <div class="container">
+            <div class="privacy-band card">
+                <h2 id="privacyTitle">ヘルスケアのデータは、あなたのスマホの中に。</h2>
+                <ul class="privacy-points">
+                    <li><span aria-hidden="true">❤️</span><p>Gym TwinsはApple Healthを読み取るだけで、書き込みません。ヘルスケアの身長、体重、体脂肪、性別、生年月日はアップロードされません。別の設定をオンにしたときだけSpotに届きます。</p></li>
+                    <li><span aria-hidden="true">🤖</span><p>SpotがOpenAIにデータを送るのは、あなたが許可したあとで、あなたが頼んだときだけ、成人の場合のみです。Hardmodeの写真がスマホの外に出ることはなく、食事の写真は一度使うだけで保存されません。</p></li>
+                    <li><span aria-hidden="true">🚫</span><p>広告なし。アプリやWebサイトをまたぐ追跡もなし。データを販売することもありません。匿名の利用統計は初期設定でオンですが、設定でオフにできます。</p></li>
+                    <li><span aria-hidden="true">🗑️</span><p>設定の「データを削除」を押すと、サーバー上の進捗と、Gym Twinsがスマホに保存しているすべてのデータが削除されます。</p></li>
+                </ul>
+                <p><a href="/privacy.html">プライバシーポリシーを読む（英語）</a> <span aria-hidden="true">&middot;</span> <a href="/consumer-health-data.html">消費者健康データポリシー（英語）</a></p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================= FINAL CTA ============================= -->
+    <section class="section final-cta" id="get">
+        <div class="container">
+            <div class="sprite" role="img" aria-label="拳を突き上げるビーストモードのツイン"
+                 style="background-image: url('/Assets/sprites/twin-lv5-idle.png'); --frames: 6;"></div>
+            <h2>ツインが待っています。</h2>
+            <p>Gym Twinsは、iPhone向けにApp Storeへ近日登場します。</p>
+            <a class="store-badge" data-store-badge>
+                <img src="/Assets/icon.png" alt="" class="store-badge__icon" width="40" height="40"> <span class="store-badge__text"><small>近日公開</small><strong>App Storeで</strong></span>
+            </a>
+            <p class="fine-print">Gym Twinsは自動更新サブスクリプションです。3日間の無料トライアルつきの週額プランか年額プランがあり、アプリ内で月額プランが提示されることもあります。購入前にアプリ内で料金が表示されます。Spot、食事、AIプログラムは18歳以上向けです。<a href="/terms.html">利用規約（英語）</a>と<a href="/privacy.html">プライバシーポリシー（英語）</a>をご覧ください。</p>
+        </div>
+    </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <img src="/Assets/icon.png" alt="" class="footer-logo" width="44" height="44">
+                    <div>
+                        <span class="footer-name">Gym Twins</span>
+                        <span class="footer-tag">iPhone向けジム連続記録トラッカー</span>
+                    </div>
+                </div>
+                <nav class="footer-links" aria-label="フッター">
+                    <a href="/ja/shumoku/">種目</a>
+                    <a href="/ja/puroguramu/">プログラム</a>
+                    <a href="/ja/waakuauto-renzoku-kiroku/">ワークアウト連続記録トラッカー</a>
+                    <a href="/ja/gaido/">ガイド</a>
+                    <a href="/ja/keisanki/">計算機</a>
+                    <a href="#features">機能</a>
+                    <a href="/ja/toiawase/">サポート</a>
+                    <a href="/privacy.html">プライバシーポリシー（英語）</a>
+                    <a href="/consumer-health-data.html">消費者健康データプライバシーポリシー（英語）</a>
+                    <a href="/terms.html">利用規約（英語）</a>
+                </nav>
+            </div>
+    <!-- lang-switch:start (tools/build.py) -->
+            <nav class="lang-switch" translate="no" aria-label="言語"><a href="/" hreflang="en" lang="en">English</a><a href="/de/" hreflang="de" lang="de">Deutsch</a><a href="/fr/" hreflang="fr" lang="fr">Français</a><a href="/ja/" hreflang="ja" lang="ja" aria-current="page">日本語</a><a href="/ko/" hreflang="ko" lang="ko">한국어</a><a href="/pt-br/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a><a href="/es/" hreflang="es" lang="es">Español</a><a href="/it/" hreflang="it" lang="it">Italiano</a><a href="/nl/" hreflang="nl" lang="nl">Nederlands</a></nav>
+    <!-- lang-switch:end -->
+            <p class="footer-copyright">&copy; 2026 Asım Can Yağız. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script id="gt-i18n" type="application/json">{"badge.aria": "App StoreでGym Twinsをダウンロード", "badge.alt": "App Storeでダウンロード", "demo.levels": ["初級", "スターターパンプ", "コツコツ継続者", "アイアンモード", "ビーストモード"], "demo.ariaTwin": "レベル{level}のツイン、{name}", "demo.ariaTwinTired": "レベル{level}のツイン、{name}、疲れています", "demo.level": "Lv {level} · {name}", "demo.streakAria.one": "連続記録：{n}日", "demo.streakAria.other": "連続記録：{n}日", "demo.tired.one": "💤 疲れ気味 · 残り{n}日", "demo.tired.other": "💤 疲れ気味 · 残り{n}日", "demo.maxLevel": "最高レベル", "demo.next": "次：{name}", "demo.today": "今日：{day} · {kind}", "demo.gymDay": "ジムの日", "demo.restDay": "休息日", "demo.noShrink": "3日間ワークアウトなし。ツインはすでに初級なので、これ以上は小さくなりません。", "demo.shrank": "3日間ワークアウトなし。ツインはLv {level}の{name}に戻りました。", "demo.recovered": "ワークアウトを記録しました。ツインは元気を取り戻し、レベルもそのままです。連続記録：{n}日。", "demo.logged": "ワークアウトを記録しました。XPを獲得し、連続記録は{n}日です。", "demo.recoveredEvolved": "元気を取り戻して進化しました。ツインはLv {level}の{name}になりました。", "demo.evolved": "進化しました。ツインはLv {level}の{name}になりました。", "demo.checkedIn": "休息日にチェックインしました。連続記録：{n}日。", "demo.checkedInTired": "休息日にチェックインしました。連続記録：{n}日。まだ疲れています。元気になるのはワークアウトだけです。", "demo.missedAgain.one": "また休んでしまいました。{n}日以内にワークアウトを記録しないと、ツインが小さくなります。", "demo.missedAgain.other": "また休んでしまいました。{n}日以内にワークアウトを記録しないと、ツインが小さくなります。", "demo.broken": "連続記録が途切れ、ツインが疲れています。3日以内にワークアウトをすれば元気になります。", "demo.nothing": "まだ失うものはありません。次のワークアウトかチェックインで連続記録を始めましょう。"}</script>
+    <script src="/js/main.js"></script>
+</body>
+</html>

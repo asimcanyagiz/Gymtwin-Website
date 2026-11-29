@@ -6,8 +6,9 @@ named, no review counts are quoted, the page explains the problem in general and
 
 Every fact about the app here is also on the home page or the support page (same rule as tools/guides.py); change them together.
 """
-from layout import e, head, navbar, footer, store_badge, breadcrumbs, frames, SITE
-from guides import faq_ld, TWIN, PAGES as GUIDES
+import i18n
+from layout import e, head, navbar, footer, store_badge, breadcrumbs, frames, link, ui, SITE
+from guides import faq_ld, twin, cta, PAGES as GUIDES
 
 PUBLISHED = "2026-11-29"
 
@@ -274,25 +275,29 @@ ARTICLES = [
 ]
 
 
-def article_ld(a):
-    url = f"{SITE}{a['slug']}/"
+def article_ld(a, lang="en"):
+    url = i18n.url(f"{a['slug']}/", lang) if lang != "en" else f"{SITE}{a['slug']}/"
     org = {"@type": "Organization", "name": "Gym Twins", "url": SITE, "logo": {"@type": "ImageObject", "url": f"{SITE}Assets/icon.png"}}
     return {"@context": "https://schema.org", "@type": "Article", "headline": a["h1"], "description": a["desc"],
             "mainEntityOfPage": url, "url": url, "image": f"{SITE}Assets/og-image.png", "datePublished": PUBLISHED,
-            "dateModified": PUBLISHED, "author": org, "publisher": org}
+            "dateModified": PUBLISHED, "author": org, "publisher": org, "inLanguage": lang}
 
 
-def page(a):
+def page(a, lang="en"):
+    en_path = f'{a["slug"]}/'
+    a = i18n.localized_page(a, lang)
     sheet, label = a["twin"]
     sections = "".join(f'<section class="ex-block card"><h2>{e(h)}</h2>{body}</section>' for h, body in a["sections"])
     faq = "".join(f'<details class="card"><summary>{e(q)}</summary><div class="faq-answer"><p>{e(ans)}</p></div></details>' for q, ans in a["faq"])
-    more = "".join(f'<li><a href="../{href}">{e(text)}</a></li>' for href, text in a["links"])
-    ld = [article_ld(a), faq_ld(a["faq"]), breadcrumbs([("Home", SITE), ("Guides", f"{SITE}guides/"), (a["kicker"], None)])]
+    more = "".join(f'<li><a href="{link(lang, 1, href)}">{e(text)}</a></li>' for href, text in a["links"])
+    home, guides = ui(lang, "ui.home", "Home"), ui(lang, "ui.guides", "Guides")
+    hub_url = i18n.url("guides/", lang) if lang != "en" else f"{SITE}guides/"
+    ld = [article_ld(a, lang), faq_ld(a["faq"]), breadcrumbs([(home, i18n.home_url(lang)), (guides, hub_url), (a["kicker"], None)])]
     body = f'''    <article class="ex">
       <div class="container ex-wrap">
-        <nav class="crumbs" aria-label="Breadcrumb"><a href="../">Home</a> / <a href="../guides/">Guides</a></nav>
+        <nav class="crumbs" aria-label="{ui(lang, "ui.breadcrumb", "Breadcrumb")}"><a href="{link(lang, 1, "")}">{home}</a> / <a href="{link(lang, 1, "guides/")}">{guides}</a></nav>
         <header class="ex-head">
-          <div class="ex-art card guide-twin">{TWIN.format(label=label, sheet=sheet, frames=frames(sheet))}</div>
+          <div class="ex-art card guide-twin">{twin(sheet, label, lang)}</div>
           <div>
             <span class="section-kicker">{e(a["kicker"])}</span>
             <h1>{e(a["h1"])}</h1>
@@ -300,13 +305,13 @@ def page(a):
           </div>
         </header>
         {sections}
-        <aside class="ex-cta card"><div><h2>Try it in Gym Twins</h2><p>Plan your gym days, keep the streak and watch your pixel twin grow, from Beginner to Beast Mode.</p></div>{store_badge(1)}</aside>
-        <section class="faq guide-faq"><h2>Questions</h2>{faq}</section>
-        <section class="ex-related"><h2>Read next</h2><ul class="guide-links">{more}</ul></section>
+        {cta(lang)}
+        <section class="faq guide-faq"><h2>{ui(lang, "ui.questions", "Questions")}</h2>{faq}</section>
+        <section class="ex-related"><h2>{ui(lang, "ui.readNext", "Read next")}</h2><ul class="guide-links">{more}</ul></section>
       </div>
     </article>
 '''
-    return head(a["title"], a["desc"], f'{a["slug"]}/', 1, ld) + navbar(1) + body + footer(1)
+    return head(a["title"], a["desc"], en_path, 1, ld, lang=lang) + navbar(1, None, lang) + body + footer(1, lang, en_path)
 
 
 HUB_GROUPS = [
@@ -316,45 +321,64 @@ HUB_GROUPS = [
 ]
 
 
-def hub():
-    every = {p["slug"]: p for p in GUIDES + ARTICLES}
+HUB = {
+    "title": "Gym Guides: Streaks, Programs and Choosing an App | Gym Twins",
+    "desc": "Practical gym guides: staying consistent, missed workouts, rest days, programs that fit your gym, free trials and keeping your workout log safe.",
+    "h1": "Gym guides",
+    "answer": "Straight answers to the questions that come up when you train: how to stay consistent, what to do after a missed day, how to pick a program that fits your gym, and what to check before you pay for a gym app.",
+    "twin": "A level 3 twin flexing",
+}
+
+
+def hub_keys():
+    out = {f"hub.guides.{k}": v for k, v in HUB.items()}
+    out.update({f"hub.guides.group{i}": name for i, (name, _) in enumerate(HUB_GROUPS)})
+    return out
+
+
+def hub(lang="en"):
+    pages = {p["slug"]: i18n.localized_page(p, lang) for p in GUIDES + ARTICLES}
     listed = [s for _, slugs in HUB_GROUPS for s in slugs]
-    missing = sorted(set(every) - set(listed))
+    missing = sorted(set(pages) - set(listed))
     if missing or len(listed) != len(set(listed)):
         raise SystemExit(f"guides hub: every guide once, missing {missing}")
+    h = HUB if lang == "en" else {k: i18n.T(lang)(f"hub.guides.{k}") for k in HUB}
+    group_name = lambda i, name: name if lang == "en" else i18n.T(lang)(f"hub.guides.group{i}")
     groups = "".join(
-        f'<section class="ex-block card"><h2>{e(name)}</h2><ul class="guide-links">'
-        + "".join(f'<li><a href="../{s}/">{e(every[s]["h1"])}</a><br><span class="hub-desc">{e(every[s]["desc"])}</span></li>' for s in slugs)
+        f'<section class="ex-block card"><h2>{e(group_name(i, name))}</h2><ul class="guide-links">'
+        + "".join(f'<li><a href="{link(lang, 1, s + "/")}">{e(pages[s]["h1"])}</a><br><span class="hub-desc">{e(pages[s]["desc"])}</span></li>' for s in slugs)
         + "</ul></section>"
-        for name, slugs in HUB_GROUPS)
-    title = "Gym Guides: Streaks, Programs and Choosing an App | Gym Twins"
-    desc = "Practical gym guides: staying consistent, missed workouts, rest days, programs that fit your gym, free trials and keeping your workout log safe."
-    items = [{"@type": "ListItem", "position": i + 1, "url": f"{SITE}{s}/", "name": every[s]["h1"]} for i, s in enumerate(listed)]
-    ld = [{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Gym guides", "url": f"{SITE}guides/",
-           "mainEntity": {"@type": "ItemList", "itemListElement": items}}, breadcrumbs([("Home", SITE), ("Guides", None)])]
+        for i, (name, slugs) in enumerate(HUB_GROUPS))
+    page_url = (lambda s: i18n.url(s, lang)) if lang != "en" else (lambda s: f"{SITE}{s}")
+    items = [{"@type": "ListItem", "position": i + 1, "url": page_url(f"{s}/"), "name": pages[s]["h1"]} for i, s in enumerate(listed)]
+    home = ui(lang, "ui.home", "Home")
+    ld = [{"@context": "https://schema.org", "@type": "CollectionPage", "name": h["h1"], "url": page_url("guides/"), "inLanguage": lang,
+           "mainEntity": {"@type": "ItemList", "itemListElement": items}}, breadcrumbs([(home, i18n.home_url(lang)), (ui(lang, "ui.guides", "Guides"), None)])]
     body = f'''    <article class="ex">
       <div class="container ex-wrap">
-        <nav class="crumbs" aria-label="Breadcrumb"><a href="../">Home</a></nav>
+        <nav class="crumbs" aria-label="{ui(lang, "ui.breadcrumb", "Breadcrumb")}"><a href="{link(lang, 1, "")}">{home}</a></nav>
         <header class="ex-head">
-          <div class="ex-art card guide-twin">{TWIN.format(label="A level 3 twin flexing", sheet="twin-lv3-flex", frames=frames("twin-lv3-flex"))}</div>
+          <div class="ex-art card guide-twin">{twin("twin-lv3-flex", h["twin"], lang)}</div>
           <div>
-            <span class="section-kicker">Guides</span>
-            <h1>Gym guides</h1>
-            <p class="ex-answer">Straight answers to the questions that come up when you train: how to stay consistent, what to do after a missed day, how to pick a program that fits your gym, and what to check before you pay for a gym app.</p>
+            <span class="section-kicker">{ui(lang, "ui.guides", "Guides")}</span>
+            <h1>{e(h["h1"])}</h1>
+            <p class="ex-answer">{h["answer"]}</p>
           </div>
         </header>
         {groups}
-        <aside class="ex-cta card"><div><h2>Try it in Gym Twins</h2><p>Plan your gym days, keep the streak and watch your pixel twin grow, from Beginner to Beast Mode.</p></div>{store_badge(1)}</aside>
+        {cta(lang)}
       </div>
     </article>
 '''
-    return head(title, desc, "guides/", 1, ld, og_type="website") + navbar(1) + body + footer(1)
+    return head(h["title"], h["desc"], "guides/", 1, ld, og_type="website", lang=lang) + navbar(1, None, lang) + body + footer(1, lang, "guides/")
 
 
-def generate(root):
+def generate(root, lang="en"):
     for a in ARTICLES:
-        (root / a["slug"]).mkdir(exist_ok=True)
-        (root / a["slug"] / "index.html").write_text(page(a), encoding="utf-8")
-    (root / "guides").mkdir(exist_ok=True)
-    (root / "guides" / "index.html").write_text(hub(), encoding="utf-8")
+        out = i18n.out_dir(root, f'{a["slug"]}/', lang)
+        out.mkdir(parents=True, exist_ok=True)
+        (out / "index.html").write_text(page(a, lang), encoding="utf-8")
+    out = i18n.out_dir(root, "guides/", lang)
+    out.mkdir(parents=True, exist_ok=True)
+    (out / "index.html").write_text(hub(lang), encoding="utf-8")
     return len(ARTICLES) + 1

@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="google-site-verification" content="JJLfurtb8m7eNZBECvVjCWsq-p-lQZnkD-hgf3qh7qY" />
+    <meta name="theme-color" content="#FFFFFF">
+    <meta name="description" content="Gym Twins는 iPhone용 헬스 연속 기록 앱이자 운동 기록 앱이에요. 매일 운동이나 휴식일 체크인을 기록하면 픽셀 트윈이 자라요. 출시 예정.">
+    <meta name="keywords" content="운동 연속 기록 앱, 운동 기록 앱, 헬스 습관 앱, 운동 일지, 피트니스 연속 기록, AI 피트니스 코치, 칼로리 기록, 운동 루틴, 픽셀 아트, 운동 동기부여, 아이폰 운동 앱">
+    <meta name="author" content="Asım Can Yağız">
+
+    <!-- Canonical -->
+    <link rel="canonical" href="https://gymtwins.com/ko/">
+    <!-- i18n-head:start (tools/build.py) -->
+    <link rel="alternate" hreflang="en" href="https://gymtwins.com/">
+    <link rel="alternate" hreflang="de" href="https://gymtwins.com/de/">
+    <link rel="alternate" hreflang="fr" href="https://gymtwins.com/fr/">
+    <link rel="alternate" hreflang="ja" href="https://gymtwins.com/ja/">
+    <link rel="alternate" hreflang="ko" href="https://gymtwins.com/ko/">
+    <link rel="alternate" hreflang="pt-BR" href="https://gymtwins.com/pt-br/">
+    <link rel="alternate" hreflang="es" href="https://gymtwins.com/es/">
+    <link rel="alternate" hreflang="it" href="https://gymtwins.com/it/">
+    <link rel="alternate" hreflang="nl" href="https://gymtwins.com/nl/">
+    <link rel="alternate" hreflang="x-default" href="https://gymtwins.com/">
+    <meta property="og:locale" content="ko_KR">
+    <meta property="og:locale:alternate" content="en_US">
+    <meta property="og:locale:alternate" content="de_DE">
+    <meta property="og:locale:alternate" content="fr_FR">
+    <meta property="og:locale:alternate" content="ja_JP">
+    <meta property="og:locale:alternate" content="pt_BR">
+    <meta property="og:locale:alternate" content="es_ES">
+    <meta property="og:locale:alternate" content="it_IT">
+    <meta property="og:locale:alternate" content="nl_NL">
+    <!-- i18n-head:end -->
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Gym Twins">
+    <meta property="og:url" content="https://gymtwins.com/ko/">
+    <meta property="og:title" content="Gym Twins: 꾸준히 가면 트윈이 자라요">
+    <meta property="og:description" content="운동하면 초급에서 비스트 모드까지 자라고, 빠지면 지치는 픽셀 아트 트윈이 있는 헬스 연속 기록 앱. App Store 출시 예정.">
+    <meta property="og:image" content="https://gymtwins.com/Assets/og-image.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Gym Twins: 꾸준히 가면 트윈이 자라요">
+    <meta name="twitter:description" content="운동하면 자라고 빠지면 지치는 픽셀 아트 트윈이 있는 헬스 연속 기록 앱. App Store 출시 예정.">
+    <meta name="twitter:image" content="https://gymtwins.com/Assets/og-image.png">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="/Assets/favicon.png">
+    <link rel="apple-touch-icon" href="/Assets/apple-touch-icon.png">
+
+    <!-- Font: Nunito (the web stand-in for the app's SF Pro Rounded) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800;900&display=swap" rel="stylesheet">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="/css/style.css">
+
+    <title>Gym Twins: 픽셀 트윈과 함께하는 헬스 연속 기록 앱(iPhone)</title>
+
+    <!-- Structured data: who publishes the site and what the app is -->
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://gymtwins.com/#org","name":"Gym Twins","url":"https://gymtwins.com/","logo":"https://gymtwins.com/Assets/icon.png"},{"@type":"WebSite","@id":"https://gymtwins.com/#site","name":"Gym Twins","url":"https://gymtwins.com/","publisher":{"@id":"https://gymtwins.com/#org"}},{"@type":"MobileApplication","name":"Gym Twins","operatingSystem":"iOS 17 or later","applicationCategory":"HealthApplication","description":"iPhone용 헬스 연속 기록 앱이자 운동 기록 앱. 운동일엔 운동을, 휴식일엔 체크인을 기록하면 픽셀 아트 트윈이 5단계로 자라요.","image":"https://gymtwins.com/Assets/icon.png","url":"https://gymtwins.com/","publisher":{"@id":"https://gymtwins.com/#org"}}]}</script>
+</head>
+<body>
+    <!-- Skip link for keyboard users -->
+    <a href="#main" class="skip-link">본문으로 건너뛰기</a>
+
+    <!-- Navigation Bar: brand + menu + CTA -->
+    <nav class="navbar" aria-label="메인">
+        <div class="container navbar-container">
+            <a href="/ko/" class="navbar-brand" aria-label="Gym Twins home">
+                <img src="/Assets/icon.png" alt="" class="navbar-logo" width="38" height="38">
+                <span class="navbar-name">Gym Twins</span>
+            </a>
+            <div class="navbar-menu" id="navbarMenu">
+                <a href="#levels" class="navbar-link">레벨</a>
+                <a href="#streak" class="navbar-link">사용 방법</a>
+                <a href="#features" class="navbar-link">기능</a>
+                <a href="/ko/undong-gaideu/" class="navbar-link">운동 가이드</a>
+                <a href="/ko/undong-rutin/" class="navbar-link">운동 루틴</a>
+                <a href="/ko/munui/" class="navbar-link">지원</a>
+                <a href="#get" class="navbar-cta">출시 예정</a>
+            </div>
+            <button class="navbar-toggle" id="navbarToggle" aria-label="메뉴 열기" aria-expanded="false" aria-controls="navbarMenu">
+                <span class="navbar-toggle-icon"></span>
+            </button>
+        </div>
+    </nav>
+
+    <main id="main">
+    <!-- ============================= HERO ============================= -->
+    <section class="hero">
+        <div class="container hero-content">
+            <div class="hero-text">
+                <span class="hero-eyebrow"><span aria-hidden="true">🔥</span> iPhone용 헬스 연속 기록 앱</span>
+                <h1 class="hero-title">꾸준히 가면<br><span class="highlight">트윈이 자라요.</span></h1>
+                <p class="hero-subtitle">
+                    Gym Twins는 운동 계획을 매일의 연속 기록으로 바꿔 줘요. 운동일엔 운동을 기록하고 휴식일엔 체크인하면, 픽셀 트윈이 초급에서 비스트 모드까지 레벨업해요. 너무 자주 빠지면 지치고, 결국 작아져요. <strong>하루 몇 번만 탭하면 트윈이 튼튼해져요.</strong>
+                </p>
+                <div class="hero-cta">
+                    <!-- Store badge placeholder: js/main.js turns it into Apple's badge once APP_STORE_URL is set -->
+                    <a class="store-badge" data-store-badge>
+                        <img src="/Assets/icon.png" alt="" class="store-badge__icon" width="40" height="40"> <span class="store-badge__text"><small>출시 예정</small><strong>App Store에서</strong></span>
+                    </a>
+                    <span class="hero-note">iPhone용 · 구독</span>
+                </div>
+            </div>
+
+            <!-- Twin demo: a small copy of the app's home screen you can play with -->
+            <div class="demo card" id="twinDemo" role="group" aria-labelledby="demoTitle">
+                <h2 id="demoTitle" class="sr-only">연속 기록 체험하기</h2>
+                <div class="demo-top">
+                    <span class="chip chip--level" data-demo="level">Lv 1 · 초급</span>
+                    <span class="chip chip--tired" data-demo="tired" hidden></span>
+                    <span class="chip chip--streak" data-demo="streak">🔥 0</span>
+                </div>
+
+                <div class="stage">
+                    <span class="stage-tag">내 트윈</span>
+                    <span class="stage-zzz" aria-hidden="true">💤</span>
+                    <div class="stage-twin">
+                        <div class="sprite" role="img" aria-label="레벨 1 트윈, 초급"
+                             style="background-image: url('/Assets/sprites/twin-lv1-idle.png'); --frames: 6;"></div>
+                    </div>
+                    <span class="stage-flash" aria-hidden="true"></span>
+                </div>
+
+                <div class="xp">
+                    <div class="xp-row"><span>XP</span><span data-demo="xp-label">다음: 스타터 펌프</span></div>
+                    <div class="xp-bar" role="progressbar" aria-label="다음 레벨까지 XP" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+                        <span class="xp-fill"></span>
+                    </div>
+                </div>
+
+                <!-- Week strip: 💪 gym day, 🌙 rest day -->
+                <ul class="week" aria-label="이번 주">
+                    <li translate="no"><span class="day-letter">M</span><span class="dot" aria-hidden="true">💪</span></li>
+                    <li translate="no"><span class="day-letter">T</span><span class="dot" aria-hidden="true">🌙</span></li>
+                    <li translate="no"><span class="day-letter">W</span><span class="dot" aria-hidden="true">💪</span></li>
+                    <li translate="no"><span class="day-letter">T</span><span class="dot" aria-hidden="true">🌙</span></li>
+                    <li translate="no"><span class="day-letter">F</span><span class="dot" aria-hidden="true">💪</span></li>
+                    <li translate="no"><span class="day-letter">S</span><span class="dot" aria-hidden="true">💪</span></li>
+                    <li translate="no"><span class="day-letter">S</span><span class="dot" aria-hidden="true">🌙</span></li>
+                </ul>
+
+                <p class="demo-day" data-demo="day">오늘: <strong>월요일</strong> · 운동일</p>
+
+                <div class="demo-actions">
+                    <button type="button" class="btn btn--primary btn--block" data-action="checkin" hidden>휴식 체크인</button>
+                    <button type="button" class="btn btn--primary btn--block" data-action="workout">운동 기록</button>
+                    <div class="demo-actions-row">
+                        <button type="button" class="btn btn--secondary" data-action="skip">오늘 건너뛰기</button>
+                    </div>
+                </div>
+
+                <p class="demo-status" data-demo="status" aria-live="polite">운동을 기록해서 연속 기록을 시작해 보세요.</p>
+                <p class="demo-caption">실제 연속 기록 규칙을 간단히 보여 주는 미리 보기예요.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================= LEVELS ============================= -->
+    <section class="section levels" id="levels">
+        <div class="container">
+            <header class="section-head">
+                <span class="section-kicker">5단계 레벨</span>
+                <h2 class="section-title">트윈 하나, 모습은 다섯.</h2>
+                <p class="section-subtitle">
+                    운동한 시간만큼 XP를 얻어요. 바를 채우면 전체 화면 연출과 함께 트윈이 진화해요. 운동 경험이 많다면 한두 레벨 높게 시작할 수 있어요.
+                </p>
+            </header>
+
+            <ol class="ladder">
+                <li class="ladder-item">
+                    <div class="sprite" role="img" aria-label="레벨 1 트윈, 초급"
+                         style="background-image: url('/Assets/sprites/twin-lv1-idle.png'); --frames: 6;"></div>
+                    <div class="ladder-step">
+                        <span class="ladder-lv">Lv 1</span>
+                        <h3>초급</h3>
+                        <p>첫날이에요. 누구나 처음은 있어요.</p>
+                    </div>
+                </li>
+                <li class="ladder-item">
+                    <div class="sprite" role="img" aria-label="레벨 2 트윈, 스타터 펌프"
+                         style="background-image: url('/Assets/sprites/twin-lv2-idle.png'); --frames: 7;"></div>
+                    <div class="ladder-step">
+                        <span class="ladder-lv">Lv 2</span>
+                        <h3>스타터 펌프</h3>
+                        <p>꾸준히 나간 첫 몇 주, 변화가 보이기 시작해요.</p>
+                    </div>
+                </li>
+                <li class="ladder-item">
+                    <div class="sprite" role="img" aria-label="레벨 3 트윈, 꾸준한 노력파"
+                         style="background-image: url('/Assets/sprites/twin-lv3-idle.png'); --frames: 6;"></div>
+                    <div class="ladder-step">
+                        <span class="ladder-lv">Lv 3</span>
+                        <h3>꾸준한 노력파</h3>
+                        <p>이제 운동이 습관이에요.</p>
+                    </div>
+                </li>
+                <li class="ladder-item">
+                    <div class="sprite" role="img" aria-label="레벨 4 트윈, 아이언 모드"
+                         style="background-image: url('/Assets/sprites/twin-lv4-idle.png'); --frames: 8;"></div>
+                    <div class="ladder-step">
+                        <span class="ladder-lv">Lv 4</span>
+                        <h3>아이언 모드</h3>
+                        <p>몇 달 동안 꾸준히 쌓은 노력이에요.</p>
+                    </div>
+                </li>
+                <li class="ladder-item ladder-item--top">
+                    <div class="sprite" role="img" aria-label="레벨 5 트윈, 비스트 모드"
+                         style="background-image: url('/Assets/sprites/twin-lv5-idle.png'); --frames: 6;"></div>
+                    <div class="ladder-step">
+                        <span class="ladder-lv">Lv 5</span>
+                        <h3>비스트 모드</h3>
+                        <p>긴 승부, 제대로 결실을 맺었어요.</p>
+                    </div>
+                </li>
+            </ol>
+            <p class="levels-note">레벨마다 트윈이 뽐낼 새 동작이 여섯 가지씩 생겨요.</p>
+        </div>
+    </section>
+
+    <!-- ============================= STREAK RULES ============================= -->
+    <section class="section" id="streak">
+        <div class="container">
+            <header class="section-head">
+                <span class="section-kicker">연속 기록 규칙</span>
+                <h2 class="section-title">매일이 기록이에요. 휴식일도 포함해서요.</h2>
+                <p class="section-subtitle">운동 요일을 한 번만 정해 두세요. 오늘 무엇이 필요한지는 Gym Twins가 알려 줘요.</p>
+            </header>
+
+            <div class="rules-grid">
+                <article class="rule card">
+                    <span class="rule-icon" aria-hidden="true">💪</span>
+                    <h3>운동일</h3>
+                    <p>운동하는 요일을 고르세요. 그날은 10분 이상 운동을 기록하면 돼요.</p>
+                </article>
+                <article class="rule rule--rest card">
+                    <span class="rule-icon" aria-hidden="true">🌙</span>
+                    <h3>휴식일</h3>
+                    <p>나머지 날에는 간단한 휴식 체크인으로 연속 기록을 지켜요. 운동을 해도 인정돼요.</p>
+                </article>
+                <article class="rule card">
+                    <span class="rule-icon" aria-hidden="true">🕒</span>
+                    <h3>하루는 새벽 3시에 끝나요</h3>
+                    <p>늦은 시간에 한 운동은 시작한 날로 계산되고, 하루는 새벽 3시가 되어야 마감돼요.</p>
+                </article>
+            </div>
+
+            <!-- What happens after a missed day: tired, then one of two outcomes -->
+            <div class="miss">
+                <h3 class="miss-title">하루를 놓쳤나요?</h3>
+                <div class="miss-flow">
+                    <div class="miss-step miss-step--tired card">
+                        <div class="sprite" role="img" aria-label="지쳐서 회색빛이 된 트윈"
+                             style="background-image: url('/Assets/sprites/twin-lv3-idle.png'); --frames: 6;"></div>
+                        <div>
+                            <h4>트윈이 지쳐요</h4>
+                            <p>연속 기록은 처음으로 돌아가고, 만회할 시간은 3일이에요.</p>
+                        </div>
+                    </div>
+                    <span class="miss-arrow" aria-hidden="true">→</span>
+                    <div class="miss-outcomes">
+                        <div class="miss-step card">
+                            <div class="sprite" role="img" aria-label="색을 되찾은 트윈"
+                                 style="background-image: url('/Assets/sprites/twin-lv3-idle.png'); --frames: 6;"></div>
+                            <div>
+                                <h4>3일 안에 운동하기</h4>
+                                <p>트윈이 기운을 되찾고 레벨을 지켜요.</p>
+                            </div>
+                        </div>
+                        <div class="miss-step miss-step--shrink card">
+                            <div class="sprite" role="img" aria-label="한 레벨 작아진 트윈"
+                                 style="background-image: url('/Assets/sprites/twin-lv2-idle.png'); --frames: 7;"></div>
+                            <div>
+                                <h4>3일 동안 운동 없음</h4>
+                                <p>트윈이 한 레벨 작아져요. 초급은 더 작아지지 않아요.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================= FEATURES ============================= -->
+    <section class="section" id="features">
+        <div class="container">
+            <header class="section-head">
+                <span class="section-kicker">앱 살펴보기</span>
+                <h2 class="section-title">매일의 습관을 위해 만들었어요</h2>
+                <p class="section-subtitle">운동하고, 체크인하고, 트윈을 키우세요. 원하면 코치와 친구, 약간의 긴장감도 더할 수 있어요.</p>
+            </header>
+
+            <div class="features-grid">
+                <article class="feature card">
+                    <div class="feature-icon" aria-hidden="true">⚡</div>
+                    <h3>약 10초면 기록 끝</h3>
+                    <p>운동한 부위를 고르고, 시간을 정하고, 어땠는지 알려 주세요. 끝이에요.</p>
+                </article>
+                <article class="feature card">
+                    <div class="feature-icon" aria-hidden="true">⏱️</div>
+                    <h3>라이브 운동</h3>
+                    <p>운동하면서 세트, 무게, 횟수를 기록하세요. 세트를 끝내면 90초 휴식이 자동으로 시작돼요. 30초를 더하거나 건너뛸 수도 있어요. 운동 도중 앱이 꺼져도 하던 곳에서 이어 가요.</p>
+                </article>
+                <article class="feature card">
+                    <div class="feature-icon" aria-hidden="true">✨</div>
+                    <h3>진화 연출</h3>
+                    <p>트윈이 레벨업하면 빛과 번쩍임, 새로운 모습까지 그 순간을 제대로 보여 줘요. 탭하면 빠르게 넘길 수 있어요.</p>
+                </article>
+                <article class="feature card">
+                    <div class="feature-icon" aria-hidden="true">🤖</div>
+                    <h3>AI 코치 Spot</h3>
+                    <p>운동에 대해 대화하고, 오늘 운동을 추천받고, 놓치고 있는 부위를 확인하세요. Spot은 OpenAI의 AI를 사용하며, 내가 요청할 때만, 허용한 뒤에만 작동해요. 만 18세 이상용이에요. 의학적 조언이 아니에요.</p>
+                </article>
+                <article class="feature card">
+                    <div class="feature-icon" aria-hidden="true">🍽️</div>
+                    <h3>식단</h3>
+                    <p>식사를 찍으면 칼로리와 영양소를 추정해 줘요. 사진은 한 번만 쓰이고 저장되지 않아요. 직접 식사를 추가할 수도 있고, 단백질, 탄수화물, 지방 목표와 함께 하루 칼로리 목표 대비 현황을 볼 수 있어요. 추정치일 뿐이에요. 만 18세 이상용이에요.</p>
+                </article>
+                <article class="feature card">
+                    <div class="feature-icon" aria-hidden="true">📋</div>
+                    <h3>내 헬스장에 맞춘 루틴</h3>
+                    <p>헬스장을 최대 5곳 추가하고 흔한 기구 27가지 목록에서 갖춘 장비를 표시하세요. 사진이나 영상으로 헬스장을 스캔할 수도 있어요(성인 한정, 사진은 장비를 찾는 데만 쓰이고 저장되지 않아요). 준비된 루틴 8가지 중 하나를 고르면 헬스장에 없는 운동은 대체 운동으로 바뀌어요. 아니면 Spot에게 운동 요일, 시간, 헬스장 장비에 맞춘 4주 루틴을 요청하세요. 어떤 루틴의 어느 날이든 라이브 운동으로 시작할 수 있고, 지난번에 기록한 세트에서 이어서 시작해요.</p>
+                </article>
+                <article class="feature card">
+                    <div class="feature-icon" aria-hidden="true">📚</div>
+                    <h3>운동 라이브러리</h3>
+                    <p>운동 90가지 이상을 부위와 장비별로 찾아보세요. 오프라인에서도 되고 계정이 필요 없어요.</p>
+                </article>
+                <article class="feature card">
+                    <div class="feature-icon" aria-hidden="true">🤝</div>
+                    <h3>친구와 함께하는 연속 기록</h3>
+                    <p>링크로 친구를 초대하고 함께 연속 기록을 이어 가세요. 서로의 트윈 이름, 모습, 레벨, 그날을 지켰는지만 보여요. 신고, 차단, 나가기는 언제든 가능해요.</p>
+                </article>
+                <article class="feature card">
+                    <div class="feature-icon" aria-hidden="true">💀</div>
+                    <h3>Hardmode</h3>
+                    <p>긴장감을 원하는 분을 위한 모드예요. 운동마다 휴대폰에만 남는 헬스장 사진이 필요하고, XP는 1.5배지만, 하루를 놓치면 트윈이 한 레벨 내려가요. 레벨 1에서 하루를 놓치면 트윈이 죽어요. 선택 사항이고 언제든 나갈 수 있어요.</p>
+                </article>
+                <article class="feature card">
+                    <div class="feature-icon" aria-hidden="true">🎮</div>
+                    <h3>Gym Dash</h3>
+                    <p>휴식 타이머 중에 즐기는 가벼운 러닝 게임이에요. 탭하면 점프하고, 아래로 쓸면 턱걸이 바 밑으로 숙여요. 오프라인에서 실행되고 아무것도 전송하지 않아요.</p>
+                </article>
+                <article class="feature card">
+                    <div class="feature-icon" aria-hidden="true">💎</div>
+                    <h3>젬과 일일 퀘스트</h3>
+                    <p>운동, 일일 퀘스트, 마일스톤으로 젬을 모으세요. 젬은 살 수 없어서, 하나하나가 꾸준히 나왔다는 증거예요.</p>
+                </article>
+                <article class="feature card">
+                    <div class="feature-icon" aria-hidden="true">🛡️</div>
+                    <h3>프리즈, 방패, 부스트</h3>
+                    <p>상점에서 젬으로 연속 기록 프리즈, 레벨 방패, XP 부스트를 구해요. Hardmode에서는 쓸 수 없어요.</p>
+                </article>
+                <article class="feature card">
+                    <div class="feature-icon" aria-hidden="true">🏅</div>
+                    <h3>메달과 업적</h3>
+                    <p>긴 연속 기록에 주는 메달과 모을 수 있는 업적이 있어요. 하나마다 젬을 한 번씩 받아요.</p>
+                </article>
+                <article class="feature card">
+                    <div class="feature-icon" aria-hidden="true">📱</div>
+                    <h3>위젯, Live Activity, Apple Watch</h3>
+                    <p>홈 화면의 히트맵, 잠금 화면의 연속 기록 위젯, 잠금 화면과 Dynamic Island에서 휴식 타이머와 세트 완료를 보여 주는 운동 Live Activity. Apple Watch에서는 트윈과 연속 기록을, 운동 중에는 현재 세트, 휴식 타이머, 세트 완료를 볼 수 있어요. 워치는 iPhone의 운동을 보여 주니 휴대폰을 가까이 두세요.</p>
+                </article>
+                <article class="feature card">
+                    <div class="feature-icon" aria-hidden="true">🖼️</div>
+                    <h3>공유 카드</h3>
+                    <p>iOS 공유 시트에서 트윈, 연속 기록, 운동, 진화 카드를 공유하세요. 카드에는 몸무게, 체지방, 칼로리가 절대 나오지 않아요.</p>
+                </article>
+                <article class="feature card">
+                    <div class="feature-icon" aria-hidden="true">❤️</div>
+                    <h3>Apple 건강</h3>
+                    <p>건강 앱의 운동과 신체 측정값을 미리 채워 줘요. Gym Twins는 읽기만 해요. 건강 값은 휴대폰에만 있고, 별도 설정을 켜야만 Spot에 전달돼요.</p>
+                </article>
+                <article class="feature card">
+                    <div class="feature-icon" aria-hidden="true">☁️</div>
+                    <h3>Apple로 백업</h3>
+                    <p>선택 사항이에요. Apple로 로그인하면 휴대폰을 바꿔도 트윈을 지키고 친구와 함께할 수 있어요. 건너뛰어도 Gym Twins는 똑같이 작동하고, 진행 상황이 이 휴대폰에만 남을 뿐이에요.</p>
+                </article>
+                <article class="feature card">
+                    <div class="feature-icon" aria-hidden="true">🔔</div>
+                    <h3>연속 기록 알림</h3>
+                    <p>오늘 운동이나 체크인이 남아 있으면 알려 줘요. 바쁜 날에도 연속 기록을 놓치지 않게요.</p>
+                </article>
+                <article class="feature feature--wide card">
+                    <div>
+                        <div class="feature-icon" aria-hidden="true">🎨</div>
+                        <h3>내 트윈 고르기</h3>
+                        <p>다섯 가지 모습 중 하나를 고르고 이름을 지어 주세요. 첫 운동부터 함께해요.</p>
+                    </div>
+                    <div class="feature-looks">
+                        <div class="sprite" role="img" aria-label="트윈 모습 1" style="background-image: url('/Assets/sprites/twin-look-1.png'); --frames: 6;"></div>
+                        <div class="sprite" role="img" aria-label="트윈 모습 2" style="background-image: url('/Assets/sprites/twin-look-2.png'); --frames: 6;"></div>
+                        <div class="sprite" role="img" aria-label="트윈 모습 3" style="background-image: url('/Assets/sprites/twin-look-3.png'); --frames: 6;"></div>
+                        <div class="sprite" role="img" aria-label="트윈 모습 4" style="background-image: url('/Assets/sprites/twin-look-4.png'); --frames: 6;"></div>
+                        <div class="sprite" role="img" aria-label="트윈 모습 5" style="background-image: url('/Assets/sprites/twin-look-5.png'); --frames: 6;"></div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================= PRIVACY BAND ============================= -->
+    <section class="section" id="privacy" aria-labelledby="privacyTitle">
+        <div class="container">
+            <div class="privacy-band card">
+                <h2 id="privacyTitle">내 건강 데이터는 휴대폰에 남아요.</h2>
+                <ul class="privacy-points">
+                    <li><span aria-hidden="true">❤️</span><p>Gym Twins는 Apple 건강을 읽기만 하고 쓰지 않아요. 건강 앱의 키, 몸무게, 체지방, 성별, 생년월일은 절대 업로드되지 않아요. 별도 설정을 켜야만 Spot에 전달돼요.</p></li>
+                    <li><span aria-hidden="true">🤖</span><p>Spot은 허용한 뒤에, 내가 요청할 때만, 성인에게만 OpenAI로 데이터를 보내요. Hardmode 사진은 휴대폰 밖으로 나가지 않고, 식사 사진은 한 번만 쓰이고 저장되지 않아요.</p></li>
+                    <li><span aria-hidden="true">🚫</span><p>광고도, 앱과 웹사이트를 넘나드는 추적도 없고, 데이터를 판매하지 않아요. 익명 사용 통계는 기본으로 켜져 있고 설정에서 끌 수 있어요.</p></li>
+                    <li><span aria-hidden="true">🗑️</span><p>설정의 내 데이터 삭제를 누르면 서버에 있는 진행 상황과 Gym Twins가 휴대폰에 보관한 모든 것이 삭제돼요.</p></li>
+                </ul>
+                <p><a href="/privacy.html">개인정보 처리방침 보기(영어)</a> <span aria-hidden="true">&middot;</span> <a href="/consumer-health-data.html">소비자 건강 데이터 정책(영어)</a></p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================= FINAL CTA ============================= -->
+    <section class="section final-cta" id="get">
+        <div class="container">
+            <div class="sprite" role="img" aria-label="주먹을 쥔 비스트 모드 트윈"
+                 style="background-image: url('/Assets/sprites/twin-lv5-idle.png'); --frames: 6;"></div>
+            <h2>트윈이 기다리고 있어요.</h2>
+            <p>Gym Twins는 iPhone용 App Store에 곧 출시돼요.</p>
+            <a class="store-badge" data-store-badge>
+                <img src="/Assets/icon.png" alt="" class="store-badge__icon" width="40" height="40"> <span class="store-badge__text"><small>출시 예정</small><strong>App Store에서</strong></span>
+            </a>
+            <p class="fine-print">Gym Twins는 자동 갱신 구독이에요. 3일 무료 체험이 있는 주간 구독 또는 연간 구독이 있고, 앱에서 월간 구독이 제공될 수도 있어요. 가격은 구매 전에 앱에서 보여 줘요. Spot, 식단, AI 루틴은 만 18세 이상용이에요. <a href="/terms.html">이용약관(영어)</a>과 <a href="/privacy.html">개인정보 처리방침(영어)</a>을 확인해 주세요.</p>
+        </div>
+    </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <img src="/Assets/icon.png" alt="" class="footer-logo" width="44" height="44">
+                    <div>
+                        <span class="footer-name">Gym Twins</span>
+                        <span class="footer-tag">iPhone용 헬스 연속 기록 앱</span>
+                    </div>
+                </div>
+                <nav class="footer-links" aria-label="푸터">
+                    <a href="/ko/undong-gaideu/">운동 가이드</a>
+                    <a href="/ko/undong-rutin/">운동 루틴</a>
+                    <a href="/ko/undong-yeonsok-girok/">운동 연속 기록 앱</a>
+                    <a href="/ko/gaideu/">가이드</a>
+                    <a href="/ko/gyesangi/">계산기</a>
+                    <a href="#features">기능</a>
+                    <a href="/ko/munui/">지원</a>
+                    <a href="/privacy.html">개인정보 처리방침(영어)</a>
+                    <a href="/consumer-health-data.html">소비자 건강 데이터 개인정보 처리방침(영어)</a>
+                    <a href="/terms.html">이용약관(영어)</a>
+                </nav>
+            </div>
+    <!-- lang-switch:start (tools/build.py) -->
+            <nav class="lang-switch" translate="no" aria-label="언어"><a href="/" hreflang="en" lang="en">English</a><a href="/de/" hreflang="de" lang="de">Deutsch</a><a href="/fr/" hreflang="fr" lang="fr">Français</a><a href="/ja/" hreflang="ja" lang="ja">日本語</a><a href="/ko/" hreflang="ko" lang="ko" aria-current="page">한국어</a><a href="/pt-br/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a><a href="/es/" hreflang="es" lang="es">Español</a><a href="/it/" hreflang="it" lang="it">Italiano</a><a href="/nl/" hreflang="nl" lang="nl">Nederlands</a></nav>
+    <!-- lang-switch:end -->
+            <p class="footer-copyright">&copy; 2026 Asım Can Yağız. 모든 권리 보유.</p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script id="gt-i18n" type="application/json">{"badge.aria": "App Store에서 Gym Twins 다운로드", "badge.alt": "App Store에서 다운로드", "demo.levels": ["초급", "스타터 펌프", "꾸준한 노력파", "아이언 모드", "비스트 모드"], "demo.ariaTwin": "레벨 {level} 트윈, {name}", "demo.ariaTwinTired": "레벨 {level} 트윈, {name}, 지친 모습", "demo.level": "Lv {level} · {name}", "demo.streakAria.one": "연속 기록: {n}일", "demo.streakAria.other": "연속 기록: {n}일", "demo.tired.one": "💤 지침 · {n}일 남음", "demo.tired.other": "💤 지침 · {n}일 남음", "demo.maxLevel": "최고 레벨", "demo.next": "다음: {name}", "demo.today": "오늘: {day} · {kind}", "demo.gymDay": "운동일", "demo.restDay": "휴식일", "demo.noShrink": "3일 동안 운동하지 않았어요. 트윈이 이미 초급이라 더 작아지지 않아요.", "demo.shrank": "3일 동안 운동하지 않았어요. 트윈이 작아졌어요. 현재: Lv {level} {name}.", "demo.recovered": "운동을 기록했어요. 트윈이 기운을 되찾고 레벨을 지켰어요. 연속 기록: {n}일.", "demo.logged": "운동을 기록했어요. XP를 얻었고 연속 기록은 {n}일이에요.", "demo.recoveredEvolved": "기운을 되찾고 진화했어요! 트윈의 현재 모습: Lv {level} {name}.", "demo.evolved": "진화! 트윈의 현재 모습: Lv {level} {name}.", "demo.checkedIn": "휴식일 체크인 완료. 연속 기록: {n}일.", "demo.checkedInTired": "휴식일 체크인 완료. 연속 기록: {n}일. 아직 지친 상태예요. 운동을 해야 회복돼요.", "demo.missedAgain.one": "또 하루를 걸렀어요. {n}일 안에 운동을 기록하지 않으면 트윈이 작아져요.", "demo.missedAgain.other": "또 하루를 걸렀어요. {n}일 안에 운동을 기록하지 않으면 트윈이 작아져요.", "demo.broken": "연속 기록이 끊겼어요. 트윈이 지쳤어요. 3일 안에 운동하면 기운을 되찾아요.", "demo.nothing": "아직 잃을 게 없어요. 다음 운동이나 체크인으로 연속 기록을 시작해 보세요."}</script>
+    <script src="/js/main.js"></script>
+</body>
+</html>

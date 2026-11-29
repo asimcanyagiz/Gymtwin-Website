@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#FFFFFF">
+    <title>ワークアウト記録が消えた？ジムのデータを守る方法</title>
+    <meta name="description" content="ワークアウト記録は、同期の失敗、トレーニング中のクラッシュ、機種変更で消えます。履歴を守る方法と、Gym Twinsがすべてを保存するしくみを紹介します。">
+    <link rel="canonical" href="https://gymtwins.com/ja/waakuauto-kiroku-bakkuappu/">
+    <link rel="alternate" hreflang="en" href="https://gymtwins.com/workout-log-backup/">
+    <link rel="alternate" hreflang="de" href="https://gymtwins.com/de/workout-log-sichern/">
+    <link rel="alternate" hreflang="fr" href="https://gymtwins.com/fr/sauvegarde-carnet-entrainement/">
+    <link rel="alternate" hreflang="ja" href="https://gymtwins.com/ja/waakuauto-kiroku-bakkuappu/">
+    <link rel="alternate" hreflang="ko" href="https://gymtwins.com/ko/undong-girok-baegeop/">
+    <link rel="alternate" hreflang="pt-BR" href="https://gymtwins.com/pt-br/backup-do-registro-de-treino/">
+    <link rel="alternate" hreflang="es" href="https://gymtwins.com/es/copia-registro-entrenamientos/">
+    <link rel="alternate" hreflang="it" href="https://gymtwins.com/it/backup-diario-allenamento/">
+    <link rel="alternate" hreflang="nl" href="https://gymtwins.com/nl/traininglog-back-up/">
+    <link rel="alternate" hreflang="x-default" href="https://gymtwins.com/workout-log-backup/">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Gym Twins">
+    <meta property="og:url" content="https://gymtwins.com/ja/waakuauto-kiroku-bakkuappu/">
+    <meta property="og:title" content="ワークアウト記録が消えた？ジムのデータを守る方法">
+    <meta property="og:description" content="ワークアウト記録は、同期の失敗、トレーニング中のクラッシュ、機種変更で消えます。履歴を守る方法と、Gym Twinsがすべてを保存するしくみを紹介します。">
+    <meta property="og:image" content="https://gymtwins.com/Assets/og-image.png">
+    <meta property="og:locale" content="ja_JP">
+    <meta property="og:locale:alternate" content="en_US">
+    <meta property="og:locale:alternate" content="de_DE">
+    <meta property="og:locale:alternate" content="fr_FR">
+    <meta property="og:locale:alternate" content="ko_KR">
+    <meta property="og:locale:alternate" content="pt_BR">
+    <meta property="og:locale:alternate" content="es_ES">
+    <meta property="og:locale:alternate" content="it_IT">
+    <meta property="og:locale:alternate" content="nl_NL">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="icon" type="image/png" href="/Assets/favicon.png">
+    <link rel="apple-touch-icon" href="/Assets/apple-touch-icon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/css/style.css">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "ワークアウト記録が消えた？ジムのデータを守る方法", "description": "ワークアウト記録は、同期の失敗、トレーニング中のクラッシュ、機種変更で消えます。履歴を守る方法と、Gym Twinsがすべてを保存するしくみを紹介します。", "mainEntityOfPage": "https://gymtwins.com/ja/waakuauto-kiroku-bakkuappu/", "url": "https://gymtwins.com/ja/waakuauto-kiroku-bakkuappu/", "image": "https://gymtwins.com/Assets/og-image.png", "datePublished": "2026-11-29", "dateModified": "2026-11-29", "author": {"@type": "Organization", "name": "Gym Twins", "url": "https://gymtwins.com/", "logo": {"@type": "ImageObject", "url": "https://gymtwins.com/Assets/icon.png"}}, "publisher": {"@type": "Organization", "name": "Gym Twins", "url": "https://gymtwins.com/", "logo": {"@type": "ImageObject", "url": "https://gymtwins.com/Assets/icon.png"}}, "inLanguage": "ja"}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Gym Twinsでワークアウトを記録するのに、インターネット接続は必要ですか？", "acceptedAnswer": {"@type": "Answer", "text": "いいえ。ワークアウトと休息チェックインは、まずスマホに保存されます。Spot、食事、ジムのスキャン、友達機能には接続が必要です。"}}, {"@type": "Question", "name": "ワークアウト中にGym Twinsが閉じたらどうなりますか？", "acceptedAnswer": {"@type": "Answer", "text": "もう一度開けば、ライブワークアウトを続きから再開できます。"}}, {"@type": "Question", "name": "Gym Twinsの進捗を新しいiPhoneに移すには？", "acceptedAnswer": {"@type": "Answer", "text": "先に設定で「Appleでバックアップ」を選びます。新しいiPhoneで「バックアップがあります」をタップして、同じApple IDでサインインしてください。"}}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://gymtwins.com/ja/"}, {"@type": "ListItem", "position": 2, "name": "ガイド", "item": "https://gymtwins.com/ja/gaido/"}, {"@type": "ListItem", "position": 3, "name": "ワークアウトデータ"}]}</script>
+</head>
+<body>
+    <a href="#main" class="skip-link">本文へスキップ</a>
+    <nav class="navbar" aria-label="メイン">
+        <div class="container navbar-container">
+            <a href="/ja/" class="navbar-brand" aria-label="Gym Twins ホーム">
+                <img src="/Assets/icon.png" alt="" class="navbar-logo" width="38" height="38">
+                <span class="navbar-name">Gym Twins</span>
+            </a>
+            <div class="navbar-menu" id="navbarMenu">
+                <a href="/ja/#features" class="navbar-link">機能</a>
+                <a href="/ja/shumoku/" class="navbar-link">種目</a>
+                <a href="/ja/puroguramu/" class="navbar-link">プログラム</a>
+                <a href="/ja/toiawase/" class="navbar-link">サポート</a>
+                <a href="/ja/#get" class="navbar-cta">近日公開</a>
+            </div>
+            <button class="navbar-toggle" id="navbarToggle" aria-label="メニューを開く" aria-expanded="false" aria-controls="navbarMenu">
+                <span class="navbar-toggle-icon"></span>
+            </button>
+        </div>
+    </nav>
+
+    <main id="main">
+    <article class="ex">
+      <div class="container ex-wrap">
+        <nav class="crumbs" aria-label="パンくずリスト"><a href="/ja/">ホーム</a> / <a href="/ja/gaido/">ガイド</a></nav>
+        <header class="ex-head">
+          <div class="ex-art card guide-twin"><div class="sprite" role="img" aria-label="見張りに立つレベル4のツイン" style="background-image: url('/Assets/sprites/twin-lv4-idle.png'); --frames: 8;"></div></div>
+          <div>
+            <span class="section-kicker">ワークアウトデータ</span>
+            <h1>ワークアウト記録が消えた？ジムのデータを守る方法</h1>
+            <p class="ex-answer">記録が消える原因は、ほとんどが3つです。気づかないうちに失敗した同期、トレーニング中のアプリのクラッシュ、バックアップのない機種変更。記録した瞬間にスマホへ保存し、クラッシュしてもセッションを再開でき、Apple IDでバックアップと復元ができるアプリを選びましょう。そして、バックアップを実際にオンにしてください。</p>
+          </div>
+        </header>
+        <section class="ex-block card"><h2>ワークアウト記録が消える原因</h2><ul><li><strong>同期の問題。</strong>アプリにはワークアウトが表示されていても、実はサーバーに届いておらず、アップデートや再インストールでローカルのコピーが消えます。</li><li><strong>ワークアウト中のクラッシュ。</strong>「終了」をタップする前にアプリが閉じて、40分ぶんのセットが消えてしまいます。</li><li><strong>機種変更。</strong>バックアップがなかった、あるいは覚えていないアカウントのバックアップだったために、履歴が古いスマホに残ったままになります。</li></ul></section><section class="ex-block card"><h2>ワークアウトアプリで見るべき点</h2><ul><li><strong>まずスマホに保存する。</strong>地下のジムで電波が悪くても、何も失われません。</li><li><strong>ライブワークアウトを再開できる。</strong>アプリが閉じたり、スマホが再起動したりしても大丈夫です。</li><li><strong>復元できるバックアップ。</strong>すでに持っているアカウントに紐づいて、新しいスマホで復元できます。</li><li><strong>わかりやすい削除オプション。</strong>データを消すかどうかは、いつでも自分で決められます。</li></ul></section><section class="ex-block card"><h2>履歴を守る習慣</h2><p>バックアップは、1年後ではなく初日にオンにしましょう。機種変更の前には、アプリを開いてバックアップがあるか確認します。また、問題を直そうとしてアプリを削除して再インストールする前に、サポートページを確認しましょう。同期されていない記録が消えるのは、まさに再インストールのときです。</p></section><section class="ex-block card"><h2>Gym Twinsがワークアウトを守る方法</h2><p>すべてのワークアウトと休息チェックインは、記録した瞬間にスマホへ保存されるので、電波を待つ必要はありません。ライブワークアウトの途中でアプリが閉じても、続きから再開できます。</p><p>「Appleでバックアップ」は任意です。設定でAppleにサインインすると、機種変更してもツインを引き継げます。新しいiPhoneでGym Twinsを開き、「バックアップがあります」をタップして、同じApple IDでサインインしてください。バックアップがないと、進捗は作ったスマホの中だけに残るので、機種変更の前にオンにしておきましょう。</p><p>Gym Twinsが自分でワークアウトを削除することはありません。サーバーとスマホから消すかどうかは、設定の「データを削除」で自分で選びます。バックアップなしでアプリを削除すると、スマホにあったデータは消えます。</p></section>
+        <aside class="ex-cta card"><div><h2>Gym Twinsで試す</h2><p>ジムの日を計画して、連続記録を守り、ピクセルツインを初級からビーストモードまで育てよう。</p></div><a class="store-badge" data-store-badge><img src="/Assets/icon.png" alt="" class="store-badge__icon" width="40" height="40"><span class="store-badge__text"><small>近日公開</small><strong>App Storeで</strong></span></a></aside>
+        <section class="faq guide-faq"><h2>よくある質問</h2><details class="card"><summary>Gym Twinsでワークアウトを記録するのに、インターネット接続は必要ですか？</summary><div class="faq-answer"><p>いいえ。ワークアウトと休息チェックインは、まずスマホに保存されます。Spot、食事、ジムのスキャン、友達機能には接続が必要です。</p></div></details><details class="card"><summary>ワークアウト中にGym Twinsが閉じたらどうなりますか？</summary><div class="faq-answer"><p>もう一度開けば、ライブワークアウトを続きから再開できます。</p></div></details><details class="card"><summary>Gym Twinsの進捗を新しいiPhoneに移すには？</summary><div class="faq-answer"><p>先に設定で「Appleでバックアップ」を選びます。新しいiPhoneで「バックアップがあります」をタップして、同じApple IDでサインインしてください。</p></div></details></section>
+        <section class="ex-related"><h2>次に読む</h2><ul class="guide-links"><li><a href="/ja/waakuauto-kiroku-apuri/">iPhone向けシンプルなワークアウト記録アプリ</a></li><li><a href="/ja/toroku-fuyo-kintore-kiroku/">登録不要のワークアウト記録アプリ</a></li><li><a href="/ja/apple-watch-jimu-apuri-doki/">Apple Watchのジムアプリが同期ずれする理由</a></li></ul></section>
+      </div>
+    </article>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <img src="/Assets/icon.png" alt="" class="footer-logo" width="44" height="44">
+                    <div>
+                        <span class="footer-name">Gym Twins</span>
+                        <span class="footer-tag">iPhone向けジム連続記録トラッカー</span>
+                    </div>
+                </div>
+                <nav class="footer-links" aria-label="フッター">
+                    <a href="/ja/shumoku/">種目</a>
+                    <a href="/ja/puroguramu/">プログラム</a>
+                    <a href="/ja/waakuauto-renzoku-kiroku/">ワークアウト連続記録トラッカー</a>
+                    <a href="/ja/gaido/">ガイド</a>
+                    <a href="/ja/keisanki/">計算機</a>
+                    <a href="/ja/toiawase/">サポート</a>
+                    <a href="/privacy.html">プライバシーポリシー</a>
+                    <a href="/consumer-health-data.html">消費者健康データプライバシーポリシー</a>
+                    <a href="/terms.html">利用規約</a>
+                </nav>
+            </div>
+            <nav class="lang-switch" aria-label="言語"><a href="/workout-log-backup/" hreflang="en" lang="en">English</a><a href="/de/workout-log-sichern/" hreflang="de" lang="de">Deutsch</a><a href="/fr/sauvegarde-carnet-entrainement/" hreflang="fr" lang="fr">Français</a><a href="/ja/waakuauto-kiroku-bakkuappu/" hreflang="ja" lang="ja" aria-current="page">日本語</a><a href="/ko/undong-girok-baegeop/" hreflang="ko" lang="ko">한국어</a><a href="/pt-br/backup-do-registro-de-treino/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a><a href="/es/copia-registro-entrenamientos/" hreflang="es" lang="es">Español</a><a href="/it/backup-diario-allenamento/" hreflang="it" lang="it">Italiano</a><a href="/nl/traininglog-back-up/" hreflang="nl" lang="nl">Nederlands</a></nav>
+            <p class="footer-copyright">&copy; 2026 Asım Can Yağız. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script id="gt-i18n" type="application/json">{"badge.aria": "App StoreでGym Twinsをダウンロード", "badge.alt": "App Storeでダウンロード"}</script>
+<script src="/js/main.js"></script>
+</body>
+</html>

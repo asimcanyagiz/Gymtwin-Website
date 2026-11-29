@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#FFFFFF">
+    <title>体脂肪率の計算：メジャー法と身長・体重から推定</title>
+    <meta name="description" content="無料の体脂肪率計算機。米海軍式のメジャー法と、身長・体重からの推定の2つの方法に対応。BMIと、数値の見方もわかります。">
+    <link rel="canonical" href="https://gymtwins.com/ja/taishibouritsu-keisan/">
+    <link rel="alternate" hreflang="en" href="https://gymtwins.com/body-fat-calculator/">
+    <link rel="alternate" hreflang="de" href="https://gymtwins.com/de/koerperfett-rechner/">
+    <link rel="alternate" hreflang="fr" href="https://gymtwins.com/fr/calculateur-masse-grasse/">
+    <link rel="alternate" hreflang="ja" href="https://gymtwins.com/ja/taishibouritsu-keisan/">
+    <link rel="alternate" hreflang="ko" href="https://gymtwins.com/ko/chejibang-gyesangi/">
+    <link rel="alternate" hreflang="pt-BR" href="https://gymtwins.com/pt-br/calculadora-de-gordura-corporal/">
+    <link rel="alternate" hreflang="es" href="https://gymtwins.com/es/calculadora-grasa-corporal/">
+    <link rel="alternate" hreflang="it" href="https://gymtwins.com/it/calcolo-massa-grassa/">
+    <link rel="alternate" hreflang="nl" href="https://gymtwins.com/nl/vetpercentage-berekenen/">
+    <link rel="alternate" hreflang="x-default" href="https://gymtwins.com/body-fat-calculator/">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Gym Twins">
+    <meta property="og:url" content="https://gymtwins.com/ja/taishibouritsu-keisan/">
+    <meta property="og:title" content="体脂肪率の計算：メジャー法と身長・体重から推定">
+    <meta property="og:description" content="無料の体脂肪率計算機。米海軍式のメジャー法と、身長・体重からの推定の2つの方法に対応。BMIと、数値の見方もわかります。">
+    <meta property="og:image" content="https://gymtwins.com/Assets/og-image.png">
+    <meta property="og:locale" content="ja_JP">
+    <meta property="og:locale:alternate" content="en_US">
+    <meta property="og:locale:alternate" content="de_DE">
+    <meta property="og:locale:alternate" content="fr_FR">
+    <meta property="og:locale:alternate" content="ko_KR">
+    <meta property="og:locale:alternate" content="pt_BR">
+    <meta property="og:locale:alternate" content="es_ES">
+    <meta property="og:locale:alternate" content="it_IT">
+    <meta property="og:locale:alternate" content="nl_NL">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="icon" type="image/png" href="/Assets/favicon.png">
+    <link rel="apple-touch-icon" href="/Assets/apple-touch-icon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/css/style.css">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "体脂肪率計算機", "url": "https://gymtwins.com/ja/taishibouritsu-keisan/", "description": "無料の体脂肪率計算機。米海軍式のメジャー法と、身長・体重からの推定の2つの方法に対応。BMIと、数値の見方もわかります。", "applicationCategory": "HealthApplication", "operatingSystem": "Any", "browserRequirements": "Requires JavaScript", "inLanguage": "ja", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "体脂肪率計算機の精度はどれくらいですか？", "acceptedAnswer": {"@type": "Answer", "text": "推定値です。メジャー法は通常、身長・体重の推定より精度が高く、どちらも毎回同じ方法で傾向を追うのに向いています。"}}, {"@type": "Question", "name": "どの体脂肪率の方法を使えばいいですか？", "acceptedAnswer": {"@type": "Answer", "text": "トレーニングをしている人や筋肉が多い人は、メジャー法を使いましょう。身長・体重の方法は手軽ですが、筋肉質な人では高めに出ます。"}}, {"@type": "Question", "name": "健康的な体脂肪率はどれくらいですか？", "acceptedAnswer": {"@type": "Answer", "text": "アメリカ運動協議会では、平均を男性18-24%、女性25-31%、フィットネスを男性14-17%、女性21-24%としています。"}}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://gymtwins.com/ja/"}, {"@type": "ListItem", "position": 2, "name": "計算機", "item": "https://gymtwins.com/ja/keisanki/"}, {"@type": "ListItem", "position": 3, "name": "体脂肪率計算機"}]}</script>
+</head>
+<body>
+    <a href="#main" class="skip-link">本文へスキップ</a>
+    <nav class="navbar" aria-label="メイン">
+        <div class="container navbar-container">
+            <a href="/ja/" class="navbar-brand" aria-label="Gym Twins ホーム">
+                <img src="/Assets/icon.png" alt="" class="navbar-logo" width="38" height="38">
+                <span class="navbar-name">Gym Twins</span>
+            </a>
+            <div class="navbar-menu" id="navbarMenu">
+                <a href="/ja/#features" class="navbar-link">機能</a>
+                <a href="/ja/shumoku/" class="navbar-link">種目</a>
+                <a href="/ja/puroguramu/" class="navbar-link">プログラム</a>
+                <a href="/ja/toiawase/" class="navbar-link">サポート</a>
+                <a href="/ja/#get" class="navbar-cta">近日公開</a>
+            </div>
+            <button class="navbar-toggle" id="navbarToggle" aria-label="メニューを開く" aria-expanded="false" aria-controls="navbarMenu">
+                <span class="navbar-toggle-icon"></span>
+            </button>
+        </div>
+    </nav>
+
+    <main id="main">
+    <article class="ex">
+      <div class="container ex-wrap">
+        <nav class="crumbs" aria-label="パンくずリスト"><a href="/ja/">ホーム</a> / <a href="/ja/keisanki/">計算機</a></nav>
+        <header class="ex-head">
+          <div class="ex-art card guide-twin"><div class="sprite" role="img" aria-label="力こぶを見せるレベル4のツイン" style="background-image: url('/Assets/sprites/twin-lv4-flex.png'); --frames: 9;"></div></div>
+          <div>
+            <span class="section-kicker">計算機</span>
+            <h1>体脂肪率の計算</h1>
+            <p class="ex-answer">方法を選んでください。メジャー法（米海軍式）は、身長、首、ウエスト（女性はヒップも）を使い、通常は2つのうち精度が高いほうです。身長・体重の方法は、BMI、年齢、性別から体脂肪率を推定します。手軽ですが、筋肉と脂肪は区別できません。どちらも測定値ではなく、推定値です。</p>
+          </div>
+        </header>
+        <section class="calc card" aria-label="体脂肪率計算機">
+        <form class="calc-form" data-calc="bodyfat" novalidate><fieldset class="calc-seg"><legend>単位</legend><label><input type="radio" name="units" value="metric" checked><span>メートル法（kg、cm）</span></label><label><input type="radio" name="units" value="imperial"><span>米国式（lb、in）</span></label></fieldset><fieldset class="calc-seg"><legend>計算方法</legend><label><input type="radio" name="method" value="tape" checked><span>メジャー</span></label><label><input type="radio" name="method" value="bmi"><span>身長と体重</span></label></fieldset><fieldset class="calc-seg"><legend>性別</legend><label><input type="radio" name="sex" value="male" checked><span>男性</span></label><label><input type="radio" name="sex" value="female"><span>女性</span></label><label><input type="radio" name="sex" value="unspecified"><span>回答しない</span></label></fieldset><div class="calc-grid"><div class="calc-field" data-method="bmi" hidden><label for="age">年齢</label><div class="calc-input"><input id="age" name="age" type="text" inputmode="numeric" autocomplete="off"><span class="calc-unit">歳</span></div></div><div class="calc-field"><label for="heightCm">身長</label><div class="calc-input" data-show="metric"><input id="heightCm" name="heightCm" type="text" inputmode="decimal" autocomplete="off"><span class="calc-unit">cm</span></div><div class="calc-input calc-input--pair" data-show="imperial" hidden><input id="heightFt" name="heightFt" type="text" inputmode="numeric" autocomplete="off" aria-label="身長（フィート）"><span class="calc-unit">ft</span><input name="heightIn" type="text" inputmode="decimal" autocomplete="off" aria-label="身長（インチ）"><span class="calc-unit">in</span></div></div><div class="calc-field"><label for="weight">体重</label><div class="calc-input"><input id="weight" name="weight" type="text" inputmode="decimal" autocomplete="off"><span class="calc-unit" data-metric="kg" data-imperial="lb">kg</span></div></div><div class="calc-field" data-method="tape"><label for="neck">首</label><div class="calc-input"><input id="neck" name="neck" type="text" inputmode="decimal" autocomplete="off"><span class="calc-unit" data-metric="cm" data-imperial="in">cm</span></div></div><div class="calc-field" data-method="tape"><label for="waist">ウエスト</label><div class="calc-input"><input id="waist" name="waist" type="text" inputmode="decimal" autocomplete="off"><span class="calc-unit" data-metric="cm" data-imperial="in">cm</span></div></div><div class="calc-field" data-method="tape" data-sex="female" hidden><label for="hip">ヒップ</label><div class="calc-input"><input id="hip" name="hip" type="text" inputmode="decimal" autocomplete="off"><span class="calc-unit" data-metric="cm" data-imperial="in">cm</span></div></div></div></form>
+          <div class="calc-out" aria-live="polite"><p class="calc-hint">項目を入力すると結果が表示されます。</p></div>
+          <noscript><p class="calc-hint">この計算機にはJavaScriptが必要です。</p></noscript>
+          <p class="calc-note">成人向けの推定値です。医学的なアドバイスではありません。</p>
+        </section>
+        <section class="ex-block card"><h2>メジャー法の測り方</h2><ul><li><strong>首：</strong>のどぼとけのすぐ下で、メジャーが前に向かってわずかに下がるようにします。</li><li><strong>ウエスト：</strong>男性はおへその位置、女性はいちばん細い位置（通常はおへそより上）。</li><li><strong>ヒップ</strong>（女性）：お尻のいちばん広い位置。</li><li>メジャーはぴったりと、ただし皮膚に食い込まないように。リラックスして立ち、お腹は引っ込めないでください。</li><li>朝、食事の前に測り、それぞれ2回測って平均を使いましょう。</li></ul></section><section class="ex-block card"><h2>結果の見方</h2><p>体脂肪率の範囲は広く、表の真ん中あたりの数字は普通です。毎回同じ方法を使い、1回の測定値ではなく、数週間の傾向を見ましょう。</p><table class="calc-table"><caption>体脂肪率の範囲（アメリカ運動協議会）</caption>
+<thead><tr><th scope="col">区分</th><th scope="col">男性</th><th scope="col">女性</th></tr></thead>
+<tbody><tr><th scope="row">必須脂肪</th><td>2-5%</td><td>10-13%</td></tr><tr><th scope="row">アスリート</th><td>6-13%</td><td>14-20%</td></tr>
+<tr><th scope="row">フィットネス</th><td>14-17%</td><td>21-24%</td></tr><tr><th scope="row">平均</th><td>18-24%</td><td>25-31%</td></tr>
+<tr><th scope="row">肥満</th><td>25%以上</td><td>32%以上</td></tr></tbody></table></section><section class="ex-block card"><h2>BMIとその限界</h2><p>BMIは、体重（kg）を身長（m）の2乗で割った値です。世界保健機関（WHO）では、18.5未満が低体重、18.5〜24.9が普通体重、25〜29.9が過体重、30以上が肥満とされています。BMIは筋肉を見分けられません。筋肉の多いトレーニーは、体脂肪率が低くても過体重と出ることがあります。トレーニングをしている人にメジャー法をおすすめするのは、そのためです。</p></section><section class="ex-block card"><h2>Gym Twinsでの体脂肪率</h2><p>Gym Twinsの初期設定では、体脂肪率を知っているか聞かれます。4つの範囲から選ぶか、「わからない」を選ぶか、「自動で計算」をタップします。自動計算はこのページと同じ身長・体重の方法を使い、18歳以上である必要があります。</p></section>
+        <aside class="ex-cta card"><div><h2>Gym Twinsで試す</h2><p>ジムの日を計画して、連続記録を守り、ピクセルツインを初級からビーストモードまで育てよう。</p></div><a class="store-badge" data-store-badge><img src="/Assets/icon.png" alt="" class="store-badge__icon" width="40" height="40"><span class="store-badge__text"><small>近日公開</small><strong>App Storeで</strong></span></a></aside>
+        <section class="faq guide-faq"><h2>よくある質問</h2><details class="card"><summary>体脂肪率計算機の精度はどれくらいですか？</summary><div class="faq-answer"><p>推定値です。メジャー法は通常、身長・体重の推定より精度が高く、どちらも毎回同じ方法で傾向を追うのに向いています。</p></div></details><details class="card"><summary>どの体脂肪率の方法を使えばいいですか？</summary><div class="faq-answer"><p>トレーニングをしている人や筋肉が多い人は、メジャー法を使いましょう。身長・体重の方法は手軽ですが、筋肉質な人では高めに出ます。</p></div></details><details class="card"><summary>健康的な体脂肪率はどれくらいですか？</summary><div class="faq-answer"><p>アメリカ運動協議会では、平均を男性18-24%、女性25-31%、フィットネスを男性14-17%、女性21-24%としています。</p></div></details></section>
+        <section class="ex-related"><h2>次に読む</h2><ul class="guide-links"><li><a href="/ja/karori-keisan/">カロリーとマクロ栄養素の計算機</a></li><li><a href="/ja/shoshinsha-jimu-apuri/">初心者向けのシンプルなジムアプリ</a></li><li><a href="/ja/toiawase/">サポートとよくある質問</a></li></ul></section>
+      </div>
+    </article>
+    <script type="module" src="/js/calculators.mjs"></script>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <img src="/Assets/icon.png" alt="" class="footer-logo" width="44" height="44">
+                    <div>
+                        <span class="footer-name">Gym Twins</span>
+                        <span class="footer-tag">iPhone向けジム連続記録トラッカー</span>
+                    </div>
+                </div>
+                <nav class="footer-links" aria-label="フッター">
+                    <a href="/ja/shumoku/">種目</a>
+                    <a href="/ja/puroguramu/">プログラム</a>
+                    <a href="/ja/waakuauto-renzoku-kiroku/">ワークアウト連続記録トラッカー</a>
+                    <a href="/ja/gaido/">ガイド</a>
+                    <a href="/ja/keisanki/">計算機</a>
+                    <a href="/ja/toiawase/">サポート</a>
+                    <a href="/privacy.html">プライバシーポリシー</a>
+                    <a href="/consumer-health-data.html">消費者健康データプライバシーポリシー</a>
+                    <a href="/terms.html">利用規約</a>
+                </nav>
+            </div>
+            <nav class="lang-switch" aria-label="言語"><a href="/body-fat-calculator/" hreflang="en" lang="en">English</a><a href="/de/koerperfett-rechner/" hreflang="de" lang="de">Deutsch</a><a href="/fr/calculateur-masse-grasse/" hreflang="fr" lang="fr">Français</a><a href="/ja/taishibouritsu-keisan/" hreflang="ja" lang="ja" aria-current="page">日本語</a><a href="/ko/chejibang-gyesangi/" hreflang="ko" lang="ko">한국어</a><a href="/pt-br/calculadora-de-gordura-corporal/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a><a href="/es/calculadora-grasa-corporal/" hreflang="es" lang="es">Español</a><a href="/it/calcolo-massa-grassa/" hreflang="it" lang="it">Italiano</a><a href="/nl/vetpercentage-berekenen/" hreflang="nl" lang="nl">Nederlands</a></nav>
+            <p class="footer-copyright">&copy; 2026 Asım Can Yağız. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script id="gt-i18n" type="application/json">{"badge.aria": "App StoreでGym Twinsをダウンロード", "badge.alt": "App Storeでダウンロード", "calc.tapeNeedsSex": "メジャー法には男性用と女性用の式があります。どちらかを選ぶか、身長と体重の方法を使ってください。", "calc.adultsEstimate": "この推定値は18歳以上の成人向けです。", "calc.adultsCalculator": "この計算機は18歳以上の成人向けです。", "calc.bodyFat": "体脂肪率", "calc.about": "約{n}%", "calc.percent": "{n}%", "calc.bmiLine": "BMI {bmi}：{category}", "calc.perDay": "1日あたり", "calc.kcal": "{n} kcal", "calc.protein": "たんぱく質", "calc.carbs": "炭水化物", "calc.fat": "脂質", "calc.grams": "{n} g", "calc.maintenance": "維持カロリー（TDEE）：{n} kcal", "calc.bmr": "基礎代謝（BMR）：{n} kcal", "calc.floor": "1日の最低{n}カロリーに引き上げました。", "calc.lowBmi": "BMIが18.5未満のため、減量ではなく維持カロリーのままにしています。", "calc.repsRange": "回数は1〜12回で入力してください。12回を超えると式の精度が下がります。", "calc.oneRm": "推定1RM（1回で挙げられる最大重量）", "calc.brzycki": "ブジッキー式：{value}", "calc.weightUnit": "{n} {unit}", "calc.tableCaption": "トレーニング重量", "calc.tablePct": "1RMに対する%", "calc.tableWeight": "重量", "calc.tableReps": "目安の回数", "cat.Underweight": "低体重", "cat.Healthy weight": "普通体重", "cat.Overweight": "過体重", "cat.Obesity": "肥満", "cat.Essential fat": "必須脂肪", "cat.Athletes": "アスリート", "cat.Fitness": "フィットネス", "cat.Average": "平均", "cat.Obese": "肥満"}</script>
+<script src="/js/main.js"></script>
+</body>
+</html>

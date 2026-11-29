@@ -759,3 +759,15 @@ h1, h2, h3, h4 { font-weight: 900; line-height: 1.1; letter-spacing: -0.02em; co
 .calc-table thead th { font-weight: 900; background: #F7F7F7; }
 .calc-table td { white-space: nowrap; }
 .ex-block .calc-table { margin: 12px 0; }
+
+/* ---------------------------------------------------------------
+   20. Languages (tools/i18n.py): the footer's language links, and
+   system fonts for scripts Nunito does not cover
+--------------------------------------------------------------- */
+.lang-switch { display: flex; flex-wrap: wrap; gap: 6px 14px; margin: 18px 0 4px; font-size: .9rem; font-weight: 700; }
+.lang-switch a { color: var(--ink-2); text-decoration: none; }
+.lang-switch a:hover { color: var(--orange-text); }
+.lang-switch a[aria-current="page"] { color: var(--orange-text); font-weight: 900; }
+:lang(ja) { font-family: 'Nunito', 'Hiragino Sans', 'Hiragino Kaku Gothic ProN', 'Noto Sans JP', 'Yu Gothic', Meiryo, system-ui, sans-serif; }
+:lang(ko) { font-family: 'Nunito', 'Apple SD Gothic Neo', 'Noto Sans KR', 'Malgun Gothic', system-ui, sans-serif; }
+:lang(ja) .ex-head h1, :lang(ko) .ex-head h1, :lang(ja) .hero h1, :lang(ko) .hero h1 { word-break: keep-all; overflow-wrap: anywhere; }

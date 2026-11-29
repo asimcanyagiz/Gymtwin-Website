@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#FFFFFF">
+    <title>Calculadora de calorías para entrenar: TDEE y macros</title>
+    <meta name="description" content="Calcula tus calorías diarias y tus proteínas, carbohidratos y grasas según tus días de entrenamiento y tu objetivo, con la fórmula Mifflin-St Jeor de Gym Twins.">
+    <link rel="canonical" href="https://gymtwins.com/es/calculadora-calorias/">
+    <link rel="alternate" hreflang="en" href="https://gymtwins.com/calorie-calculator/">
+    <link rel="alternate" hreflang="de" href="https://gymtwins.com/de/kalorienrechner/">
+    <link rel="alternate" hreflang="fr" href="https://gymtwins.com/fr/calculateur-calories/">
+    <link rel="alternate" hreflang="ja" href="https://gymtwins.com/ja/karori-keisan/">
+    <link rel="alternate" hreflang="ko" href="https://gymtwins.com/ko/kalori-gyesangi/">
+    <link rel="alternate" hreflang="pt-BR" href="https://gymtwins.com/pt-br/calculadora-de-calorias/">
+    <link rel="alternate" hreflang="es" href="https://gymtwins.com/es/calculadora-calorias/">
+    <link rel="alternate" hreflang="it" href="https://gymtwins.com/it/calcolo-calorie/">
+    <link rel="alternate" hreflang="nl" href="https://gymtwins.com/nl/caloriecalculator/">
+    <link rel="alternate" hreflang="x-default" href="https://gymtwins.com/calorie-calculator/">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Gym Twins">
+    <meta property="og:url" content="https://gymtwins.com/es/calculadora-calorias/">
+    <meta property="og:title" content="Calculadora de calorías para entrenar: TDEE y macros">
+    <meta property="og:description" content="Calcula tus calorías diarias y tus proteínas, carbohidratos y grasas según tus días de entrenamiento y tu objetivo, con la fórmula Mifflin-St Jeor de Gym Twins.">
+    <meta property="og:image" content="https://gymtwins.com/Assets/og-image.png">
+    <meta property="og:locale" content="es_ES">
+    <meta property="og:locale:alternate" content="en_US">
+    <meta property="og:locale:alternate" content="de_DE">
+    <meta property="og:locale:alternate" content="fr_FR">
+    <meta property="og:locale:alternate" content="ja_JP">
+    <meta property="og:locale:alternate" content="ko_KR">
+    <meta property="og:locale:alternate" content="pt_BR">
+    <meta property="og:locale:alternate" content="it_IT">
+    <meta property="og:locale:alternate" content="nl_NL">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="icon" type="image/png" href="/Assets/favicon.png">
+    <link rel="apple-touch-icon" href="/Assets/apple-touch-icon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/css/style.css">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Calculadora de calorías y macros", "url": "https://gymtwins.com/es/calculadora-calorias/", "description": "Calcula tus calorías diarias y tus proteínas, carbohidratos y grasas según tus días de entrenamiento y tu objetivo, con la fórmula Mifflin-St Jeor de Gym Twins.", "applicationCategory": "HealthApplication", "operatingSystem": "Any", "browserRequirements": "Requires JavaScript", "inLanguage": "es", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Qué es el TDEE?", "acceptedAnswer": {"@type": "Answer", "text": "El gasto energético diario total: las calorías que quemas en un día, tu energía en reposo (BMR) por un factor de actividad. Comer más o menos eso mantiene tu peso estable."}}, {"@type": "Question", "name": "¿Cuántas calorías necesito para ganar músculo?", "acceptedAnswer": {"@type": "Answer", "text": "A la mayoría de la gente le funciona un pequeño superávit. Esta calculadora suma un 10 % a tus calorías de mantenimiento para el objetivo de ganar músculo."}}, {"@type": "Question", "name": "¿Por qué la calculadora no baja de 1200 calorías?", "acceptedAnswer": {"@type": "Answer", "text": "Las ingestas muy bajas son difíciles de mantener y pueden ser poco seguras sin supervisión, así que el objetivo se detiene en 1200 calorías al día para las mujeres y en 1500 para el resto."}}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://gymtwins.com/es/"}, {"@type": "ListItem", "position": 2, "name": "Calculadoras", "item": "https://gymtwins.com/es/calculadoras/"}, {"@type": "ListItem", "position": 3, "name": "Calculadora de calorías y macros"}]}</script>
+</head>
+<body>
+    <a href="#main" class="skip-link">Saltar al contenido</a>
+    <nav class="navbar" aria-label="Principal">
+        <div class="container navbar-container">
+            <a href="/es/" class="navbar-brand" aria-label="Inicio de Gym Twins">
+                <img src="/Assets/icon.png" alt="" class="navbar-logo" width="38" height="38">
+                <span class="navbar-name">Gym Twins</span>
+            </a>
+            <div class="navbar-menu" id="navbarMenu">
+                <a href="/es/#features" class="navbar-link">Funciones</a>
+                <a href="/es/ejercicios/" class="navbar-link">Ejercicios</a>
+                <a href="/es/programas/" class="navbar-link">Programas</a>
+                <a href="/es/contacto/" class="navbar-link">Soporte</a>
+                <a href="/es/#get" class="navbar-cta">Próximamente</a>
+            </div>
+            <button class="navbar-toggle" id="navbarToggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="navbarMenu">
+                <span class="navbar-toggle-icon"></span>
+            </button>
+        </div>
+    </nav>
+
+    <main id="main">
+    <article class="ex">
+      <div class="container ex-wrap">
+        <nav class="crumbs" aria-label="Ruta de navegación"><a href="/es/">Inicio</a> / <a href="/es/calculadoras/">Calculadoras</a></nav>
+        <header class="ex-head">
+          <div class="ex-art card guide-twin"><div class="sprite" role="img" aria-label="Un gemelo de nivel 3 listo para comer" style="background-image: url('/Assets/sprites/twin-lv3-idle.png'); --frames: 6;"></div></div>
+          <div>
+            <span class="section-kicker">Calculadora</span>
+            <h1>Calculadora de calorías y macros para entrenar</h1>
+            <p class="ex-answer">Tus calorías diarias parten de tu energía en reposo (BMR, con la fórmula de Mifflin-St Jeor), multiplicada según los días a la semana que entrenas y luego ajustada a tu objetivo: un 10 % más para ganar músculo y un 15 % menos para perder grasa. Las proteínas siguen tu peso corporal, las grasas son una cuarta parte de las calorías y los carbohidratos ocupan el resto. Es el mismo método que usa la app de Gym Twins para su objetivo diario.</p>
+          </div>
+        </header>
+        <section class="calc card" aria-label="Calculadora de calorías y macros">
+        <form class="calc-form" data-calc="calories" novalidate><fieldset class="calc-seg"><legend>Unidades</legend><label><input type="radio" name="units" value="metric" checked><span>Métrico (kg, cm)</span></label><label><input type="radio" name="units" value="imperial"><span>EE. UU. (lb, in)</span></label></fieldset><fieldset class="calc-seg"><legend>Sexo</legend><label><input type="radio" name="sex" value="male" checked><span>Hombre</span></label><label><input type="radio" name="sex" value="female"><span>Mujer</span></label><label><input type="radio" name="sex" value="unspecified"><span>Prefiero no decirlo</span></label></fieldset><div class="calc-grid"><div class="calc-field"><label for="age">Edad</label><div class="calc-input"><input id="age" name="age" type="text" inputmode="numeric" autocomplete="off"><span class="calc-unit">años</span></div></div><div class="calc-field"><label for="heightCm">Estatura</label><div class="calc-input" data-show="metric"><input id="heightCm" name="heightCm" type="text" inputmode="decimal" autocomplete="off"><span class="calc-unit">cm</span></div><div class="calc-input calc-input--pair" data-show="imperial" hidden><input id="heightFt" name="heightFt" type="text" inputmode="numeric" autocomplete="off" aria-label="Estatura, pies"><span class="calc-unit">ft</span><input name="heightIn" type="text" inputmode="decimal" autocomplete="off" aria-label="Estatura, pulgadas"><span class="calc-unit">in</span></div></div><div class="calc-field"><label for="weight">Peso</label><div class="calc-input"><input id="weight" name="weight" type="text" inputmode="decimal" autocomplete="off"><span class="calc-unit" data-metric="kg" data-imperial="lb">kg</span></div></div><div class="calc-field"><label for="trainingDays">Días de entrenamiento a la semana</label><select id="trainingDays" name="trainingDays"><option value="0">0</option><option value="1">1</option><option value="2">2</option><option value="3" selected>3</option><option value="4">4</option><option value="5">5</option><option value="6">6</option><option value="7">7</option></select></div><div class="calc-field"><label for="goal">Objetivo</label><select id="goal" name="goal"><option value="buildMuscle">Ganar músculo</option><option value="loseFat">Perder grasa</option><option value="getStronger">Ganar fuerza</option><option value="stayFit" selected>Mantenerme en forma</option></select></div></div></form>
+          <div class="calc-out" aria-live="polite"><p class="calc-hint">Rellena los campos para ver tu resultado.</p></div>
+          <noscript><p class="calc-hint">Esta calculadora necesita JavaScript.</p></noscript>
+          <p class="calc-note">Es una estimación para adultos, no un consejo médico.</p>
+        </section>
+        <section class="ex-block card"><h2>Cómo se calcula el número</h2><p><strong>BMR</strong> (Mifflin-St Jeor): 10 × peso en kg + 6,25 × estatura en cm − 5 × edad, más 5 para hombres o menos 161 para mujeres. Sin indicar el sexo usa el punto medio, menos 78.</p><p><strong>Mantenimiento (TDEE)</strong> es el BMR por un factor de actividad según tus días de entrenamiento:</p><table class="calc-table"><caption>Factor de actividad según los días de entrenamiento</caption>
+<thead><tr><th scope="col">Días de entrenamiento a la semana</th><th scope="col">Factor</th></tr></thead>
+<tbody><tr><td>0</td><td>1,2</td></tr><tr><td>1-2</td><td>1,375</td></tr><tr><td>3-4</td><td>1,55</td></tr><tr><td>5-6</td><td>1,725</td></tr><tr><td>7</td><td>1,8</td></tr></tbody></table><p><strong>Tu objetivo</strong> es el mantenimiento por 1,10 para ganar músculo, 1,05 para ganar fuerza, 0,85 para perder grasa o 1,0 para mantenerte en forma, redondeado a las 10 calorías más cercanas.</p></section><section class="ex-block card"><h2>Límites de seguridad integrados</h2><ul><li>El objetivo nunca baja de 1200 calorías al día para las mujeres ni de 1500 para el resto.</li><li>Con un IMC inferior a 18,5, el objetivo de perder grasa te deja en mantenimiento, sin déficit.</li><li>Es para mayores de 18 años. No es un consejo médico: si estás embarazada, tienes un problema de salud o antecedentes de trastornos de la conducta alimentaria, habla primero con un médico o un dietista.</li></ul></section><section class="ex-block card"><h2>Proteínas, carbohidratos y grasas</h2><ul><li><strong>Proteínas:</strong> 2,0 g por kg de peso corporal para perder grasa, 1,8 g para ganar músculo o fuerza y 1,6 g para mantenerte en forma.</li><li><strong>Grasas:</strong> una cuarta parte de tus calorías.</li><li><strong>Carbohidratos:</strong> las calorías que queden.</li></ul></section><section class="ex-block card"><h2>Compruébalo a las dos semanas</h2><p>Cualquier fórmula es un punto de partida. Pésate unas cuantas mañanas a la semana y mira el promedio. Si pasadas dos semanas no se mueve como quieres, cambia tus calorías diarias entre 100 y 200 y vuelve a comprobarlo.</p></section><section class="ex-block card"><h2>Las calorías en Gym Twins</h2><p>La pestaña Comida de Gym Twins fija un objetivo diario de calorías con esta fórmula, a partir de tu perfil y los días de entrenamiento de tu plan, con metas de proteínas, carbohidratos y grasas al lado. Puedes hacer una foto a un plato para obtener una estimación de calorías y macros o añadir comidas a mano. Comida es para mayores de 18 años y sus cifras son estimaciones.</p></section>
+        <aside class="ex-cta card"><div><h2>Pruébalo en Gym Twins</h2><p>Planifica tus días de gimnasio, mantén la racha y mira crecer a tu gemelo pixelado, de Principiante a Modo bestia.</p></div><a class="store-badge" data-store-badge><img src="/Assets/icon.png" alt="" class="store-badge__icon" width="40" height="40"><span class="store-badge__text"><small>Próximamente</small><strong>en el App Store</strong></span></a></aside>
+        <section class="faq guide-faq"><h2>Preguntas</h2><details class="card"><summary>¿Qué es el TDEE?</summary><div class="faq-answer"><p>El gasto energético diario total: las calorías que quemas en un día, tu energía en reposo (BMR) por un factor de actividad. Comer más o menos eso mantiene tu peso estable.</p></div></details><details class="card"><summary>¿Cuántas calorías necesito para ganar músculo?</summary><div class="faq-answer"><p>A la mayoría de la gente le funciona un pequeño superávit. Esta calculadora suma un 10 % a tus calorías de mantenimiento para el objetivo de ganar músculo.</p></div></details><details class="card"><summary>¿Por qué la calculadora no baja de 1200 calorías?</summary><div class="faq-answer"><p>Las ingestas muy bajas son difíciles de mantener y pueden ser poco seguras sin supervisión, así que el objetivo se detiene en 1200 calorías al día para las mujeres y en 1500 para el resto.</p></div></details></section>
+        <section class="ex-related"><h2>Sigue leyendo</h2><ul class="guide-links"><li><a href="/es/calculadora-grasa-corporal/">Calculadora de grasa corporal</a></li><li><a href="/es/calculadora-1rm/">Calculadora de 1RM</a></li><li><a href="/es/contacto/">Soporte y preguntas frecuentes</a></li></ul></section>
+      </div>
+    </article>
+    <script type="module" src="/js/calculators.mjs"></script>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <img src="/Assets/icon.png" alt="" class="footer-logo" width="44" height="44">
+                    <div>
+                        <span class="footer-name">Gym Twins</span>
+                        <span class="footer-tag">Contador de racha de gimnasio para iPhone</span>
+                    </div>
+                </div>
+                <nav class="footer-links" aria-label="Pie de página">
+                    <a href="/es/ejercicios/">Ejercicios</a>
+                    <a href="/es/programas/">Programas</a>
+                    <a href="/es/contador-racha-entrenamiento/">Contador de racha de entrenamiento</a>
+                    <a href="/es/guias/">Guías</a>
+                    <a href="/es/calculadoras/">Calculadoras</a>
+                    <a href="/es/contacto/">Soporte</a>
+                    <a href="/privacy.html">Política de privacidad (inglés)</a>
+                    <a href="/consumer-health-data.html">Política de privacidad de datos de salud del consumidor (inglés)</a>
+                    <a href="/terms.html">Términos de uso (inglés)</a>
+                </nav>
+            </div>
+            <nav class="lang-switch" aria-label="Idioma"><a href="/calorie-calculator/" hreflang="en" lang="en">English</a><a href="/de/kalorienrechner/" hreflang="de" lang="de">Deutsch</a><a href="/fr/calculateur-calories/" hreflang="fr" lang="fr">Français</a><a href="/ja/karori-keisan/" hreflang="ja" lang="ja">日本語</a><a href="/ko/kalori-gyesangi/" hreflang="ko" lang="ko">한국어</a><a href="/pt-br/calculadora-de-calorias/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a><a href="/es/calculadora-calorias/" hreflang="es" lang="es" aria-current="page">Español</a><a href="/it/calcolo-calorie/" hreflang="it" lang="it">Italiano</a><a href="/nl/caloriecalculator/" hreflang="nl" lang="nl">Nederlands</a></nav>
+            <p class="footer-copyright">&copy; 2026 Asım Can Yağız. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script id="gt-i18n" type="application/json">{"badge.aria": "Descarga Gym Twins en el App Store", "badge.alt": "Descargar en el App Store", "calc.tapeNeedsSex": "El método de la cinta usa una fórmula para hombres y otra para mujeres. Elige una o usa el método de estatura y peso.", "calc.adultsEstimate": "Esta estimación es para mayores de 18 años.", "calc.adultsCalculator": "Esta calculadora es para mayores de 18 años.", "calc.bodyFat": "grasa corporal", "calc.about": "Aprox. {n} %", "calc.percent": "{n} %", "calc.bmiLine": "IMC {bmi}: {category}", "calc.perDay": "al día", "calc.kcal": "{n} kcal", "calc.protein": "Proteínas", "calc.carbs": "Carbohidratos", "calc.fat": "Grasas", "calc.grams": "{n} g", "calc.maintenance": "Mantenimiento (TDEE): {n} kcal", "calc.bmr": "Metabolismo basal (BMR): {n} kcal", "calc.floor": "Se subió al mínimo de {n} calorías al día.", "calc.lowBmi": "Tu IMC es inferior a 18,5, así que se queda en mantenimiento en lugar de un déficit.", "calc.repsRange": "Introduce de 1 a 12 repeticiones. Con más de 12, las fórmulas dejan de ser fiables.", "calc.oneRm": "1RM estimado (una repetición máxima)", "calc.brzycki": "Brzycki: {value}", "calc.weightUnit": "{n} {unit}", "calc.tableCaption": "Pesos de entrenamiento", "calc.tablePct": "% del 1RM", "calc.tableWeight": "Peso", "calc.tableReps": "Repeticiones aproximadas", "cat.Underweight": "Bajo peso", "cat.Healthy weight": "Peso saludable", "cat.Overweight": "Sobrepeso", "cat.Obesity": "Obesidad", "cat.Essential fat": "Grasa esencial", "cat.Athletes": "Deportistas", "cat.Fitness": "Estado físico", "cat.Average": "Promedio", "cat.Obese": "Obesidad"}</script>
+<script src="/js/main.js"></script>
+</body>
+</html>

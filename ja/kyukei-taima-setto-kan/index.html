@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#FFFFFF">
+    <title>ロック画面でも動く、セット間の休憩タイマー</title>
+    <meta name="description" content="画面をロックすると止まるジムの休憩タイマー、セット間の休憩の目安、Gym Twinsの休憩タイマーがロック画面とDynamic Islandで動くしくみ。">
+    <link rel="canonical" href="https://gymtwins.com/ja/kyukei-taima-setto-kan/">
+    <link rel="alternate" hreflang="en" href="https://gymtwins.com/gym-rest-timer/">
+    <link rel="alternate" hreflang="de" href="https://gymtwins.com/de/pausentimer-gym/">
+    <link rel="alternate" hreflang="fr" href="https://gymtwins.com/fr/minuteur-repos-musculation/">
+    <link rel="alternate" hreflang="ja" href="https://gymtwins.com/ja/kyukei-taima-setto-kan/">
+    <link rel="alternate" hreflang="ko" href="https://gymtwins.com/ko/hyusik-taimeo/">
+    <link rel="alternate" hreflang="pt-BR" href="https://gymtwins.com/pt-br/timer-de-descanso-entre-series/">
+    <link rel="alternate" hreflang="es" href="https://gymtwins.com/es/temporizador-descanso-gimnasio/">
+    <link rel="alternate" hreflang="it" href="https://gymtwins.com/it/timer-recupero-palestra/">
+    <link rel="alternate" hreflang="nl" href="https://gymtwins.com/nl/rusttimer-sportschool/">
+    <link rel="alternate" hreflang="x-default" href="https://gymtwins.com/gym-rest-timer/">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Gym Twins">
+    <meta property="og:url" content="https://gymtwins.com/ja/kyukei-taima-setto-kan/">
+    <meta property="og:title" content="ロック画面でも動く、セット間の休憩タイマー">
+    <meta property="og:description" content="画面をロックすると止まるジムの休憩タイマー、セット間の休憩の目安、Gym Twinsの休憩タイマーがロック画面とDynamic Islandで動くしくみ。">
+    <meta property="og:image" content="https://gymtwins.com/Assets/og-image.png">
+    <meta property="og:locale" content="ja_JP">
+    <meta property="og:locale:alternate" content="en_US">
+    <meta property="og:locale:alternate" content="de_DE">
+    <meta property="og:locale:alternate" content="fr_FR">
+    <meta property="og:locale:alternate" content="ko_KR">
+    <meta property="og:locale:alternate" content="pt_BR">
+    <meta property="og:locale:alternate" content="es_ES">
+    <meta property="og:locale:alternate" content="it_IT">
+    <meta property="og:locale:alternate" content="nl_NL">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="icon" type="image/png" href="/Assets/favicon.png">
+    <link rel="apple-touch-icon" href="/Assets/apple-touch-icon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/css/style.css">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "iPhoneをロックしても動き続ける、セット間の休憩タイマー", "description": "画面をロックすると止まるジムの休憩タイマー、セット間の休憩の目安、Gym Twinsの休憩タイマーがロック画面とDynamic Islandで動くしくみ。", "mainEntityOfPage": "https://gymtwins.com/ja/kyukei-taima-setto-kan/", "url": "https://gymtwins.com/ja/kyukei-taima-setto-kan/", "image": "https://gymtwins.com/Assets/og-image.png", "datePublished": "2026-11-29", "dateModified": "2026-11-29", "author": {"@type": "Organization", "name": "Gym Twins", "url": "https://gymtwins.com/", "logo": {"@type": "ImageObject", "url": "https://gymtwins.com/Assets/icon.png"}}, "publisher": {"@type": "Organization", "name": "Gym Twins", "url": "https://gymtwins.com/", "logo": {"@type": "ImageObject", "url": "https://gymtwins.com/Assets/icon.png"}}, "inLanguage": "ja"}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "iPhoneをロックしても、Gym Twinsの休憩タイマーは動き続けますか？", "acceptedAnswer": {"@type": "Answer", "text": "はい。カウントダウンはロック画面とDynamic Islandに表示され、+30 sとセット完了のボタンもあります。"}}, {"@type": "Question", "name": "Gym Twinsで休憩時間を変更できますか？", "acceptedAnswer": {"@type": "Answer", "text": "休憩はいつも90秒から始まります。+30 sをタップすると延長でき、スキップで早めに終えられます。"}}, {"@type": "Question", "name": "Gym Twinsは休憩の終わりを知らせてくれますか？", "acceptedAnswer": {"@type": "Answer", "text": "はい。Gym Twinsの通知を許可している場合は、「セットの時間です！」の通知で知らせます。"}}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://gymtwins.com/ja/"}, {"@type": "ListItem", "position": 2, "name": "ガイド", "item": "https://gymtwins.com/ja/gaido/"}, {"@type": "ListItem", "position": 3, "name": "休憩タイマー"}]}</script>
+</head>
+<body>
+    <a href="#main" class="skip-link">本文へスキップ</a>
+    <nav class="navbar" aria-label="メイン">
+        <div class="container navbar-container">
+            <a href="/ja/" class="navbar-brand" aria-label="Gym Twins ホーム">
+                <img src="/Assets/icon.png" alt="" class="navbar-logo" width="38" height="38">
+                <span class="navbar-name">Gym Twins</span>
+            </a>
+            <div class="navbar-menu" id="navbarMenu">
+                <a href="/ja/#features" class="navbar-link">機能</a>
+                <a href="/ja/shumoku/" class="navbar-link">種目</a>
+                <a href="/ja/puroguramu/" class="navbar-link">プログラム</a>
+                <a href="/ja/toiawase/" class="navbar-link">サポート</a>
+                <a href="/ja/#get" class="navbar-cta">近日公開</a>
+            </div>
+            <button class="navbar-toggle" id="navbarToggle" aria-label="メニューを開く" aria-expanded="false" aria-controls="navbarMenu">
+                <span class="navbar-toggle-icon"></span>
+            </button>
+        </div>
+    </nav>
+
+    <main id="main">
+    <article class="ex">
+      <div class="container ex-wrap">
+        <nav class="crumbs" aria-label="パンくずリスト"><a href="/ja/">ホーム</a> / <a href="/ja/gaido/">ガイド</a></nav>
+        <header class="ex-head">
+          <div class="ex-art card guide-twin"><div class="sprite" role="img" aria-label="息を整えるレベル2のツイン" style="background-image: url('/Assets/sprites/twin-lv2-idle.png'); --frames: 7;"></div></div>
+          <div>
+            <span class="section-kicker">休憩タイマー</span>
+            <h1>iPhoneをロックしても動き続ける、セット間の休憩タイマー</h1>
+            <p class="ex-answer">休憩タイマーがアプリの中だけで動くと、頼りになりません。スマホをロックしたり、音楽アプリに切り替えたりすると、カウントが止まります。終了時刻を保存してロック画面に表示するタイマーなら、アプリがどうなっていても数え続けます。Gym Twinsでは、セットを終えると休憩が自動で始まり、ロック画面とDynamic Islandでカウントダウンし、終わると「セットの時間です！」の通知でお知らせします。</p>
+          </div>
+        </header>
+        <section class="ex-block card"><h2>休憩タイマーが頼りにならない理由</h2><ul><li><strong>画面をロックすると止まる。</strong>ほかのアプリを開いても止まり、戻ると数字が固まっています。</li><li><strong>黙っている。</strong>iPhoneがポケットの中にあるうちに休憩が終わっても、何も知らせてくれません。</li><li><strong>毎セット、余計なタップが必要。</strong>開始するのが面倒で、使わなくなります。</li><li><strong>忘れてしまう。</strong>休憩中にアプリが閉じると、カウントダウンが消えます。</li></ul></section><section class="ex-block card"><h2>セット間の休憩はどれくらい？</h2><p>これが正解という数字はありませんが、よくある目安は次のとおりです。</p><ul><li><strong>スクワット、デッドリフト、ベンチプレスなどの高重量の複合種目：</strong>2〜5分。</li><li><strong>8〜12回で行うほとんどの筋肥大メニュー：</strong>約1〜2分。</li><li><strong>軽めの補助種目や単関節種目：</strong>30〜90秒。</li></ul><p>次のセットが前のセットを大きく下回るなら、休憩を長くしましょう。正確な数字より、休憩を計ること自体が大事です。セッション同士を比べられるようになります。</p></section><section class="ex-block card"><h2>休憩タイマーで見るべき点</h2><ul><li>セットを終えると、自動で始まる。</li><li>iPhoneのロックを解除しなくても見える。</li><li>時間の延長やスキップが1タップでできる。</li><li>休憩が終わると、音や振動で知らせてくれる。</li><li>アプリが閉じても消えない。</li></ul></section><section class="ex-block card"><h2>Gym Twinsの休憩タイマーのしくみ</h2><p>ライブワークアウトでセットを完了にすると、90秒の休憩が自動で始まります。+30 sをタップすると時間を延長でき、スキップで早めに終えられます。</p><p>ワークアウトのライブアクティビティが、ロック画面とDynamic Islandにカウントダウンと+30 s、セット完了のボタンを表示するので、アプリを開かなくても次のセットを完了にできます。Apple Watchでは、同じカウントダウンが手首で動きます。</p><p>休憩が終わると、Gym Twinsの通知を許可している場合は、音とともに「セットの時間です！」の通知が届きます。終了時刻は保存されているので、ワークアウトの途中でアプリが閉じても、戻ったときにカウントダウンは正しいままです。</p></section>
+        <aside class="ex-cta card"><div><h2>Gym Twinsで試す</h2><p>ジムの日を計画して、連続記録を守り、ピクセルツインを初級からビーストモードまで育てよう。</p></div><a class="store-badge" data-store-badge><img src="/Assets/icon.png" alt="" class="store-badge__icon" width="40" height="40"><span class="store-badge__text"><small>近日公開</small><strong>App Storeで</strong></span></a></aside>
+        <section class="faq guide-faq"><h2>よくある質問</h2><details class="card"><summary>iPhoneをロックしても、Gym Twinsの休憩タイマーは動き続けますか？</summary><div class="faq-answer"><p>はい。カウントダウンはロック画面とDynamic Islandに表示され、+30 sとセット完了のボタンもあります。</p></div></details><details class="card"><summary>Gym Twinsで休憩時間を変更できますか？</summary><div class="faq-answer"><p>休憩はいつも90秒から始まります。+30 sをタップすると延長でき、スキップで早めに終えられます。</p></div></details><details class="card"><summary>Gym Twinsは休憩の終わりを知らせてくれますか？</summary><div class="faq-answer"><p>はい。Gym Twinsの通知を許可している場合は、「セットの時間です！」の通知で知らせます。</p></div></details></section>
+        <section class="ex-related"><h2>次に読む</h2><ul class="guide-links"><li><a href="/ja/apple-watch-jimu-apuri-doki/">Apple Watchのジムアプリが同期ずれする理由</a></li><li><a href="/ja/waakuauto-kiroku-apuri/">iPhone向けシンプルなワークアウト記録アプリ</a></li><li><a href="/ja/toiawase/">サポートとよくある質問</a></li></ul></section>
+      </div>
+    </article>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <img src="/Assets/icon.png" alt="" class="footer-logo" width="44" height="44">
+                    <div>
+                        <span class="footer-name">Gym Twins</span>
+                        <span class="footer-tag">iPhone向けジム連続記録トラッカー</span>
+                    </div>
+                </div>
+                <nav class="footer-links" aria-label="フッター">
+                    <a href="/ja/shumoku/">種目</a>
+                    <a href="/ja/puroguramu/">プログラム</a>
+                    <a href="/ja/waakuauto-renzoku-kiroku/">ワークアウト連続記録トラッカー</a>
+                    <a href="/ja/gaido/">ガイド</a>
+                    <a href="/ja/keisanki/">計算機</a>
+                    <a href="/ja/toiawase/">サポート</a>
+                    <a href="/privacy.html">プライバシーポリシー</a>
+                    <a href="/consumer-health-data.html">消費者健康データプライバシーポリシー</a>
+                    <a href="/terms.html">利用規約</a>
+                </nav>
+            </div>
+            <nav class="lang-switch" aria-label="言語"><a href="/gym-rest-timer/" hreflang="en" lang="en">English</a><a href="/de/pausentimer-gym/" hreflang="de" lang="de">Deutsch</a><a href="/fr/minuteur-repos-musculation/" hreflang="fr" lang="fr">Français</a><a href="/ja/kyukei-taima-setto-kan/" hreflang="ja" lang="ja" aria-current="page">日本語</a><a href="/ko/hyusik-taimeo/" hreflang="ko" lang="ko">한국어</a><a href="/pt-br/timer-de-descanso-entre-series/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a><a href="/es/temporizador-descanso-gimnasio/" hreflang="es" lang="es">Español</a><a href="/it/timer-recupero-palestra/" hreflang="it" lang="it">Italiano</a><a href="/nl/rusttimer-sportschool/" hreflang="nl" lang="nl">Nederlands</a></nav>
+            <p class="footer-copyright">&copy; 2026 Asım Can Yağız. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script id="gt-i18n" type="application/json">{"badge.aria": "App StoreでGym Twinsをダウンロード", "badge.alt": "App Storeでダウンロード"}</script>
+<script src="/js/main.js"></script>
+</body>
+</html>
