@@ -1,6 +1,6 @@
 """The exercise library (exercises/) and the program pages (programs/), generated from the Gym Twins app's own data.
 
-Sources, all in <app>/Gymtwin/Resources: exercise-catalog.json (names, region, equipment), exercise-guides.json (the 96
+Sources, all in <app>/GymTwins/Resources: exercise-catalog.json (names, region, equipment), exercise-guides.json (the 96
 owner-signed-off guides), exercise-regions.json (what each muscle does), exercise-equipment.json (what each exercise needs),
 program-templates.json (the 8 plans) and ExerciseArt.xcassets (the drawings). Display names come from the app's Swift
 sources (LearnNames.swift, GymEquipment+Text.swift) so the site says what the app says.
@@ -36,7 +36,7 @@ def rest(sec):
 
 
 def load(app):
-    r = app / "Gym Twins" / "Resources"
+    r = app / "GymTwins" / "Resources"
     j = lambda n: json.loads((r / n).read_text(encoding="utf-8"))
     swift = lambda p: dict(re.findall(r'case \.(\w+): String\(localized: "([^"]+)"\)', (app / p).read_text(encoding="utf-8")))
     guides_raw = (r / "exercise-guides.json").read_bytes()
@@ -50,8 +50,8 @@ def load(app):
         "muscle_line": {m["id"]: m["line"] for m in j("exercise-regions.json")["muscles"]},
         "needs": j("exercise-equipment.json")["requirements"],
         "templates": j("program-templates.json")["templates"],
-        "muscle": swift("Gymtwin/Features/Learn/LearnNames.swift"),
-        "equipment": swift("Gymtwin/Features/Gyms/Shared/GymEquipment+Text.swift"),
+        "muscle": swift("GymTwins/Features/Learn/LearnNames.swift"),
+        "equipment": swift("GymTwins/Features/Gyms/Shared/GymEquipment+Text.swift"),
         "signoff": signoff,
     }
 
