@@ -26,8 +26,8 @@ Pure HTML5, CSS3 and vanilla JavaScript. No frameworks, no build step. The custo
 ## SEO and generated pages
 
 `exercises/` (96 form guides), `programs/` (the app's 8 plans), the four use-case pages
-(`workout-streak-tracker/`, `gym-consistency/`, `rest-day-streak/`, `workout-log-app/`), `sitemap.xml` and the
-support page's FAQ JSON-LD are generated. Never edit them by hand:
+(`workout-streak-tracker/`, `gym-consistency/`, `rest-day-streak/`, `workout-log-app/`), the eight articles and the
+`guides/` hub, `sitemap.xml` and the support page's FAQ JSON-LD are generated. Never edit them by hand:
 
 ```bash
 python3 tools/build.py --app ../Gymtwin   # regenerate everything from the app's JSON (omit --app to keep exercises/ and programs/)
@@ -37,6 +37,9 @@ python3 tools/check_site.py              # CI runs this on every PR
 - Exercise and program pages come from the app's `Gymtwin/Resources` files. The build refuses an
   `exercise-guides.json` whose hash differs from the owner's sign-off, so only signed-off guides are published.
   Rebuild after the app changes a guide, a template or the exercise art.
+- The articles' copy lives in `tools/articles.py`. Each answers a problem people complain about in reviews of other gym
+  apps, without naming any app or quoting review numbers (owner decisions 2026-11-29); the same app-fact rule applies.
+  Every guide and article must be listed once in the hub (`HUB_GROUPS`), or the build stops.
 - The use-case pages' copy lives in `tools/guides.py`. Every app fact there is also on the home page or the support
   page; change them together.
 - Add a new page to the sitemap by running the build; `check_site.py` fails when the sitemap and the pages disagree.

@@ -2,11 +2,11 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://gymtwins.com/consumer-health-data.html</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-11-29</lastmod>
   </url>
   <url>
     <loc>https://gymtwins.com/contact.html</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-11-29</lastmod>
   </url>
   <url>
     <loc>https://gymtwins.com/exercises/barbell-back-squat/</loc>
@@ -397,16 +397,28 @@
     <lastmod>2026-11-27</lastmod>
   </url>
   <url>
+    <loc>https://gymtwins.com/guides/</loc>
+    <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
+    <loc>https://gymtwins.com/gym-app-for-beginners/</loc>
+    <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
     <loc>https://gymtwins.com/gym-consistency/</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-11-29</lastmod>
   </url>
   <url>
     <loc>https://gymtwins.com/</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
+    <loc>https://gymtwins.com/missed-workout-day/</loc>
+    <lastmod>2026-11-29</lastmod>
   </url>
   <url>
     <loc>https://gymtwins.com/privacy.html</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-11-29</lastmod>
   </url>
   <url>
     <loc>https://gymtwins.com/programs/bodyweight-anywhere/</loc>
@@ -446,18 +458,42 @@
   </url>
   <url>
     <loc>https://gymtwins.com/rest-day-streak/</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
+    <loc>https://gymtwins.com/structured-workout-program/</loc>
+    <lastmod>2026-11-29</lastmod>
   </url>
   <url>
     <loc>https://gymtwins.com/terms.html</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
+    <loc>https://gymtwins.com/workout-app-free-trial/</loc>
+    <lastmod>2026-11-29</lastmod>
   </url>
   <url>
     <loc>https://gymtwins.com/workout-log-app/</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
+    <loc>https://gymtwins.com/workout-log-backup/</loc>
+    <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
+    <loc>https://gymtwins.com/workout-plan-for-your-gym-equipment/</loc>
+    <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
+    <loc>https://gymtwins.com/workout-progress-after-subscription/</loc>
+    <lastmod>2026-11-29</lastmod>
   </url>
   <url>
     <loc>https://gymtwins.com/workout-streak-tracker/</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
+    <loc>https://gymtwins.com/workout-tracker-no-account/</loc>
+    <lastmod>2026-11-29</lastmod>
   </url>
 </urlset>
