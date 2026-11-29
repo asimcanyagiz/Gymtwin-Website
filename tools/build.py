@@ -6,6 +6,7 @@
 - exercises/: the exercise library, from the Gym Twins app's JSON files (only with --app)
 - the use-case guides (tools/guides.py), the articles and the guides hub (tools/articles.py)
 - the calculators and their hub (tools/calculators.py; the math is js/calc.mjs, tested by tools/test_calc.mjs)
+- the strength standards (tools/strength.py, from data/strength-standards.json, which tools/strength_data.py writes)
 - contact.html: the FAQPage JSON-LD block, read from the page's own <details> FAQ
 - every other language (tools/i18n.py): /de/, /fr/, ... from i18n/<lang>/*.json, with hreflang in the pages and the sitemap
 - sitemap.xml: every indexable page, lastmod from the last git commit that touched it
@@ -114,7 +115,7 @@ def build_faq_jsonld(path=None):
 
 def build_llms_txt():
     """llms.txt (llmstxt.org): a plain map of the site for AI assistants and their crawlers, English pages only."""
-    import guides, articles, calculators
+    import guides, articles, calculators, strength
     lines = ["# Gym Twins", "",
              "> Gym Twins is an iPhone gym streak tracker and workout log with a pixel-art twin that grows when you train. "
              "This site has free gym calculators, an exercise library with form guides, free workout plans and practical "
@@ -122,6 +123,9 @@ def build_llms_txt():
              "(see the hreflang links of each page).", "",
              "## Calculators"]
     lines += [f"- [{c['name']}]({SITE}{c['slug']}/): {c['desc']}" for c in calculators.CALCS]
+    lines += ["", "## Strength standards", "Percentiles of raw powerlifting competitors by sex and bodyweight, from OpenPowerlifting data "
+              "(https://www.openpowerlifting.org). Competitors are stronger than most gym members."]
+    lines += [f"- [{p['name']}]({SITE}{p['slug']}/): {p['desc']}" for p in strength.PAGES]
     lines += ["", "## Exercises and plans", f"- [Exercise library]({SITE}exercises/): step-by-step form guides, muscles worked and equipment",
               f"- [Workout plans]({SITE}programs/): free plans with sets, reps and rest times", "", "## Guides"]
     lines += [f"- [{p['h1']}]({SITE}{p['slug']}/): {p['desc']}" for p in guides.PAGES + articles.ARTICLES]
@@ -133,8 +137,8 @@ def build_llms_txt():
 
 def register_routes(app, langs):
     """Every page's path in every language, before any page is written (links and hreflang need all of them)."""
-    import i18n, guides, articles, calculators, exercises
-    pages = ["", "contact.html", "guides/", "calculators/"] + [p["slug"] + "/" for p in guides.PAGES + articles.ARTICLES + calculators.CALCS]
+    import i18n, guides, articles, calculators, strength, exercises
+    pages = ["", "contact.html", "guides/", "calculators/"] + [p["slug"] + "/" for p in guides.PAGES + articles.ARTICLES + calculators.CALCS + strength.PAGES]
     for lang in langs:
         slugs = {}
         for f in sorted((i18n.I18N / lang).glob("slugs*.json")):  # a language may split its slugs (slugs-hubs.json)
@@ -164,18 +168,19 @@ def main():
         folder = ROOT / i18n.DIR[lang]
         if folder.is_dir():
             shutil.rmtree(folder)
-    import guides, articles, calculators, static_i18n
+    import guides, articles, calculators, strength, static_i18n
     if app:
         import exercises
         print(f"exercises: {exercises.generate(app, ROOT)} pages")
     print(f"guides: {guides.generate(ROOT)} pages")
     print(f"articles: {articles.generate(ROOT)} pages (with the guides hub)")
     print(f"calculators: {calculators.generate(ROOT)} pages (with the calculators hub)")
+    print(f"strength standards: {strength.generate(ROOT)} pages")
     static_i18n.update_english(ROOT)
     print(f"faq: {build_faq_jsonld()} questions")
     for lang in langs:
         import exercises
-        n = exercises.generate_lang(app, ROOT, lang) + guides.generate(ROOT, lang) + articles.generate(ROOT, lang) + calculators.generate(ROOT, lang)
+        n = exercises.generate_lang(app, ROOT, lang) + guides.generate(ROOT, lang) + articles.generate(ROOT, lang) + calculators.generate(ROOT, lang) + strength.generate(ROOT, lang)
         static_i18n.localize(ROOT, "index.html", lang)
         build_faq_jsonld(static_i18n.localize(ROOT, "contact.html", lang))
         print(f"{lang}: {n + 2} pages")

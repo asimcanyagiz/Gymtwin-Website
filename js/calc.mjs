@@ -164,3 +164,46 @@ export function plates(target, bar, unit) {
   const side = perSide.reduce((s, p) => s + Math.round(p * 100), 0) / 100;
   return { perSide, loaded: bar + 2 * side };
 }
+
+// Strength standards (data/strength-standards.json, from the OpenPowerlifting data by tools/strength_data.py).
+const STRENGTH_BODYWEIGHT_KG = [30, 250];
+const STRENGTH_MAX_KG = 1000; // past any world record: a typo
+const TABLE_PERCENTILES = [10, 25, 50, 75, 90];
+
+/** The bodyweight range a lifter falls in: upper-inclusive like weight classes ("up to 60 kg"), null is an open end. */
+export function bodyweightRange(bins, bodyweightKg) {
+  return bins.findIndex((b) => (b.lo === null || bodyweightKg > b.lo) && (b.hi === null || bodyweightKg <= b.hi));
+}
+
+/** Where a lift falls among the stored percentiles, interpolated; a tie takes the middle of the tied percentiles. */
+export function percentileRank(grid, values, x) {
+  const last = values.length - 1;
+  if (x < values[0]) return { pct: grid[0], below: true, above: false };
+  if (x > values[last]) return { pct: grid[last], below: false, above: true };
+  const a = values.findIndex((v) => v >= x);
+  const b = values.findLastIndex((v) => v <= x);
+  if (a <= b) return { pct: (grid[a] + grid[b]) / 2, below: false, above: false };
+  return { pct: grid[b] + ((grid[a] - grid[b]) * (x - values[b])) / (values[a] - values[b]), below: false, above: false };
+}
+
+/**
+ * How a one-rep max compares with raw competition lifters of the same sex in the same bodyweight range.
+ * Null when it can't be compared: no data, another sex or lift, a bodyweight outside 30-250 kg, or no plausible lift.
+ */
+export function strengthLevel(data, { sex, lift, bodyweightKg, oneRmKg }) {
+  const d = data?.[sex === "male" || sex === "female" ? sex : ""]?.[lift];
+  if (!d || !within(bodyweightKg, STRENGTH_BODYWEIGHT_KG) || !(Number.isFinite(oneRmKg) && oneRmKg > 0 && oneRmKg <= STRENGTH_MAX_KG)) return null;
+  const bin = d.bins[bodyweightRange(d.bins, bodyweightKg)];
+  if (!bin?.kg) return null;
+  const grid = data.percentiles;
+  const rank = percentileRank(grid, bin.kg, oneRmKg);
+  const at = (p) => bin.kg[grid.indexOf(p)];
+  const nextPct = TABLE_PERCENTILES.find((p) => grid.includes(p) && p > rank.pct && !rank.above);
+  return {
+    percentile: rank.pct, below: rank.below, above: rank.above,
+    range: { lo: bin.lo, hi: bin.hi, n: bin.n },
+    multiple: oneRmKg / bodyweightKg,
+    median: at(50),
+    next: nextPct === undefined ? null : { pct: nextPct, kg: at(nextPct) },
+  };
+}

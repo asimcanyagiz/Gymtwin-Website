@@ -168,7 +168,7 @@ CALCS = [
             ("Should I test my real one-rep max?", "You don't need to. Training from an estimated max works well, and it avoids the risk of a true max attempt. If you do test one, use a spotter or safety arms."),
             ("Does the weight include the bar?", "Yes. Enter the total weight you lifted, bar and plates together."),
         ],
-        "links": [("structured-workout-program/", "Random workouts or a structured program?"), ("workout-app-kg-lbs/", "Switching between kg and lb"), ("contact.html", "Support and FAQ")],
+        "links": [("structured-workout-program/", "Random workouts or a structured program?"), ("workout-app-kg-lbs/", "Switching between kg and lb"), ("contact.html", "Support and FAQ"), ("strength-standards/", "Strength standards: how strong am I?")],
     },
     {
         "slug": "bmi-calculator",
@@ -248,6 +248,7 @@ BRIDGE = {
     "bmi": ("Your body in Gym Twins", "When you set up Gym Twins, Calculate for me estimates your body fat from your height, weight and age, starting from the same BMI."),
     "protein": ("Track protein in Gym Twins", "The Food tab in Gym Twins sets your daily protein goal with this same rule, next to your calorie target, carbs and fat."),
     "plates": ("Log it in Gym Twins", "In Gym Twins you log the weight and reps of each set, and a program day starts from the sets you logged last time."),
+    "strength": ("Get stronger with Gym Twins", "In Gym Twins you log the weight and reps of every set, and a program day starts from the sets you logged last time, so you can see what to beat."),
 }
 
 
@@ -309,7 +310,7 @@ HUB = {
     "title": "Free Gym Calculators: Body Fat, Calories and 1RM | Gym Twins",
     "desc": "Free gym calculators: body fat and BMI, daily calories and macros for your training days and goal, and a one-rep max calculator with training percentages.",
     "h1": "Gym calculators",
-    "answer": "Quick numbers for training: your body fat and BMI, how much to eat for your goal, and how heavy to go from your one-rep max. Free, in your browser, nothing is sent anywhere.",
+    "answer": "Quick numbers for training: your body fat and BMI, how much to eat for your goal, how heavy to go from your one-rep max and how your lifts compare with powerlifters of your bodyweight. Free, in your browser, nothing is sent anywhere.",
     "twin": "A level 2 twin flexing",
     "list": "Calculators",
     "guidesTitle": "Guides",
@@ -325,7 +326,8 @@ def hub(lang="en"):
     h = HUB if lang == "en" else {k: i18n.T(lang)(f"hub.calculators.{k}") for k in HUB}
     if lang != "en":
         h["guidesText"] = i18n.localize_links(h["guidesText"], "calculators/", lang)
-    calcs = [i18n.localized_page(c, lang) for c in CALCS]
+    import strength
+    calcs = [i18n.localized_page(c, lang) for c in CALCS + [strength.HUB]]
     items = "".join(f'<li><a href="{link(lang, 1, c["slug"] + "/")}">{e(c["name"])}</a><br><span class="hub-desc">{e(c["desc"])}</span></li>' for c in calcs)
     page_url = (lambda s: i18n.url(s, lang)) if lang != "en" else (lambda s: f"{SITE}{s}")
     home = ui(lang, "ui.home", "Home")

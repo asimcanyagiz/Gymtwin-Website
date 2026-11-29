@@ -159,3 +159,97 @@ test("plates per side, largest first", () => {
   assert.equal(c.plates(15, 20, "kg"), null, "lighter than the bar");
   assert.equal(c.plates(NaN, 20, "kg"), null);
 });
+
+// Strength standards: data/strength-standards.json, written by tools/strength_data.py from the OpenPowerlifting data.
+const FIXTURE = {
+  percentiles: [1, 25, 50, 75, 99],
+  male: {
+    squat: {
+      lifters: 1500,
+      bins: [
+        { lo: null, hi: 60, n: 500, kg: [40, 100, 120, 140, 200] },
+        { lo: 60, hi: 80, n: 500, kg: [60, 120, 140, 140, 220] },
+        { lo: 80, hi: null, n: 500, kg: [70, 130, 160, 190, 260] },
+      ],
+      ratio: [0.8, 1.6, 1.9, 2.2, 3.0],
+    },
+    bench: { lifters: 0, bins: [{ lo: null, hi: null, n: 20, kg: null }], ratio: null },
+  },
+};
+
+test("bodyweight range: upper-inclusive like weight classes, open at both ends", () => {
+  const bins = FIXTURE.male.squat.bins;
+  assert.equal(c.bodyweightRange(bins, 45), 0);
+  assert.equal(c.bodyweightRange(bins, 60), 0);
+  assert.equal(c.bodyweightRange(bins, 60.1), 1);
+  assert.equal(c.bodyweightRange(bins, 80), 1);
+  assert.equal(c.bodyweightRange(bins, 180), 2);
+});
+
+test("percentile rank: interpolated between the stored percentiles", () => {
+  const grid = [1, 25, 50, 75, 99];
+  const kg = [40, 100, 120, 140, 200];
+  assert.deepEqual(c.percentileRank(grid, kg, 120), { pct: 50, below: false, above: false });
+  assert.deepEqual(c.percentileRank(grid, kg, 110), { pct: 37.5, below: false, above: false });
+  assert.deepEqual(c.percentileRank(grid, kg, 40), { pct: 1, below: false, above: false });
+  assert.deepEqual(c.percentileRank(grid, kg, 200), { pct: 99, below: false, above: false });
+  assert.deepEqual(c.percentileRank(grid, kg, 39), { pct: 1, below: true, above: false });
+  assert.deepEqual(c.percentileRank(grid, kg, 250), { pct: 99, below: false, above: true });
+  assert.deepEqual(c.percentileRank(grid, [60, 120, 140, 140, 220], 140), { pct: 62.5, below: false, above: false }, "a tie takes the middle");
+  assert.deepEqual(c.percentileRank(grid, [60, 120, 140, 140, 220], 141), { pct: 75 + 24 / 80, below: false, above: false });
+});
+
+test("strength level: percentile, multiple of bodyweight and the next mark", () => {
+  const r = c.strengthLevel(FIXTURE, { sex: "male", lift: "squat", bodyweightKg: 55, oneRmKg: 110 });
+  assert.equal(r.percentile, 37.5);
+  assert.deepEqual(r.range, { lo: null, hi: 60, n: 500 });
+  near(r.multiple, 2, 1e-12);
+  assert.equal(r.median, 120);
+  assert.deepEqual(r.next, { pct: 50, kg: 120 });
+  assert.deepEqual(c.strengthLevel(FIXTURE, { sex: "male", lift: "squat", bodyweightKg: 90, oneRmKg: 300 }).next, null, "above the top mark");
+  assert.equal(c.strengthLevel(FIXTURE, { sex: "male", lift: "squat", bodyweightKg: 90, oneRmKg: 300 }).above, true);
+  assert.deepEqual(c.strengthLevel(FIXTURE, { sex: "male", lift: "squat", bodyweightKg: 90, oneRmKg: 50 }).next, { pct: 25, kg: 130 });
+});
+
+test("strength level: no answer for input it can't compare", () => {
+  const ok = { sex: "male", lift: "squat", bodyweightKg: 80, oneRmKg: 140 };
+  assert.ok(c.strengthLevel(FIXTURE, ok));
+  assert.equal(c.strengthLevel(FIXTURE, { ...ok, sex: "unspecified" }), null);
+  assert.equal(c.strengthLevel(FIXTURE, { ...ok, sex: "female" }), null, "no data for that sex");
+  assert.equal(c.strengthLevel(FIXTURE, { ...ok, lift: "curl" }), null);
+  assert.equal(c.strengthLevel(FIXTURE, { ...ok, lift: "bench" }), null, "too few lifters in that range");
+  assert.equal(c.strengthLevel(FIXTURE, { ...ok, bodyweightKg: 29 }), null, "bodyweight 30 to 250 kg");
+  assert.equal(c.strengthLevel(FIXTURE, { ...ok, bodyweightKg: 251 }), null);
+  assert.equal(c.strengthLevel(FIXTURE, { ...ok, oneRmKg: 0 }), null);
+  assert.equal(c.strengthLevel(FIXTURE, { ...ok, oneRmKg: NaN }), null);
+  assert.equal(c.strengthLevel(FIXTURE, { ...ok, oneRmKg: 1001 }), null, "past any world record");
+  assert.equal(c.strengthLevel(null, ok), null, "data not loaded");
+});
+
+test("strength standards data: the committed file is complete and makes sense", async () => {
+  const { readFile } = await import("node:fs/promises");
+  const data = JSON.parse(await readFile(new URL("../data/strength-standards.json", import.meta.url), "utf8"));
+  assert.equal(data.source, "OpenPowerlifting");
+  assert.match(data.snapshot, /^\d{4}-\d{2}-\d{2}$/);
+  for (const p of [10, 25, 50, 75, 90]) assert.ok(data.percentiles.includes(p), `percentile ${p} for the tables`);
+  for (const sex of ["male", "female"]) {
+    for (const lift of ["squat", "bench", "deadlift"]) {
+      const d = data[sex][lift];
+      assert.ok(d.lifters > 50000, `${sex} ${lift} lifters`);
+      assert.equal(d.bins[0].lo, null);
+      assert.equal(d.bins.at(-1).hi, null);
+      d.bins.forEach((b, i) => {
+        if (i) assert.equal(b.lo, d.bins[i - 1].hi, `${sex} ${lift} ranges touch`);
+        assert.ok(b.n >= 1000 && b.kg, `${sex} ${lift} ${b.lo}-${b.hi} has numbers`);
+        assert.deepEqual(b.kg, [...b.kg].sort((x, y) => x - y), `${sex} ${lift} ${b.lo}-${b.hi} rises`);
+      });
+      assert.deepEqual(d.ratio, [...d.ratio].sort((x, y) => x - y));
+      const median = (b) => b.kg[data.percentiles.indexOf(50)];
+      assert.ok(median(d.bins.at(-1)) > median(d.bins[0]), `${sex} ${lift}: heavier lifters lift more`);
+    }
+    const mid = (lift) => data[sex][lift].ratio[data.percentiles.indexOf(50)];
+    assert.ok(mid("deadlift") > mid("squat") && mid("squat") > mid("bench"), `${sex}: deadlift > squat > bench`);
+  }
+  const mid = (sex) => data[sex].bench.ratio[data.percentiles.indexOf(50)];
+  assert.ok(mid("male") > mid("female"));
+});

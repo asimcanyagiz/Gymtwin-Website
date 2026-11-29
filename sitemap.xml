@@ -15,6 +15,20 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gymtwins.com/apple-watch-gym-app-sync/"/>
   </url>
   <url>
+    <loc>https://gymtwins.com/bench-press-standards/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gymtwins.com/bench-press-standards/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://gymtwins.com/de/bankdruecken-standards/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://gymtwins.com/fr/standards-developpe-couche/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://gymtwins.com/ja/benchpress-kijun/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://gymtwins.com/ko/bencheupeureseu-gijun/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://gymtwins.com/pt-br/padroes-de-supino/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://gymtwins.com/es/estandares-press-banca/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://gymtwins.com/it/standard-panca-piana/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://gymtwins.com/nl/bankdruknormen/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gymtwins.com/bench-press-standards/"/>
+  </url>
+  <url>
     <loc>https://gymtwins.com/bmi-calculator/</loc>
     <lastmod>2026-11-30</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://gymtwins.com/bmi-calculator/"/>
@@ -115,6 +129,20 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://gymtwins.com/it/app-palestra-apple-watch/"/>
     <xhtml:link rel="alternate" hreflang="nl" href="https://gymtwins.com/nl/apple-watch-sportapp-sync/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gymtwins.com/apple-watch-gym-app-sync/"/>
+  </url>
+  <url>
+    <loc>https://gymtwins.com/de/bankdruecken-standards/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gymtwins.com/bench-press-standards/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://gymtwins.com/de/bankdruecken-standards/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://gymtwins.com/fr/standards-developpe-couche/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://gymtwins.com/ja/benchpress-kijun/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://gymtwins.com/ko/bencheupeureseu-gijun/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://gymtwins.com/pt-br/padroes-de-supino/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://gymtwins.com/es/estandares-press-banca/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://gymtwins.com/it/standard-panca-piana/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://gymtwins.com/nl/bankdruknormen/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gymtwins.com/bench-press-standards/"/>
   </url>
   <url>
     <loc>https://gymtwins.com/de/bmi-rechner/</loc>
@@ -243,6 +271,34 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gymtwins.com/contact.html"/>
   </url>
   <url>
+    <loc>https://gymtwins.com/de/kraftstandards/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gymtwins.com/strength-standards/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://gymtwins.com/de/kraftstandards/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://gymtwins.com/fr/standards-de-force/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://gymtwins.com/ja/kinryoku-kijun/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://gymtwins.com/ko/geunryeok-gijun/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://gymtwins.com/pt-br/padroes-de-forca/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://gymtwins.com/es/estandares-de-fuerza/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://gymtwins.com/it/standard-di-forza/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://gymtwins.com/nl/krachtnormen/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gymtwins.com/strength-standards/"/>
+  </url>
+  <url>
+    <loc>https://gymtwins.com/de/kreuzheben-standards/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gymtwins.com/deadlift-standards/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://gymtwins.com/de/kreuzheben-standards/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://gymtwins.com/fr/standards-deadlift/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://gymtwins.com/ja/deadlift-kijun/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://gymtwins.com/ko/deteuripeuteu-gijun/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://gymtwins.com/pt-br/padroes-de-terra/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://gymtwins.com/es/estandares-peso-muerto/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://gymtwins.com/it/standard-stacco/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://gymtwins.com/nl/deadlift-normen/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gymtwins.com/deadlift-standards/"/>
+  </url>
+  <url>
     <loc>https://gymtwins.com/de/pausentimer-gym/</loc>
     <lastmod>2026-11-30</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://gymtwins.com/gym-rest-timer/"/>
@@ -297,6 +353,20 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://gymtwins.com/it/serie-giorni-di-riposo/"/>
     <xhtml:link rel="alternate" hreflang="nl" href="https://gymtwins.com/nl/rustdagen-reeks/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gymtwins.com/rest-day-streak/"/>
+  </url>
+  <url>
+    <loc>https://gymtwins.com/de/squat-standards/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gymtwins.com/squat-standards/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://gymtwins.com/de/squat-standards/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://gymtwins.com/fr/standards-squat/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://gymtwins.com/ja/squat-kijun/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://gymtwins.com/ko/seukwaet-gijun/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://gymtwins.com/pt-br/padroes-de-agachamento/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://gymtwins.com/es/estandares-sentadilla/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://gymtwins.com/it/standard-squat/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://gymtwins.com/nl/squat-normen/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gymtwins.com/squat-standards/"/>
   </url>
   <url>
     <loc>https://gymtwins.com/de/strukturiertes-trainingsprogramm/</loc>
@@ -2245,6 +2315,20 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gymtwins.com/missed-workout-day/"/>
   </url>
   <url>
+    <loc>https://gymtwins.com/deadlift-standards/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gymtwins.com/deadlift-standards/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://gymtwins.com/de/kreuzheben-standards/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://gymtwins.com/fr/standards-deadlift/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://gymtwins.com/ja/deadlift-kijun/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://gymtwins.com/ko/deteuripeuteu-gijun/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://gymtwins.com/pt-br/padroes-de-terra/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://gymtwins.com/es/estandares-peso-muerto/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://gymtwins.com/it/standard-stacco/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://gymtwins.com/nl/deadlift-normen/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gymtwins.com/deadlift-standards/"/>
+  </url>
+  <url>
     <loc>https://gymtwins.com/es/app-entrenamiento-kg-lb/</loc>
     <lastmod>2026-11-30</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://gymtwins.com/workout-app-kg-lbs/"/>
@@ -4147,6 +4231,62 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://gymtwins.com/it/allenamento-saltato/"/>
     <xhtml:link rel="alternate" hreflang="nl" href="https://gymtwins.com/nl/training-gemist/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gymtwins.com/missed-workout-day/"/>
+  </url>
+  <url>
+    <loc>https://gymtwins.com/es/estandares-de-fuerza/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gymtwins.com/strength-standards/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://gymtwins.com/de/kraftstandards/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://gymtwins.com/fr/standards-de-force/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://gymtwins.com/ja/kinryoku-kijun/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://gymtwins.com/ko/geunryeok-gijun/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://gymtwins.com/pt-br/padroes-de-forca/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://gymtwins.com/es/estandares-de-fuerza/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://gymtwins.com/it/standard-di-forza/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://gymtwins.com/nl/krachtnormen/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gymtwins.com/strength-standards/"/>
+  </url>
+  <url>
+    <loc>https://gymtwins.com/es/estandares-peso-muerto/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gymtwins.com/deadlift-standards/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://gymtwins.com/de/kreuzheben-standards/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://gymtwins.com/fr/standards-deadlift/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://gymtwins.com/ja/deadlift-kijun/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://gymtwins.com/ko/deteuripeuteu-gijun/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://gymtwins.com/pt-br/padroes-de-terra/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://gymtwins.com/es/estandares-peso-muerto/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://gymtwins.com/it/standard-stacco/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://gymtwins.com/nl/deadlift-normen/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gymtwins.com/deadlift-standards/"/>
+  </url>
+  <url>
+    <loc>https://gymtwins.com/es/estandares-press-banca/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gymtwins.com/bench-press-standards/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://gymtwins.com/de/bankdruecken-standards/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://gymtwins.com/fr/standards-developpe-couche/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://gymtwins.com/ja/benchpress-kijun/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://gymtwins.com/ko/bencheupeureseu-gijun/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://gymtwins.com/pt-br/padroes-de-supino/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://gymtwins.com/es/estandares-press-banca/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://gymtwins.com/it/standard-panca-piana/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://gymtwins.com/nl/bankdruknormen/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gymtwins.com/bench-press-standards/"/>
+  </url>
+  <url>
+    <loc>https://gymtwins.com/es/estandares-sentadilla/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gymtwins.com/squat-standards/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://gymtwins.com/de/squat-standards/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://gymtwins.com/fr/standards-squat/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://gymtwins.com/ja/squat-kijun/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://gymtwins.com/ko/seukwaet-gijun/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://gymtwins.com/pt-br/padroes-de-agachamento/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://gymtwins.com/es/estandares-sentadilla/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://gymtwins.com/it/standard-squat/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://gymtwins.com/nl/squat-normen/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gymtwins.com/squat-standards/"/>
   </url>
   <url>
     <loc>https://gymtwins.com/es/guias/</loc>
@@ -8195,6 +8335,62 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gymtwins.com/missed-workout-day/"/>
   </url>
   <url>
+    <loc>https://gymtwins.com/fr/standards-de-force/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gymtwins.com/strength-standards/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://gymtwins.com/de/kraftstandards/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://gymtwins.com/fr/standards-de-force/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://gymtwins.com/ja/kinryoku-kijun/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://gymtwins.com/ko/geunryeok-gijun/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://gymtwins.com/pt-br/padroes-de-forca/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://gymtwins.com/es/estandares-de-fuerza/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://gymtwins.com/it/standard-di-forza/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://gymtwins.com/nl/krachtnormen/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gymtwins.com/strength-standards/"/>
+  </url>
+  <url>
+    <loc>https://gymtwins.com/fr/standards-deadlift/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gymtwins.com/deadlift-standards/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://gymtwins.com/de/kreuzheben-standards/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://gymtwins.com/fr/standards-deadlift/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://gymtwins.com/ja/deadlift-kijun/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://gymtwins.com/ko/deteuripeuteu-gijun/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://gymtwins.com/pt-br/padroes-de-terra/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://gymtwins.com/es/estandares-peso-muerto/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://gymtwins.com/it/standard-stacco/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://gymtwins.com/nl/deadlift-normen/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gymtwins.com/deadlift-standards/"/>
+  </url>
+  <url>
+    <loc>https://gymtwins.com/fr/standards-developpe-couche/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gymtwins.com/bench-press-standards/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://gymtwins.com/de/bankdruecken-standards/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://gymtwins.com/fr/standards-developpe-couche/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://gymtwins.com/ja/benchpress-kijun/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://gymtwins.com/ko/bencheupeureseu-gijun/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://gymtwins.com/pt-br/padroes-de-supino/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://gymtwins.com/es/estandares-press-banca/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://gymtwins.com/it/standard-panca-piana/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://gymtwins.com/nl/bankdruknormen/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gymtwins.com/bench-press-standards/"/>
+  </url>
+  <url>
+    <loc>https://gymtwins.com/fr/standards-squat/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gymtwins.com/squat-standards/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://gymtwins.com/de/squat-standards/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://gymtwins.com/fr/standards-squat/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://gymtwins.com/ja/squat-kijun/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://gymtwins.com/ko/seukwaet-gijun/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://gymtwins.com/pt-br/padroes-de-agachamento/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://gymtwins.com/es/estandares-sentadilla/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://gymtwins.com/it/standard-squat/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://gymtwins.com/nl/squat-normen/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gymtwins.com/squat-standards/"/>
+  </url>
+  <url>
     <loc>https://gymtwins.com/fr/suivi-entrainement-sans-compte/</loc>
     <lastmod>2026-11-30</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://gymtwins.com/workout-tracker-no-account/"/>
@@ -10407,6 +10603,62 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gymtwins.com/rest-day-streak/"/>
   </url>
   <url>
+    <loc>https://gymtwins.com/it/standard-di-forza/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gymtwins.com/strength-standards/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://gymtwins.com/de/kraftstandards/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://gymtwins.com/fr/standards-de-force/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://gymtwins.com/ja/kinryoku-kijun/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://gymtwins.com/ko/geunryeok-gijun/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://gymtwins.com/pt-br/padroes-de-forca/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://gymtwins.com/es/estandares-de-fuerza/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://gymtwins.com/it/standard-di-forza/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://gymtwins.com/nl/krachtnormen/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gymtwins.com/strength-standards/"/>
+  </url>
+  <url>
+    <loc>https://gymtwins.com/it/standard-panca-piana/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gymtwins.com/bench-press-standards/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://gymtwins.com/de/bankdruecken-standards/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://gymtwins.com/fr/standards-developpe-couche/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://gymtwins.com/ja/benchpress-kijun/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://gymtwins.com/ko/bencheupeureseu-gijun/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://gymtwins.com/pt-br/padroes-de-supino/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://gymtwins.com/es/estandares-press-banca/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://gymtwins.com/it/standard-panca-piana/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://gymtwins.com/nl/bankdruknormen/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gymtwins.com/bench-press-standards/"/>
+  </url>
+  <url>
+    <loc>https://gymtwins.com/it/standard-squat/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gymtwins.com/squat-standards/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://gymtwins.com/de/squat-standards/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://gymtwins.com/fr/standards-squat/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://gymtwins.com/ja/squat-kijun/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://gymtwins.com/ko/seukwaet-gijun/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://gymtwins.com/pt-br/padroes-de-agachamento/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://gymtwins.com/es/estandares-sentadilla/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://gymtwins.com/it/standard-squat/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://gymtwins.com/nl/squat-normen/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gymtwins.com/squat-standards/"/>
+  </url>
+  <url>
+    <loc>https://gymtwins.com/it/standard-stacco/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gymtwins.com/deadlift-standards/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://gymtwins.com/de/kreuzheben-standards/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://gymtwins.com/fr/standards-deadlift/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://gymtwins.com/ja/deadlift-kijun/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://gymtwins.com/ko/deteuripeuteu-gijun/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://gymtwins.com/pt-br/padroes-de-terra/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://gymtwins.com/es/estandares-peso-muerto/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://gymtwins.com/it/standard-stacco/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://gymtwins.com/nl/deadlift-normen/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gymtwins.com/deadlift-standards/"/>
+  </url>
+  <url>
     <loc>https://gymtwins.com/it/timer-recupero-palestra/</loc>
     <lastmod>2026-11-30</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://gymtwins.com/gym-rest-timer/"/>
@@ -10477,6 +10729,20 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gymtwins.com/apple-watch-gym-app-sync/"/>
   </url>
   <url>
+    <loc>https://gymtwins.com/ja/benchpress-kijun/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gymtwins.com/bench-press-standards/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://gymtwins.com/de/bankdruecken-standards/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://gymtwins.com/fr/standards-developpe-couche/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://gymtwins.com/ja/benchpress-kijun/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://gymtwins.com/ko/bencheupeureseu-gijun/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://gymtwins.com/pt-br/padroes-de-supino/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://gymtwins.com/es/estandares-press-banca/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://gymtwins.com/it/standard-panca-piana/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://gymtwins.com/nl/bankdruknormen/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gymtwins.com/bench-press-standards/"/>
+  </url>
+  <url>
     <loc>https://gymtwins.com/ja/bmi-keisan/</loc>
     <lastmod>2026-11-30</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://gymtwins.com/bmi-calculator/"/>
@@ -10489,6 +10755,20 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://gymtwins.com/it/calcolo-bmi/"/>
     <xhtml:link rel="alternate" hreflang="nl" href="https://gymtwins.com/nl/bmi-berekenen/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gymtwins.com/bmi-calculator/"/>
+  </url>
+  <url>
+    <loc>https://gymtwins.com/ja/deadlift-kijun/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gymtwins.com/deadlift-standards/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://gymtwins.com/de/kreuzheben-standards/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://gymtwins.com/fr/standards-deadlift/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://gymtwins.com/ja/deadlift-kijun/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://gymtwins.com/ko/deteuripeuteu-gijun/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://gymtwins.com/pt-br/padroes-de-terra/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://gymtwins.com/es/estandares-peso-muerto/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://gymtwins.com/it/standard-stacco/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://gymtwins.com/nl/deadlift-normen/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gymtwins.com/deadlift-standards/"/>
   </url>
   <url>
     <loc>https://gymtwins.com/ja/gaido/</loc>
@@ -10587,6 +10867,20 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://gymtwins.com/it/app-allenamento-kg-lb/"/>
     <xhtml:link rel="alternate" hreflang="nl" href="https://gymtwins.com/nl/kg-lbs-trainingsapp/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gymtwins.com/workout-app-kg-lbs/"/>
+  </url>
+  <url>
+    <loc>https://gymtwins.com/ja/kinryoku-kijun/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gymtwins.com/strength-standards/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://gymtwins.com/de/kraftstandards/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://gymtwins.com/fr/standards-de-force/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://gymtwins.com/ja/kinryoku-kijun/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://gymtwins.com/ko/geunryeok-gijun/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://gymtwins.com/pt-br/padroes-de-forca/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://gymtwins.com/es/estandares-de-fuerza/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://gymtwins.com/it/standard-di-forza/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://gymtwins.com/nl/krachtnormen/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gymtwins.com/strength-standards/"/>
   </url>
   <url>
     <loc>https://gymtwins.com/ja/kintore-apuri-muryo-toraiaru/</loc>
@@ -12493,6 +12787,20 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gymtwins.com/exercises/forearms-exercises/"/>
   </url>
   <url>
+    <loc>https://gymtwins.com/ja/squat-kijun/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gymtwins.com/squat-standards/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://gymtwins.com/de/squat-standards/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://gymtwins.com/fr/standards-squat/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://gymtwins.com/ja/squat-kijun/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://gymtwins.com/ko/seukwaet-gijun/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://gymtwins.com/pt-br/padroes-de-agachamento/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://gymtwins.com/es/estandares-sentadilla/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://gymtwins.com/it/standard-squat/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://gymtwins.com/nl/squat-normen/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gymtwins.com/squat-standards/"/>
+  </url>
+  <url>
     <loc>https://gymtwins.com/ja/taishibouritsu-keisan/</loc>
     <lastmod>2026-11-30</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://gymtwins.com/body-fat-calculator/"/>
@@ -12633,6 +12941,20 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gymtwins.com/apple-watch-gym-app-sync/"/>
   </url>
   <url>
+    <loc>https://gymtwins.com/ko/bencheupeureseu-gijun/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gymtwins.com/bench-press-standards/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://gymtwins.com/de/bankdruecken-standards/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://gymtwins.com/fr/standards-developpe-couche/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://gymtwins.com/ja/benchpress-kijun/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://gymtwins.com/ko/bencheupeureseu-gijun/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://gymtwins.com/pt-br/padroes-de-supino/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://gymtwins.com/es/estandares-press-banca/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://gymtwins.com/it/standard-panca-piana/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://gymtwins.com/nl/bankdruknormen/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gymtwins.com/bench-press-standards/"/>
+  </url>
+  <url>
     <loc>https://gymtwins.com/ko/bmi-gyesangi/</loc>
     <lastmod>2026-11-30</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://gymtwins.com/bmi-calculator/"/>
@@ -12689,6 +13011,20 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gymtwins.com/protein-calculator/"/>
   </url>
   <url>
+    <loc>https://gymtwins.com/ko/deteuripeuteu-gijun/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gymtwins.com/deadlift-standards/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://gymtwins.com/de/kreuzheben-standards/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://gymtwins.com/fr/standards-deadlift/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://gymtwins.com/ja/deadlift-kijun/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://gymtwins.com/ko/deteuripeuteu-gijun/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://gymtwins.com/pt-br/padroes-de-terra/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://gymtwins.com/es/estandares-peso-muerto/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://gymtwins.com/it/standard-stacco/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://gymtwins.com/nl/deadlift-normen/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gymtwins.com/deadlift-standards/"/>
+  </url>
+  <url>
     <loc>https://gymtwins.com/ko/gaideu/</loc>
     <lastmod>2026-11-30</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://gymtwins.com/guides/"/>
@@ -12715,6 +13051,20 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://gymtwins.com/it/tracker-allenamento-senza-account/"/>
     <xhtml:link rel="alternate" hreflang="nl" href="https://gymtwins.com/nl/trainingstracker-zonder-account/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gymtwins.com/workout-tracker-no-account/"/>
+  </url>
+  <url>
+    <loc>https://gymtwins.com/ko/geunryeok-gijun/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gymtwins.com/strength-standards/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://gymtwins.com/de/kraftstandards/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://gymtwins.com/fr/standards-de-force/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://gymtwins.com/ja/kinryoku-kijun/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://gymtwins.com/ko/geunryeok-gijun/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://gymtwins.com/pt-br/padroes-de-forca/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://gymtwins.com/es/estandares-de-fuerza/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://gymtwins.com/it/standard-di-forza/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://gymtwins.com/nl/krachtnormen/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gymtwins.com/strength-standards/"/>
   </url>
   <url>
     <loc>https://gymtwins.com/ko/gudok-hu-undong-girok/</loc>
@@ -12869,6 +13219,20 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://gymtwins.com/it/contatti/"/>
     <xhtml:link rel="alternate" hreflang="nl" href="https://gymtwins.com/nl/contact/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gymtwins.com/contact.html"/>
+  </url>
+  <url>
+    <loc>https://gymtwins.com/ko/seukwaet-gijun/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gymtwins.com/squat-standards/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://gymtwins.com/de/squat-standards/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://gymtwins.com/fr/standards-squat/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://gymtwins.com/ja/squat-kijun/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://gymtwins.com/ko/seukwaet-gijun/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://gymtwins.com/pt-br/padroes-de-agachamento/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://gymtwins.com/es/estandares-sentadilla/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://gymtwins.com/it/standard-squat/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://gymtwins.com/nl/squat-normen/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gymtwins.com/squat-standards/"/>
   </url>
   <url>
     <loc>https://gymtwins.com/ko/undong-aep-kg-lb-danwi/</loc>
@@ -14803,6 +15167,20 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gymtwins.com/apple-watch-gym-app-sync/"/>
   </url>
   <url>
+    <loc>https://gymtwins.com/nl/bankdruknormen/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gymtwins.com/bench-press-standards/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://gymtwins.com/de/bankdruecken-standards/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://gymtwins.com/fr/standards-developpe-couche/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://gymtwins.com/ja/benchpress-kijun/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://gymtwins.com/ko/bencheupeureseu-gijun/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://gymtwins.com/pt-br/padroes-de-supino/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://gymtwins.com/es/estandares-press-banca/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://gymtwins.com/it/standard-panca-piana/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://gymtwins.com/nl/bankdruknormen/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gymtwins.com/bench-press-standards/"/>
+  </url>
+  <url>
     <loc>https://gymtwins.com/nl/bmi-berekenen/</loc>
     <lastmod>2026-11-30</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://gymtwins.com/bmi-calculator/"/>
@@ -14873,6 +15251,20 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gymtwins.com/contact.html"/>
   </url>
   <url>
+    <loc>https://gymtwins.com/nl/deadlift-normen/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gymtwins.com/deadlift-standards/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://gymtwins.com/de/kreuzheben-standards/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://gymtwins.com/fr/standards-deadlift/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://gymtwins.com/ja/deadlift-kijun/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://gymtwins.com/ko/deteuripeuteu-gijun/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://gymtwins.com/pt-br/padroes-de-terra/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://gymtwins.com/es/estandares-peso-muerto/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://gymtwins.com/it/standard-stacco/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://gymtwins.com/nl/deadlift-normen/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gymtwins.com/deadlift-standards/"/>
+  </url>
+  <url>
     <loc>https://gymtwins.com/nl/eiwitcalculator/</loc>
     <lastmod>2026-11-30</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://gymtwins.com/protein-calculator/"/>
@@ -14941,6 +15333,20 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://gymtwins.com/it/app-allenamento-kg-lb/"/>
     <xhtml:link rel="alternate" hreflang="nl" href="https://gymtwins.com/nl/kg-lbs-trainingsapp/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gymtwins.com/workout-app-kg-lbs/"/>
+  </url>
+  <url>
+    <loc>https://gymtwins.com/nl/krachtnormen/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gymtwins.com/strength-standards/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://gymtwins.com/de/kraftstandards/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://gymtwins.com/fr/standards-de-force/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://gymtwins.com/ja/kinryoku-kijun/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://gymtwins.com/ko/geunryeok-gijun/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://gymtwins.com/pt-br/padroes-de-forca/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://gymtwins.com/es/estandares-de-fuerza/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://gymtwins.com/it/standard-di-forza/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://gymtwins.com/nl/krachtnormen/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gymtwins.com/strength-standards/"/>
   </url>
   <url>
     <loc>https://gymtwins.com/nl/oefeningen/achterwaartse-lunge/</loc>
@@ -16677,6 +17083,20 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://gymtwins.com/it/app-palestra-principianti/"/>
     <xhtml:link rel="alternate" hreflang="nl" href="https://gymtwins.com/nl/sportapp-voor-beginners/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gymtwins.com/gym-app-for-beginners/"/>
+  </url>
+  <url>
+    <loc>https://gymtwins.com/nl/squat-normen/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gymtwins.com/squat-standards/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://gymtwins.com/de/squat-standards/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://gymtwins.com/fr/standards-squat/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://gymtwins.com/ja/squat-kijun/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://gymtwins.com/ko/seukwaet-gijun/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://gymtwins.com/pt-br/padroes-de-agachamento/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://gymtwins.com/es/estandares-sentadilla/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://gymtwins.com/it/standard-squat/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://gymtwins.com/nl/squat-normen/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gymtwins.com/squat-standards/"/>
   </url>
   <url>
     <loc>https://gymtwins.com/nl/training-gemist/</loc>
@@ -19049,6 +19469,62 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gymtwins.com/"/>
   </url>
   <url>
+    <loc>https://gymtwins.com/pt-br/padroes-de-agachamento/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gymtwins.com/squat-standards/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://gymtwins.com/de/squat-standards/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://gymtwins.com/fr/standards-squat/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://gymtwins.com/ja/squat-kijun/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://gymtwins.com/ko/seukwaet-gijun/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://gymtwins.com/pt-br/padroes-de-agachamento/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://gymtwins.com/es/estandares-sentadilla/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://gymtwins.com/it/standard-squat/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://gymtwins.com/nl/squat-normen/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gymtwins.com/squat-standards/"/>
+  </url>
+  <url>
+    <loc>https://gymtwins.com/pt-br/padroes-de-forca/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gymtwins.com/strength-standards/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://gymtwins.com/de/kraftstandards/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://gymtwins.com/fr/standards-de-force/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://gymtwins.com/ja/kinryoku-kijun/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://gymtwins.com/ko/geunryeok-gijun/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://gymtwins.com/pt-br/padroes-de-forca/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://gymtwins.com/es/estandares-de-fuerza/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://gymtwins.com/it/standard-di-forza/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://gymtwins.com/nl/krachtnormen/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gymtwins.com/strength-standards/"/>
+  </url>
+  <url>
+    <loc>https://gymtwins.com/pt-br/padroes-de-supino/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gymtwins.com/bench-press-standards/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://gymtwins.com/de/bankdruecken-standards/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://gymtwins.com/fr/standards-developpe-couche/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://gymtwins.com/ja/benchpress-kijun/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://gymtwins.com/ko/bencheupeureseu-gijun/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://gymtwins.com/pt-br/padroes-de-supino/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://gymtwins.com/es/estandares-press-banca/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://gymtwins.com/it/standard-panca-piana/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://gymtwins.com/nl/bankdruknormen/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gymtwins.com/bench-press-standards/"/>
+  </url>
+  <url>
+    <loc>https://gymtwins.com/pt-br/padroes-de-terra/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gymtwins.com/deadlift-standards/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://gymtwins.com/de/kreuzheben-standards/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://gymtwins.com/fr/standards-deadlift/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://gymtwins.com/ja/deadlift-kijun/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://gymtwins.com/ko/deteuripeuteu-gijun/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://gymtwins.com/pt-br/padroes-de-terra/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://gymtwins.com/es/estandares-peso-muerto/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://gymtwins.com/it/standard-stacco/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://gymtwins.com/nl/deadlift-normen/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gymtwins.com/deadlift-standards/"/>
+  </url>
+  <url>
     <loc>https://gymtwins.com/pt-br/perdi-um-dia-de-treino/</loc>
     <lastmod>2026-11-30</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://gymtwins.com/missed-workout-day/"/>
@@ -19271,6 +19747,34 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://gymtwins.com/it/serie-giorni-di-riposo/"/>
     <xhtml:link rel="alternate" hreflang="nl" href="https://gymtwins.com/nl/rustdagen-reeks/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://gymtwins.com/rest-day-streak/"/>
+  </url>
+  <url>
+    <loc>https://gymtwins.com/squat-standards/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gymtwins.com/squat-standards/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://gymtwins.com/de/squat-standards/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://gymtwins.com/fr/standards-squat/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://gymtwins.com/ja/squat-kijun/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://gymtwins.com/ko/seukwaet-gijun/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://gymtwins.com/pt-br/padroes-de-agachamento/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://gymtwins.com/es/estandares-sentadilla/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://gymtwins.com/it/standard-squat/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://gymtwins.com/nl/squat-normen/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gymtwins.com/squat-standards/"/>
+  </url>
+  <url>
+    <loc>https://gymtwins.com/strength-standards/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gymtwins.com/strength-standards/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://gymtwins.com/de/kraftstandards/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://gymtwins.com/fr/standards-de-force/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://gymtwins.com/ja/kinryoku-kijun/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://gymtwins.com/ko/geunryeok-gijun/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://gymtwins.com/pt-br/padroes-de-forca/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://gymtwins.com/es/estandares-de-fuerza/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://gymtwins.com/it/standard-di-forza/"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://gymtwins.com/nl/krachtnormen/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gymtwins.com/strength-standards/"/>
   </url>
   <url>
     <loc>https://gymtwins.com/structured-workout-program/</loc>
