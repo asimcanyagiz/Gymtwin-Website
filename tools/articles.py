@@ -208,6 +208,69 @@ ARTICLES = [
         ],
         "links": [("workout-log-backup/", "How to keep your workout log safe"), ("workout-log-app/", "A simple workout log for iPhone"), ("contact.html", "Support and FAQ")],
     },
+    {
+        "slug": "workout-app-kg-lbs",
+        "title": "Switch kg and lb Without Breaking Your Workout History",
+        "desc": "Why switching a workout app from kg to lb can scramble old sets, how to log in a gym that mixes kg and lb equipment, and how Gym Twins handles units.",
+        "kicker": "Units",
+        "h1": "How to switch between kg and lb without scrambling your workout history",
+        "twin": ("twin-lv3-flex", "A level 3 twin flexing"),
+        "answer": "A workout app should save every weight in one unit behind the scenes and convert it only when it shows it to you. Then switching from kg to lb changes how the numbers look, not what you lifted. Problems start when an app keeps the number you typed and relabels it when you flip a setting. Gym Twins saves weights in kilograms and shows kg or lb to match your iPhone, with a switch in Settings that changes only the display.",
+        "sections": [
+            ("What goes wrong when you switch units", "<ul><li><strong>Old sets get the wrong label.</strong> A face pull you did at 42.5 kg suddenly reads 42.5 lb, and your progress chart drops by more than half overnight.</li><li><strong>Suggested weights jump.</strong> The app's next target is worked out from numbers that now mean something else.</li><li><strong>Rounding piles up.</strong> Each switch back and forth converts and rounds again, so a 60 kg bench slowly turns into 59.9 or 60.3.</li></ul>"),
+            ("Why it happens", "<p>Some apps store the number you typed together with a unit label, per exercise or for the whole account. When you change the setting, they either relabel the old numbers without converting them, or convert them and save the rounded result over the original. Both change your history. An app that keeps one unit underneath and converts only on screen has nothing to rewrite.</p>"),
+            ("Training in a gym with kg and lb equipment", "<p>Many gyms mix both: dumbbells in pounds, a machine stack in kilograms, Olympic plates in either. A few habits keep your log honest:</p><ul><li><strong>Pick one unit for your log</strong> and convert the odd machine to it. 1 kg is about 2.2 lb, and 1 lb is about 0.45 kg.</li><li><strong>Watch the bar.</strong> A standard Olympic bar is 20 kg, which is 44 lb, not 45.</li><li><strong>Log what moved, not what was printed.</strong> If the stack says 50 and you know it's pounds, log about 22.5 kg.</li></ul>"),
+            ("How Gym Twins handles kg and lb", "<p>Gym Twins saves every weight in kilograms and every height in centimetres. What you see follows your iPhone: pounds and feet if your iPhone uses US measurements, kilograms and centimetres otherwise.</p><p>To choose for yourself, open Settings, then Units, and pick Auto, Metric or Imperial. The switch changes only how numbers are shown, so your past workouts stay exactly as you logged them. One unit applies to the whole app, so in a mixed gym, convert the odd machine before you log it.</p>"),
+        ],
+        "faq": [
+            ("Does switching from kg to lb change my past workouts in Gym Twins?", "No. Weights are saved in kilograms, and the Units setting only changes how they are shown."),
+            ("How do I switch Gym Twins to pounds?", "Open Settings, then Units, and choose Imperial. Auto follows your iPhone: pounds if it uses US measurements, kilograms otherwise."),
+            ("Can I use kg for one exercise and lb for another?", "No. One unit applies to the whole app. Convert a machine in the other unit before you log it: 1 lb is about 0.45 kg."),
+        ],
+        "links": [("workout-log-app/", "A simple workout log for iPhone"), ("workout-log-backup/", "How to keep your workout log safe"), ("contact.html", "Support and FAQ")],
+    },
+    {
+        "slug": "gym-rest-timer",
+        "title": "Rest Timer Between Sets That Runs on the Lock Screen",
+        "desc": "Why gym rest timers stop when the screen locks, how long to rest between sets, and how the Gym Twins rest timer runs on the Lock Screen and Dynamic Island.",
+        "kicker": "Rest timer",
+        "h1": "A rest timer between sets that keeps running when your phone locks",
+        "twin": ("twin-lv2-idle", "A level 2 twin catching its breath"),
+        "answer": "A rest timer lets you down when it lives only inside the app: lock the phone or switch to your music and you lose the count. A timer that saves its end time and shows it on the Lock Screen keeps counting whatever the app is doing. In Gym Twins the rest starts by itself when you finish a set, counts down on the Lock Screen and in the Dynamic Island, and a Set time! notification tells you when it's over.",
+        "sections": [
+            ("Why rest timers let you down", "<ul><li><strong>They stop when the screen locks</strong> or when you open another app, and you come back to a frozen number.</li><li><strong>They stay quiet.</strong> The rest ends while the phone is in your pocket and nothing tells you.</li><li><strong>They need extra taps</strong> to start after every set, so you stop using them.</li><li><strong>They forget.</strong> If the app closes in the middle of a rest, the countdown is gone.</li></ul>"),
+            ("How long to rest between sets", "<p>There is no single right number, but these are common starting points:</p><ul><li><strong>Heavy compound lifts</strong> such as squats, deadlifts and bench press: 2 to 5 minutes.</li><li><strong>Most muscle-building work</strong> in the 8 to 12 rep range: about 1 to 2 minutes.</li><li><strong>Light accessory and isolation work:</strong> 30 to 90 seconds.</li></ul><p>If your next set keeps falling well short of the last one, rest longer. Timing your rests at all matters more than the exact number, because it keeps one session comparable with the next.</p>"),
+            ("What to look for in a rest timer", "<ul><li>It starts on its own when you finish a set.</li><li>You can see it without unlocking the phone.</li><li>Adding time or skipping is one tap.</li><li>It tells you when the rest is over, with a sound or a buzz.</li><li>It survives the app closing.</li></ul>"),
+            ("How the Gym Twins rest timer works", "<p>When you mark a set done in a live workout, a 90-second rest starts by itself. Tap +30 s to add time or Skip to end it early.</p><p>The workout's Live Activity shows the countdown on the Lock Screen and in the Dynamic Island, with +30 s and Set done buttons, so you can mark the next set without opening the app. On Apple Watch, the same countdown runs on your wrist.</p><p>When the rest is over, a Set time! notification arrives with a sound, if you have allowed notifications for Gym Twins. The end time is saved, so if the app closes mid-workout, the countdown is still right when you come back.</p>"),
+        ],
+        "faq": [
+            ("Does the Gym Twins rest timer keep running when my phone is locked?", "Yes. The countdown shows on the Lock Screen and in the Dynamic Island, with +30 s and Set done buttons."),
+            ("Can I change how long I rest in Gym Twins?", "Every rest starts at 90 seconds. Tap +30 s to add time or Skip to end it early."),
+            ("Will Gym Twins tell me when my rest is over?", "Yes, with a Set time! notification, if you have allowed notifications for Gym Twins."),
+        ],
+        "links": [("apple-watch-gym-app-sync/", "Why gym apps on Apple Watch fall out of sync"), ("workout-log-app/", "A simple workout log for iPhone"), ("contact.html", "Support and FAQ")],
+    },
+    {
+        "slug": "workout-app-no-ads",
+        "title": "A Workout App With No Ads: What to Check Before You Pay",
+        "desc": "Why workout apps fill up with ads, upgrade pop-ups and extra tiers, what to check before you pay, and how Gym Twins keeps to one subscription and no ads.",
+        "kicker": "Ads and upsells",
+        "h1": "Why workout apps fill up with ads and upsells, and what to check before you pay",
+        "twin": ("twin-lv5-idle", "A level 5 twin standing tall"),
+        "answer": "Free workout apps pay for themselves with ads or with constant prompts to upgrade, and both tend to land between your sets. Paid apps can add tiers on top of the subscription you already have. Before you commit, check what the price includes and whether anything else is sold inside the app. Gym Twins has no ads and one subscription, and its gems can't be bought.",
+        "sections": [
+            ("Where ads and upsells come from", "<ul><li><strong>Ad-funded free tiers.</strong> Banners on the log screen, or a video before you can save a workout.</li><li><strong>Upgrade prompts.</strong> A pop-up every time you tap something that's locked, sometimes in the middle of a session.</li><li><strong>Tiers on tiers.</strong> A paid plan, then a higher plan with the feature you actually wanted.</li><li><strong>Coins for sale.</strong> An in-app currency that you can earn slowly or buy quickly.</li></ul>"),
+            ("Why it matters at the gym", "<p>A workout app is open while you train, with sweaty hands and a rest timer running. An ad or a sales screen at that moment costs you a set, or makes you close the app and log from memory later. It also changes what the app is built to do: keep you tapping, rather than get you in and out of the gym.</p>"),
+            ("What to check before you pay", "<ul><li><strong>The In-App Purchases list</strong> on the App Store page. It shows every item the app sells. A few plans of one subscription is simple; a long list of tiers and coin packs is not.</li><li><strong>What the subscription includes.</strong> Read the subscription screen for anything that still says “upgrade”.</li><li><strong>What happens when you stop paying.</strong> Does your log stay, or does it go behind a lock?</li><li><strong>Whether the app is free at all.</strong> A free download can still need a subscription after the first screen.</li></ul>"),
+            ("How Gym Twins does it", "<p>Gym Twins has no ads. It sells one thing: the Gym Twins Pro subscription, in plans that differ only in how often you pay. The weekly plan comes with a 3-day free trial.</p><p>Gems, which you spend in the Shop on a streak freeze, a level shield or an XP boost, are earned from workouts, daily quests and milestones. They can't be bought.</p><p>To be clear about the trade-off: Gym Twins is not a free app. You need a free trial or a subscription to use it. When a subscription ends, your progress pauses: days without a subscription don't count as missed, and your twin waits for you.</p>"),
+        ],
+        "faq": [
+            ("Does Gym Twins have ads?", "No. Gym Twins shows no ads. The only thing it sells is the Gym Twins Pro subscription."),
+            ("Can I buy gems in Gym Twins?", "No. Gems are earned from workouts, daily quests and milestones, and can't be bought."),
+            ("Is Gym Twins free?", "No. Gym Twins is a subscription app. The weekly plan comes with a 3-day free trial."),
+        ],
+        "links": [("workout-app-free-trial/", "How to try a workout app without a surprise charge"), ("workout-progress-after-subscription/", "What happens to your progress when a subscription ends"), ("contact.html", "Support and FAQ")],
+    },
 ]
 
 
@@ -248,8 +311,8 @@ def page(a):
 
 HUB_GROUPS = [
     ("Training habits", ["workout-streak-tracker", "rest-day-streak", "gym-consistency", "missed-workout-day", "gym-app-for-beginners"]),
-    ("Programs and logging", ["structured-workout-program", "workout-plan-for-your-gym-equipment", "workout-log-app", "workout-log-backup", "apple-watch-gym-app-sync"]),
-    ("Choosing a gym app", ["workout-app-free-trial", "workout-progress-after-subscription", "workout-tracker-no-account"]),
+    ("Programs and logging", ["structured-workout-program", "workout-plan-for-your-gym-equipment", "workout-log-app", "workout-log-backup", "apple-watch-gym-app-sync", "gym-rest-timer", "workout-app-kg-lbs"]),
+    ("Choosing a gym app", ["workout-app-free-trial", "workout-progress-after-subscription", "workout-tracker-no-account", "workout-app-no-ads"]),
 ]
 
 
