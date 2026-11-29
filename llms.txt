@@ -6,6 +6,9 @@
 - [Body fat calculator](https://gymtwins.com/body-fat-calculator/): Free body fat calculator with two methods: the US Navy tape measure method and a height-and-weight estimate. Also shows your BMI and what the numbers mean.
 - [Calorie and macro calculator](https://gymtwins.com/calorie-calculator/): Work out your daily calories and your protein, carbs and fat from your training days and goal, with the Mifflin-St Jeor formula the Gym Twins app also uses.
 - [One-rep max calculator](https://gymtwins.com/one-rep-max-calculator/): Estimate your one-rep max from a set of 1 to 12 reps with the Epley and Brzycki formulas, and get training weights from 55% to 100%.
+- [BMI calculator](https://gymtwins.com/bmi-calculator/): Work out your BMI in kg and cm or lb and inches, see the WHO category and the healthy weight range for your height, plus what BMI misses if you lift.
+- [Protein calculator](https://gymtwins.com/protein-calculator/): Daily protein for your body weight and goal, from 1.6 to 2.0 g per kg, split across your meals. The same rule the Gym Twins app uses for its protein goal.
+- [Plate calculator](https://gymtwins.com/plate-calculator/): Enter the weight you want and your bar, and see which plates go on each side, in kg or lb. Works with standard gym plates from 1.25 kg or 2.5 lb.
 
 ## Exercises and plans
 - [Exercise library](https://gymtwins.com/exercises/): step-by-step form guides, muscles worked and equipment

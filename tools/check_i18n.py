@@ -91,6 +91,10 @@ def check(lang, en):
             errors.append(f"{lang}: {k!r} HTML tags differ from the English")
         if hrefs(t) != hrefs(v):
             errors.append(f"{lang}: {k!r} links {hrefs(t)} != English {hrefs(v)}")
+        if re.match(r"(page|hub)\.[^.]+\.title$", k) and len(t) > 65:
+            errors.append(f"{lang}: {k!r} is {len(t)} characters; a page title may have 65")
+        if re.match(r"(page|hub)\.[^.]+\.desc$", k) and len(t) > 165:
+            errors.append(f"{lang}: {k!r} is {len(t)} characters; a meta description may have 165")
         if lang not in ("ja", "ko") and len(v) > 40 and t == v:
             warnings.append(f"{lang}: {k!r} is the same as the English")
         if source and k in source and source[k] != digest(v):

@@ -1,0 +1,5 @@
+{
+  "bmi-calculator/": "bmi-berekenen/",
+  "protein-calculator/": "eiwitcalculator/",
+  "plate-calculator/": "schijvencalculator/"
+}

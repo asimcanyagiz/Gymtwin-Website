@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#FFFFFF">
+    <title>단백질 계산기: 하루 단백질 섭취량 계산</title>
+    <meta name="description" content="몸무게와 목표에 맞는 하루 단백질을 1kg당 1.6~2.0 g 기준으로 계산하고, 식사별로 나눠 드려요. Gym Twins 앱의 단백질 목표와 같은 방식이에요.">
+    <link rel="canonical" href="https://gymtwins.com/ko/danbaekjil-gyesangi/">
+    <link rel="alternate" hreflang="en" href="https://gymtwins.com/protein-calculator/">
+    <link rel="alternate" hreflang="de" href="https://gymtwins.com/de/eiweiss-rechner/">
+    <link rel="alternate" hreflang="fr" href="https://gymtwins.com/fr/calculateur-proteines/">
+    <link rel="alternate" hreflang="ja" href="https://gymtwins.com/ja/tanpakushitsu-keisan/">
+    <link rel="alternate" hreflang="ko" href="https://gymtwins.com/ko/danbaekjil-gyesangi/">
+    <link rel="alternate" hreflang="pt-BR" href="https://gymtwins.com/pt-br/calculadora-de-proteina/">
+    <link rel="alternate" hreflang="es" href="https://gymtwins.com/es/calculadora-proteinas/">
+    <link rel="alternate" hreflang="it" href="https://gymtwins.com/it/calcolo-proteine/">
+    <link rel="alternate" hreflang="nl" href="https://gymtwins.com/nl/eiwitcalculator/">
+    <link rel="alternate" hreflang="x-default" href="https://gymtwins.com/protein-calculator/">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Gym Twins">
+    <meta property="og:url" content="https://gymtwins.com/ko/danbaekjil-gyesangi/">
+    <meta property="og:title" content="단백질 계산기: 하루 단백질 섭취량 계산">
+    <meta property="og:description" content="몸무게와 목표에 맞는 하루 단백질을 1kg당 1.6~2.0 g 기준으로 계산하고, 식사별로 나눠 드려요. Gym Twins 앱의 단백질 목표와 같은 방식이에요.">
+    <meta property="og:image" content="https://gymtwins.com/Assets/og/protein-calculator.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:locale" content="ko_KR">
+    <meta property="og:locale:alternate" content="en_US">
+    <meta property="og:locale:alternate" content="de_DE">
+    <meta property="og:locale:alternate" content="fr_FR">
+    <meta property="og:locale:alternate" content="ja_JP">
+    <meta property="og:locale:alternate" content="pt_BR">
+    <meta property="og:locale:alternate" content="es_ES">
+    <meta property="og:locale:alternate" content="it_IT">
+    <meta property="og:locale:alternate" content="nl_NL">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="icon" type="image/png" href="/Assets/favicon.png">
+    <link rel="apple-touch-icon" href="/Assets/apple-touch-icon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/css/style.css">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "단백질 계산기", "url": "https://gymtwins.com/ko/danbaekjil-gyesangi/", "description": "몸무게와 목표에 맞는 하루 단백질을 1kg당 1.6~2.0 g 기준으로 계산하고, 식사별로 나눠 드려요. Gym Twins 앱의 단백질 목표와 같은 방식이에요.", "applicationCategory": "HealthApplication", "operatingSystem": "Any", "browserRequirements": "Requires JavaScript", "inLanguage": "ko", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "근육을 키우려면 단백질이 얼마나 필요한가요?", "acceptedAnswer": {"@type": "Answer", "text": "하루에 몸무게 1kg당 약 1.8 g이고, Gym Twins도 이 규칙을 써요. 몸무게가 80kg이면 하루 약 144 g이에요."}}, {"@type": "Question", "name": "단백질을 너무 많이 먹을 수도 있나요?", "acceptedAnswer": {"@type": "Answer", "text": "건강한 성인에게 이 정도 섭취량은 흔해요. 신장 질환이나 다른 질환이 있다면 먼저 의사와 상담하세요."}}, {"@type": "Question", "name": "현재 몸무게와 목표 몸무게 중 무엇을 기준으로 하나요?", "acceptedAnswer": {"@type": "Answer", "text": "이 계산기는 Gym Twins 앱처럼 현재 몸무게를 기준으로 해요."}}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "홈", "item": "https://gymtwins.com/ko/"}, {"@type": "ListItem", "position": 2, "name": "계산기", "item": "https://gymtwins.com/ko/gyesangi/"}, {"@type": "ListItem", "position": 3, "name": "단백질 계산기"}]}</script>
+</head>
+<body>
+    <a href="#main" class="skip-link">본문으로 건너뛰기</a>
+    <nav class="navbar" aria-label="메인">
+        <div class="container navbar-container">
+            <a href="/ko/" class="navbar-brand" aria-label="Gym Twins 홈">
+                <img src="/Assets/icon.png" alt="" class="navbar-logo" width="38" height="38">
+                <span class="navbar-name">Gym Twins</span>
+            </a>
+            <div class="navbar-menu" id="navbarMenu">
+                <a href="/ko/#features" class="navbar-link">기능</a>
+                <a href="/ko/undong-gaideu/" class="navbar-link">운동 가이드</a>
+                <a href="/ko/undong-rutin/" class="navbar-link">운동 루틴</a>
+                <a href="/ko/munui/" class="navbar-link">지원</a>
+                <a href="/ko/#get" class="navbar-cta">출시 예정</a>
+            </div>
+            <button class="navbar-toggle" id="navbarToggle" aria-label="메뉴 열기" aria-expanded="false" aria-controls="navbarMenu">
+                <span class="navbar-toggle-icon"></span>
+            </button>
+        </div>
+    </nav>
+
+    <main id="main">
+    <article class="ex">
+      <div class="container ex-wrap">
+        <nav class="crumbs" aria-label="이동 경로"><a href="/ko/">홈</a> / <a href="/ko/gyesangi/">계산기</a></nav>
+        <header class="ex-head">
+          <div class="ex-art card guide-twin"><div class="sprite" role="img" aria-label="근육을 자랑하는 레벨 3 트윈" style="background-image: url('/Assets/sprites/twin-lv3-flex.png'); --frames: 5;"></div></div>
+          <div>
+            <span class="section-kicker">계산기</span>
+            <h1>단백질 계산기</h1>
+            <p class="ex-answer">운동하는 사람 대부분은 하루에 몸무게 1kg당 단백질 1.6~2.0 g이면 충분해요. 이 계산기는 Gym Twins 앱의 규칙을 따라요. 체지방 줄이기는 1kg당 2.0 g, 근육 키우기와 더 강해지기는 1.8 g, 체력 유지는 1.6 g이고, 합계를 식사 횟수에 맞춰 나눠 줘요.</p>
+          </div>
+        </header>
+        <section class="calc card" aria-label="단백질 계산기">
+        <form class="calc-form" data-calc="protein" novalidate><fieldset class="calc-seg"><legend>단위</legend><label><input type="radio" name="units" value="metric" checked><span>미터법(kg, cm)</span></label><label><input type="radio" name="units" value="imperial"><span>야드파운드법(lb, in)</span></label></fieldset><div class="calc-grid"><div class="calc-field"><label for="weight">몸무게</label><div class="calc-input"><input id="weight" name="weight" type="text" inputmode="decimal" autocomplete="off"><span class="calc-unit" data-metric="kg" data-imperial="lb">kg</span></div></div><div class="calc-field"><label for="goal">목표</label><select id="goal" name="goal"><option value="buildMuscle">근육 키우기</option><option value="loseFat">체지방 줄이기</option><option value="getStronger">더 강해지기</option><option value="stayFit" selected>체력 유지</option></select></div><div class="calc-field"><label for="meals">하루 식사 횟수</label><select id="meals" name="meals"><option value="3">3</option><option value="4" selected>4</option><option value="5">5</option></select></div></div></form>
+          <div class="calc-out" aria-live="polite"><p class="calc-hint">항목을 채우면 결과가 나와요.</p></div>
+          <noscript><p class="calc-hint">이 계산기는 JavaScript가 필요해요.</p></noscript>
+          <p class="calc-note">성인을 위한 추정치예요. 의학적 조언이 아니에요.</p>
+        </section>
+        <aside class="calc-bridge card"><div><h2>Gym Twins에서 단백질 기록하기</h2><p>Gym Twins의 식단 탭은 이 규칙으로 하루 단백질 목표를 정하고, 칼로리 목표, 탄수화물, 지방과 함께 보여 줘요.</p></div><a class="store-badge" data-store-badge data-ct="calc-protein"><img src="/Assets/icon.png" alt="" class="store-badge__icon" width="40" height="40"><span class="store-badge__text"><small>출시 예정</small><strong>App Store에서</strong></span></a></aside>
+        <section class="ex-block card"><h2>목표별 단백질</h2><table class="calc-table"><caption>하루 단백질(g)</caption><thead><tr><th scope="col">목표</th><th scope="col">몸무게 1kg당</th><th scope="col">1lb당</th></tr></thead><tbody><tr><td>체지방 줄이기</td><td>2.0 g</td><td>0.91 g</td></tr><tr><td>근육 키우기</td><td>1.8 g</td><td>0.82 g</td></tr><tr><td>더 강해지기</td><td>1.8 g</td><td>0.82 g</td></tr><tr><td>체력 유지</td><td>1.6 g</td><td>0.73 g</td></tr></tbody></table><p>체지방을 줄이는 식단에서는 단백질을 가장 많이 먹어요. 적게 먹는 동안에도 단백질이 근육을 지켜 주기 때문이에요.</p></section><section class="ex-block card"><h2>하루에 나눠서 먹기</h2><p>단백질을 세 끼에서 다섯 끼로 나누면 한두 번에 몰아 먹는 것보다 목표량을 채우기 쉬워요. 대부분은 한 끼에 약 25~50 g이 돼요.</p></section><section class="ex-block card"><h2>주의할 점</h2><p>이 양은 운동하는 건강한 성인에게 흔한 수준이에요. 신장 질환이나 다른 질환이 있거나 임신 중이라면 먼저 의사나 영양사와 상담하세요. 이 값은 추정치이며 의학적 조언이 아니에요.</p></section><section class="ex-block card"><h2>Gym Twins에서의 단백질</h2><p>Gym Twins의 식단 탭은 이 규칙으로 하루 단백질 목표를 정하고, 칼로리 목표, 탄수화물, 지방과 함께 보여 줘요. 식단 기능은 만 18세 이상에게만 제공돼요.</p></section>
+        <aside class="ex-cta card"><div><h2>Gym Twins에서 시작해 보세요</h2><p>운동 날짜를 계획하고, 연속 기록을 이어 가고, 픽셀 트윈이 초급부터 비스트 모드까지 자라는 모습을 지켜보세요.</p></div><a class="store-badge" data-store-badge data-ct="calc-protein"><img src="/Assets/icon.png" alt="" class="store-badge__icon" width="40" height="40"><span class="store-badge__text"><small>출시 예정</small><strong>App Store에서</strong></span></a></aside>
+        <section class="faq guide-faq"><h2>자주 묻는 질문</h2><details class="card"><summary>근육을 키우려면 단백질이 얼마나 필요한가요?</summary><div class="faq-answer"><p>하루에 몸무게 1kg당 약 1.8 g이고, Gym Twins도 이 규칙을 써요. 몸무게가 80kg이면 하루 약 144 g이에요.</p></div></details><details class="card"><summary>단백질을 너무 많이 먹을 수도 있나요?</summary><div class="faq-answer"><p>건강한 성인에게 이 정도 섭취량은 흔해요. 신장 질환이나 다른 질환이 있다면 먼저 의사와 상담하세요.</p></div></details><details class="card"><summary>현재 몸무게와 목표 몸무게 중 무엇을 기준으로 하나요?</summary><div class="faq-answer"><p>이 계산기는 Gym Twins 앱처럼 현재 몸무게를 기준으로 해요.</p></div></details></section>
+        <section class="ex-related"><h2>다음 글</h2><ul class="guide-links"><li><a href="/ko/kalori-gyesangi/">칼로리와 영양소 계산기</a></li><li><a href="/ko/chejibang-gyesangi/">체지방 계산기</a></li><li><a href="/ko/munui/">지원 및 자주 묻는 질문</a></li></ul></section>
+      </div>
+    </article>
+    <script type="module" src="/js/calculators.mjs"></script>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <img src="/Assets/icon.png" alt="" class="footer-logo" width="44" height="44">
+                    <div>
+                        <span class="footer-name">Gym Twins</span>
+                        <span class="footer-tag">iPhone용 헬스 연속 기록 앱</span>
+                    </div>
+                </div>
+                <nav class="footer-links" aria-label="푸터">
+                    <a href="/ko/undong-gaideu/">운동 가이드</a>
+                    <a href="/ko/undong-rutin/">운동 루틴</a>
+                    <a href="/ko/undong-yeonsok-girok/">운동 연속 기록 앱</a>
+                    <a href="/ko/gaideu/">가이드</a>
+                    <a href="/ko/gyesangi/">계산기</a>
+                    <a href="/ko/munui/">지원</a>
+                    <a href="/privacy.html">개인정보 처리방침(영어)</a>
+                    <a href="/consumer-health-data.html">소비자 건강 데이터 개인정보 처리방침(영어)</a>
+                    <a href="/terms.html">이용약관(영어)</a>
+                </nav>
+            </div>
+            <nav class="lang-switch" aria-label="언어"><a href="/protein-calculator/" hreflang="en" lang="en">English</a><a href="/de/eiweiss-rechner/" hreflang="de" lang="de">Deutsch</a><a href="/fr/calculateur-proteines/" hreflang="fr" lang="fr">Français</a><a href="/ja/tanpakushitsu-keisan/" hreflang="ja" lang="ja">日本語</a><a href="/ko/danbaekjil-gyesangi/" hreflang="ko" lang="ko" aria-current="page">한국어</a><a href="/pt-br/calculadora-de-proteina/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a><a href="/es/calculadora-proteinas/" hreflang="es" lang="es">Español</a><a href="/it/calcolo-proteine/" hreflang="it" lang="it">Italiano</a><a href="/nl/eiwitcalculator/" hreflang="nl" lang="nl">Nederlands</a></nav>
+            <p class="footer-copyright">&copy; 2026 Asım Can Yağız. 모든 권리 보유.</p>
+        </div>
+    </footer>
+
+    <script id="gt-i18n" type="application/json">{"calc.bmiLabel": "BMI", "calc.healthyRange": "키에 맞는 건강 체중: {low}~{high} {unit}", "calc.proteinPerDay": "단백질 (하루)", "calc.perMeal": "{meals}끼 기준 한 끼에 약 {g} g", "calc.perKg": "몸무게 1kg당 {rate} g", "calc.perSide": "양쪽에 각각", "calc.justBar": "바만 사용", "calc.loaded": "바에 실린 무게: {total} {unit}", "calc.closest": "표준 원판으로 가장 가까운 무게: {total} {unit} (목표보다 {diff} {unit} 가벼워요).", "calc.lighterThanBar": "바보다 무거운 무게를 입력해 주세요.", "badge.download": "다운로드", "badge.qrAlt": "QR 코드: iPhone 카메라로 스캔해서 App Store에서 Gym Twins를 받아 보세요", "badge.aria": "App Store에서 Gym Twins 다운로드", "badge.alt": "App Store에서 다운로드", "calc.tapeNeedsSex": "줄자 방식은 남성용과 여성용 공식이 달라요. 하나를 고르거나 키와 몸무게 방식을 사용해 보세요.", "calc.adultsEstimate": "이 추정치는 만 18세 이상 성인용이에요.", "calc.adultsCalculator": "이 계산기는 만 18세 이상 성인용이에요.", "calc.bodyFat": "체지방률", "calc.about": "약 {n}%", "calc.percent": "{n}%", "calc.bmiLine": "BMI {bmi}: {category}", "calc.perDay": "하루", "calc.kcal": "{n} kcal", "calc.protein": "단백질", "calc.carbs": "탄수화물", "calc.fat": "지방", "calc.grams": "{n} g", "calc.maintenance": "유지 칼로리(TDEE): {n} kcal", "calc.bmr": "기초대사량(BMR): {n} kcal", "calc.floor": "하루 최소 {n}칼로리로 맞췄어요.", "calc.lowBmi": "BMI가 18.5 미만이라 감량 대신 유지 칼로리로 계산했어요.", "calc.repsRange": "1~12회를 입력해 주세요. 12회가 넘으면 공식이 부정확해져요.", "calc.oneRm": "예상 1RM(1회 최대 중량)", "calc.brzycki": "브지키: {value}", "calc.weightUnit": "{n} {unit}", "calc.tableCaption": "훈련 중량", "calc.tablePct": "1RM 대비 %", "calc.tableWeight": "무게", "calc.tableReps": "가능한 횟수(약)", "cat.Underweight": "저체중", "cat.Healthy weight": "정상 체중", "cat.Overweight": "과체중", "cat.Obesity": "비만", "cat.Essential fat": "필수 지방", "cat.Athletes": "운동선수", "cat.Fitness": "피트니스", "cat.Average": "평균", "cat.Obese": "비만"}</script>
+<script src="/js/main.js"></script>
+</body>
+</html>

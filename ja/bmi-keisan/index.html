@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#FFFFFF">
+    <title>BMI計算：体格指数と適正体重の範囲</title>
+    <meta name="description" content="kg・cmまたはlb・インチでBMIを計算。WHOの区分と身長に合った適正体重がわかり、筋トレする人が注意したい点も解説します。">
+    <link rel="canonical" href="https://gymtwins.com/ja/bmi-keisan/">
+    <link rel="alternate" hreflang="en" href="https://gymtwins.com/bmi-calculator/">
+    <link rel="alternate" hreflang="de" href="https://gymtwins.com/de/bmi-rechner/">
+    <link rel="alternate" hreflang="fr" href="https://gymtwins.com/fr/calculateur-imc/">
+    <link rel="alternate" hreflang="ja" href="https://gymtwins.com/ja/bmi-keisan/">
+    <link rel="alternate" hreflang="ko" href="https://gymtwins.com/ko/bmi-gyesangi/">
+    <link rel="alternate" hreflang="pt-BR" href="https://gymtwins.com/pt-br/calculadora-de-imc/">
+    <link rel="alternate" hreflang="es" href="https://gymtwins.com/es/calculadora-imc/">
+    <link rel="alternate" hreflang="it" href="https://gymtwins.com/it/calcolo-bmi/">
+    <link rel="alternate" hreflang="nl" href="https://gymtwins.com/nl/bmi-berekenen/">
+    <link rel="alternate" hreflang="x-default" href="https://gymtwins.com/bmi-calculator/">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Gym Twins">
+    <meta property="og:url" content="https://gymtwins.com/ja/bmi-keisan/">
+    <meta property="og:title" content="BMI計算：体格指数と適正体重の範囲">
+    <meta property="og:description" content="kg・cmまたはlb・インチでBMIを計算。WHOの区分と身長に合った適正体重がわかり、筋トレする人が注意したい点も解説します。">
+    <meta property="og:image" content="https://gymtwins.com/Assets/og/bmi-calculator.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:locale" content="ja_JP">
+    <meta property="og:locale:alternate" content="en_US">
+    <meta property="og:locale:alternate" content="de_DE">
+    <meta property="og:locale:alternate" content="fr_FR">
+    <meta property="og:locale:alternate" content="ko_KR">
+    <meta property="og:locale:alternate" content="pt_BR">
+    <meta property="og:locale:alternate" content="es_ES">
+    <meta property="og:locale:alternate" content="it_IT">
+    <meta property="og:locale:alternate" content="nl_NL">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="icon" type="image/png" href="/Assets/favicon.png">
+    <link rel="apple-touch-icon" href="/Assets/apple-touch-icon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/css/style.css">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "BMI計算機", "url": "https://gymtwins.com/ja/bmi-keisan/", "description": "kg・cmまたはlb・インチでBMIを計算。WHOの区分と身長に合った適正体重がわかり、筋トレする人が注意したい点も解説します。", "applicationCategory": "HealthApplication", "operatingSystem": "Any", "browserRequirements": "Requires JavaScript", "inLanguage": "ja", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "適正なBMIはいくつですか？", "acceptedAnswer": {"@type": "Answer", "text": "成人の場合、世界保健機関（WHO）は18.5〜24.9を適正なBMIとしています。"}}, {"@type": "Question", "name": "筋トレをしている人にもBMIは正確ですか？", "acceptedAnswer": {"@type": "Answer", "text": "あまり正確ではありません。筋肉は重いため、体脂肪が少ない人でもBMIは過体重と表示されることがあります。メジャーで測る体脂肪率の推定のほうが、よい目安になります。"}}, {"@type": "Question", "name": "子どももこのBMI計算機を使えますか？", "acceptedAnswer": {"@type": "Answer", "text": "いいえ。子どもや10代には、年齢と性別に合ったBMIの成長曲線が必要です。この計算機は成人向けです。"}}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://gymtwins.com/ja/"}, {"@type": "ListItem", "position": 2, "name": "計算機", "item": "https://gymtwins.com/ja/keisanki/"}, {"@type": "ListItem", "position": 3, "name": "BMI計算機"}]}</script>
+</head>
+<body>
+    <a href="#main" class="skip-link">本文へスキップ</a>
+    <nav class="navbar" aria-label="メイン">
+        <div class="container navbar-container">
+            <a href="/ja/" class="navbar-brand" aria-label="Gym Twins ホーム">
+                <img src="/Assets/icon.png" alt="" class="navbar-logo" width="38" height="38">
+                <span class="navbar-name">Gym Twins</span>
+            </a>
+            <div class="navbar-menu" id="navbarMenu">
+                <a href="/ja/#features" class="navbar-link">機能</a>
+                <a href="/ja/shumoku/" class="navbar-link">種目</a>
+                <a href="/ja/puroguramu/" class="navbar-link">プログラム</a>
+                <a href="/ja/toiawase/" class="navbar-link">サポート</a>
+                <a href="/ja/#get" class="navbar-cta">近日公開</a>
+            </div>
+            <button class="navbar-toggle" id="navbarToggle" aria-label="メニューを開く" aria-expanded="false" aria-controls="navbarMenu">
+                <span class="navbar-toggle-icon"></span>
+            </button>
+        </div>
+    </nav>
+
+    <main id="main">
+    <article class="ex">
+      <div class="container ex-wrap">
+        <nav class="crumbs" aria-label="パンくずリスト"><a href="/ja/">ホーム</a> / <a href="/ja/keisanki/">計算機</a></nav>
+        <header class="ex-head">
+          <div class="ex-art card guide-twin"><div class="sprite" role="img" aria-label="準備万端のレベル1のツイン" style="background-image: url('/Assets/sprites/twin-lv1-idle.png'); --frames: 6;"></div></div>
+          <div>
+            <span class="section-kicker">計算機</span>
+            <h1>BMI計算機</h1>
+            <p class="ex-answer">BMIは、体重（kg）を身長（m）の2乗で割った値です。世界保健機関（WHO）は、成人の18.5〜24.9を適正体重としています。この計算機は、BMIとその区分、そして身長に対してBMIが適正になる体重の範囲を表示します。BMIは筋肉と脂肪を区別できないため、筋トレをしている人は体脂肪率もあわせて確認してください。</p>
+          </div>
+        </header>
+        <section class="calc card" aria-label="BMI計算機">
+        <form class="calc-form" data-calc="bmi" novalidate><fieldset class="calc-seg"><legend>単位</legend><label><input type="radio" name="units" value="metric" checked><span>メートル法（kg、cm）</span></label><label><input type="radio" name="units" value="imperial"><span>米国式（lb、in）</span></label></fieldset><div class="calc-grid"><div class="calc-field"><label for="heightCm">身長</label><div class="calc-input" data-show="metric"><input id="heightCm" name="heightCm" type="text" inputmode="decimal" autocomplete="off"><span class="calc-unit">cm</span></div><div class="calc-input calc-input--pair" data-show="imperial" hidden><input id="heightFt" name="heightFt" type="text" inputmode="numeric" autocomplete="off" aria-label="身長（フィート）"><span class="calc-unit">ft</span><input name="heightIn" type="text" inputmode="decimal" autocomplete="off" aria-label="身長（インチ）"><span class="calc-unit">in</span></div></div><div class="calc-field"><label for="weight">体重</label><div class="calc-input"><input id="weight" name="weight" type="text" inputmode="decimal" autocomplete="off"><span class="calc-unit" data-metric="kg" data-imperial="lb">kg</span></div></div></div></form>
+          <div class="calc-out" aria-live="polite"><p class="calc-hint">項目を入力すると結果が表示されます。</p></div>
+          <noscript><p class="calc-hint">この計算機にはJavaScriptが必要です。</p></noscript>
+          <p class="calc-note">成人向けの推定値です。医学的なアドバイスではありません。</p>
+        </section>
+        <aside class="calc-bridge card"><div><h2>Gym Twinsで自分の体を知る</h2><p>Gym Twinsの初期設定で「自動で計算」を選ぶと、身長・体重・年齢から体脂肪率を推定します。出発点は同じBMIです。</p></div><a class="store-badge" data-store-badge data-ct="calc-bmi"><img src="/Assets/icon.png" alt="" class="store-badge__icon" width="40" height="40"><span class="store-badge__text"><small>近日公開</small><strong>App Storeで</strong></span></a></aside>
+        <section class="ex-block card"><h2>成人のBMI区分</h2><table class="calc-table"><caption>世界保健機関（WHO）</caption><thead><tr><th scope="col">BMI</th><th scope="col">区分</th></tr></thead><tbody><tr><td>18.5未満</td><td>低体重</td></tr><tr><td>18.5〜24.9</td><td>適正体重</td></tr><tr><td>25〜29.9</td><td>過体重</td></tr><tr><td>30以上</td><td>肥満</td></tr></tbody></table></section><section class="ex-block card"><h2>BMIでわからないこと</h2><ul><li><strong>筋肉。</strong>BMIは体重しか見ないため、筋肉量の多いリフターは、体脂肪率が低くても過体重と表示されることがあります。</li><li><strong>脂肪のつき方。</strong>BMIが同じでも、脂肪のつき方は人によって大きく違います。</li><li><strong>年齢やライフステージ。</strong>この区分は成人向けです。子どもや10代には年齢・性別ごとの成長曲線が必要で、妊娠中はBMIを当てはめられません。</li></ul></section><section class="ex-block card"><h2>BMIと体脂肪率、どちらを見る？</h2><p>BMIは、手早い確認や推移を追うのに向いています。ウエイトトレーニングをしているなら、メジャーで測る<a href="/ja/taishibouritsu-keisan/">体脂肪率の推定</a>のほうが、BMIよりも成果をよく表します。</p></section><section class="ex-block card"><h2>Gym TwinsでのBMI</h2><p>Gym Twinsの初期設定で「自動で計算」を選ぶと、身長・体重・年齢から体脂肪率を推定します。この推定も、同じBMIが出発点です。対象は18歳以上です。</p></section>
+        <aside class="ex-cta card"><div><h2>Gym Twinsで試す</h2><p>ジムの日を計画して、連続記録を守り、ピクセルツインを初級からビーストモードまで育てよう。</p></div><a class="store-badge" data-store-badge data-ct="calc-bmi"><img src="/Assets/icon.png" alt="" class="store-badge__icon" width="40" height="40"><span class="store-badge__text"><small>近日公開</small><strong>App Storeで</strong></span></a></aside>
+        <section class="faq guide-faq"><h2>よくある質問</h2><details class="card"><summary>適正なBMIはいくつですか？</summary><div class="faq-answer"><p>成人の場合、世界保健機関（WHO）は18.5〜24.9を適正なBMIとしています。</p></div></details><details class="card"><summary>筋トレをしている人にもBMIは正確ですか？</summary><div class="faq-answer"><p>あまり正確ではありません。筋肉は重いため、体脂肪が少ない人でもBMIは過体重と表示されることがあります。メジャーで測る体脂肪率の推定のほうが、よい目安になります。</p></div></details><details class="card"><summary>子どももこのBMI計算機を使えますか？</summary><div class="faq-answer"><p>いいえ。子どもや10代には、年齢と性別に合ったBMIの成長曲線が必要です。この計算機は成人向けです。</p></div></details></section>
+        <section class="ex-related"><h2>次に読む</h2><ul class="guide-links"><li><a href="/ja/taishibouritsu-keisan/">体脂肪率計算機</a></li><li><a href="/ja/karori-keisan/">カロリーとマクロ栄養素の計算機</a></li><li><a href="/ja/toiawase/">サポートとよくある質問</a></li></ul></section>
+      </div>
+    </article>
+    <script type="module" src="/js/calculators.mjs"></script>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <img src="/Assets/icon.png" alt="" class="footer-logo" width="44" height="44">
+                    <div>
+                        <span class="footer-name">Gym Twins</span>
+                        <span class="footer-tag">iPhone向けジム連続記録トラッカー</span>
+                    </div>
+                </div>
+                <nav class="footer-links" aria-label="フッター">
+                    <a href="/ja/shumoku/">種目</a>
+                    <a href="/ja/puroguramu/">プログラム</a>
+                    <a href="/ja/waakuauto-renzoku-kiroku/">ワークアウト連続記録トラッカー</a>
+                    <a href="/ja/gaido/">ガイド</a>
+                    <a href="/ja/keisanki/">計算機</a>
+                    <a href="/ja/toiawase/">サポート</a>
+                    <a href="/privacy.html">プライバシーポリシー</a>
+                    <a href="/consumer-health-data.html">消費者健康データプライバシーポリシー</a>
+                    <a href="/terms.html">利用規約</a>
+                </nav>
+            </div>
+            <nav class="lang-switch" aria-label="言語"><a href="/bmi-calculator/" hreflang="en" lang="en">English</a><a href="/de/bmi-rechner/" hreflang="de" lang="de">Deutsch</a><a href="/fr/calculateur-imc/" hreflang="fr" lang="fr">Français</a><a href="/ja/bmi-keisan/" hreflang="ja" lang="ja" aria-current="page">日本語</a><a href="/ko/bmi-gyesangi/" hreflang="ko" lang="ko">한국어</a><a href="/pt-br/calculadora-de-imc/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a><a href="/es/calculadora-imc/" hreflang="es" lang="es">Español</a><a href="/it/calcolo-bmi/" hreflang="it" lang="it">Italiano</a><a href="/nl/bmi-berekenen/" hreflang="nl" lang="nl">Nederlands</a></nav>
+            <p class="footer-copyright">&copy; 2026 Asım Can Yağız. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script id="gt-i18n" type="application/json">{"calc.bmiLabel": "BMI", "calc.healthyRange": "身長に対する適正体重：{low}〜{high} {unit}", "calc.proteinPerDay": "のたんぱく質（1日あたり）", "calc.perMeal": "{meals}食に分けると、1食あたり約{g} g", "calc.perKg": "体重1kgあたり{rate} g", "calc.perSide": "片側あたり", "calc.justBar": "バーのみ", "calc.loaded": "バーに付ける合計：{total} {unit}", "calc.closest": "標準プレートで作れる最も近い重量：{total} {unit}（目標より{diff} {unit}軽い）。", "calc.lighterThanBar": "バーより重い重量を入力してください。", "badge.download": "ダウンロード", "badge.qrAlt": "QRコード：iPhoneのカメラで読み取って、App StoreでGym Twinsを入手", "badge.aria": "App StoreでGym Twinsをダウンロード", "badge.alt": "App Storeでダウンロード", "calc.tapeNeedsSex": "メジャー法には男性用と女性用の式があります。どちらかを選ぶか、身長と体重の方法を使ってください。", "calc.adultsEstimate": "この推定値は18歳以上の成人向けです。", "calc.adultsCalculator": "この計算機は18歳以上の成人向けです。", "calc.bodyFat": "体脂肪率", "calc.about": "約{n}%", "calc.percent": "{n}%", "calc.bmiLine": "BMI {bmi}：{category}", "calc.perDay": "1日あたり", "calc.kcal": "{n} kcal", "calc.protein": "たんぱく質", "calc.carbs": "炭水化物", "calc.fat": "脂質", "calc.grams": "{n} g", "calc.maintenance": "維持カロリー（TDEE）：{n} kcal", "calc.bmr": "基礎代謝（BMR）：{n} kcal", "calc.floor": "1日の最低{n}カロリーに引き上げました。", "calc.lowBmi": "BMIが18.5未満のため、減量ではなく維持カロリーのままにしています。", "calc.repsRange": "回数は1〜12回で入力してください。12回を超えると式の精度が下がります。", "calc.oneRm": "推定1RM（1回で挙げられる最大重量）", "calc.brzycki": "ブジッキー式：{value}", "calc.weightUnit": "{n} {unit}", "calc.tableCaption": "トレーニング重量", "calc.tablePct": "1RMに対する%", "calc.tableWeight": "重量", "calc.tableReps": "目安の回数", "cat.Underweight": "低体重", "cat.Healthy weight": "普通体重", "cat.Overweight": "過体重", "cat.Obesity": "肥満", "cat.Essential fat": "必須脂肪", "cat.Athletes": "アスリート", "cat.Fitness": "フィットネス", "cat.Average": "平均", "cat.Obese": "肥満"}</script>
+<script src="/js/main.js"></script>
+</body>
+</html>

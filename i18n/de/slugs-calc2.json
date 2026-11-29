@@ -1,0 +1,5 @@
+{
+ "bmi-calculator/": "bmi-rechner/",
+ "protein-calculator/": "eiweiss-rechner/",
+ "plate-calculator/": "hantelscheiben-rechner/"
+}

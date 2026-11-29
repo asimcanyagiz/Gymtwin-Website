@@ -79,6 +79,20 @@ def form(kind, lang):
     if kind == "calories":
         fields = age(lang) + height(lang) + num(lang, "weight", "weight", "Weight", "kg", "lb") + days(lang) + goals(lang)
         return f'<form class="calc-form" data-calc="calories" novalidate>{units(lang)}{sex(lang)}<div class="calc-grid">{fields}</div></form>'
+    if kind == "bmi":
+        fields = height(lang) + num(lang, "weight", "weight", "Weight", "kg", "lb")
+        return f'<form class="calc-form" data-calc="bmi" novalidate>{units(lang)}<div class="calc-grid">{fields}</div></form>'
+    if kind == "protein":
+        meals = (f'<div class="calc-field"><label for="meals">{L(lang, "meals", "Meals a day")}</label><select id="meals" name="meals">'
+                 + "".join(f'<option value="{m}"{" selected" if m == 4 else ""}>{m}</option>' for m in (3, 4, 5)) + '</select></div>')
+        fields = num(lang, "weight", "weight", "Weight", "kg", "lb") + goals(lang) + meals
+        return f'<form class="calc-form" data-calc="protein" novalidate>{units(lang)}<div class="calc-grid">{fields}</div></form>'
+    if kind == "plates":
+        bar = (f'<div class="calc-field"><label for="barKg">{L(lang, "bar", "Bar")}</label>'
+               '<select id="barKg" name="barKg" data-show="metric">' + "".join(f'<option value="{b}"{" selected" if b == 20 else ""}>{b} kg</option>' for b in (20, 15, 10)) + '</select>'
+               f'<select name="barLb" data-show="imperial" hidden aria-label="{L(lang, "bar", "Bar")}">' + "".join(f'<option value="{b}"{" selected" if b == 45 else ""}>{b} lb</option>' for b in (45, 35, 25)) + '</select></div>')
+        fields = num(lang, "target", "target", "Target weight", "kg", "lb") + bar
+        return f'<form class="calc-form" data-calc="plates" novalidate>{units(lang, short=True)}<div class="calc-grid">{fields}</div></form>'
     reps = (f'<div class="calc-field"><label for="reps">{L(lang, "reps", "Reps")}</label><div class="calc-input"><input id="reps" name="reps" type="text" '
             'inputmode="numeric" autocomplete="off"><span class="calc-unit">1-12</span></div></div>')
     fields = num(lang, "lifted", "lifted", "Weight lifted", "kg", "lb") + reps
@@ -156,6 +170,74 @@ CALCS = [
         ],
         "links": [("structured-workout-program/", "Random workouts or a structured program?"), ("workout-app-kg-lbs/", "Switching between kg and lb"), ("contact.html", "Support and FAQ")],
     },
+    {
+        "slug": "bmi-calculator",
+        "name": "BMI calculator",
+        "title": "BMI Calculator: Body Mass Index and Healthy Weight",
+        "desc": "Work out your BMI in kg and cm or lb and inches, see the WHO category and the healthy weight range for your height, plus what BMI misses if you lift.",
+        "kicker": "Calculator",
+        "h1": "BMI calculator",
+        "twin": ("twin-lv1-idle", "A level 1 twin standing ready"),
+        "answer": "BMI is your weight in kilograms divided by your height in metres squared. The World Health Organization calls 18.5 to 24.9 a healthy weight for adults. This calculator shows your BMI, its category and the weight range that gives a healthy BMI at your height. BMI can't tell muscle from fat, so if you lift, check your body fat too.",
+        "form": "bmi",
+        "sections": [
+            ("BMI categories for adults", "<table class=\"calc-table\"><caption>World Health Organization</caption><thead><tr><th scope=\"col\">BMI</th><th scope=\"col\">Category</th></tr></thead><tbody><tr><td>Under 18.5</td><td>Underweight</td></tr><tr><td>18.5 to 24.9</td><td>Healthy weight</td></tr><tr><td>25 to 29.9</td><td>Overweight</td></tr><tr><td>30 and over</td><td>Obesity</td></tr></tbody></table>"),
+            ("What BMI misses", "<ul><li><strong>Muscle.</strong> BMI only sees weight, so a lifter with a lot of muscle can read overweight at a low body fat.</li><li><strong>Where fat sits.</strong> Two people with the same BMI can carry fat very differently.</li><li><strong>Age and life stage.</strong> These categories are for adults. Children and teens need age- and sex-specific charts, and BMI doesn't apply in pregnancy.</li></ul>"),
+            ("BMI or body fat?", "<p>Use BMI for a quick check and to follow a trend. If you train with weights, a <a href=\"../body-fat-calculator/\">body fat estimate</a> from tape measurements says more about your progress than BMI does.</p>"),
+            ("BMI in Gym Twins", "<p>When you set up Gym Twins, Calculate for me estimates your body fat from your height, weight and age, and that estimate starts from the same BMI. It is for ages 18 and up.</p>"),
+        ],
+        "faq": [
+            ("What is a healthy BMI?", "For adults, the World Health Organization puts a healthy BMI at 18.5 to 24.9."),
+            ("Is BMI accurate if I lift weights?", "Not very. Muscle is heavy, so BMI can read overweight for someone with little body fat. A body fat estimate from tape measurements is a better check."),
+            ("Can children use this BMI calculator?", "No. Children and teens need BMI charts for their age and sex. This calculator is for adults."),
+        ],
+        "links": [("body-fat-calculator/", "Body fat calculator"), ("calorie-calculator/", "Calorie and macro calculator"), ("contact.html", "Support and FAQ")],
+    },
+    {
+        "slug": "protein-calculator",
+        "name": "Protein calculator",
+        "title": "Protein Calculator: How Much Protein You Need a Day",
+        "desc": "Daily protein for your body weight and goal, from 1.6 to 2.0 g per kg, split across your meals. The same rule the Gym Twins app uses for its protein goal.",
+        "kicker": "Calculator",
+        "h1": "Protein calculator",
+        "twin": ("twin-lv3-flex", "A level 3 twin flexing"),
+        "answer": "Most people who train do well with 1.6 to 2.0 grams of protein per kilogram of body weight a day. This calculator uses the Gym Twins app's rule: 2.0 g per kg to lose fat, 1.8 g to build muscle or get stronger and 1.6 g to stay fit, and splits the total across your meals.",
+        "form": "protein",
+        "sections": [
+            ("Protein by goal", "<table class=\"calc-table\"><caption>Grams of protein a day</caption><thead><tr><th scope=\"col\">Goal</th><th scope=\"col\">Per kg of body weight</th><th scope=\"col\">Per lb</th></tr></thead><tbody><tr><td>Lose fat</td><td>2.0 g</td><td>0.91 g</td></tr><tr><td>Build muscle</td><td>1.8 g</td><td>0.82 g</td></tr><tr><td>Get stronger</td><td>1.8 g</td><td>0.82 g</td></tr><tr><td>Stay fit</td><td>1.6 g</td><td>0.73 g</td></tr></tbody></table><p>A fat-loss diet gets the most, because protein helps you keep muscle while you eat less.</p>"),
+            ("Spread it over the day", "<p>Splitting your protein over three to five meals makes the total easier to reach than one or two big servings. Each meal then lands somewhere between about 25 and 50 grams for most people.</p>"),
+            ("When to be careful", "<p>These amounts are common for healthy adults who train. If you have kidney disease or another medical condition, or you are pregnant, ask your doctor or a dietitian first. This is an estimate, not medical advice.</p>"),
+            ("Protein in Gym Twins", "<p>The Food tab in Gym Twins sets your daily protein goal with this same rule, next to your calorie target, carbs and fat. Food is for ages 18 and up.</p>"),
+        ],
+        "faq": [
+            ("How much protein do I need to build muscle?", "About 1.8 g per kg of body weight a day, the rule Gym Twins uses. That is about 144 g a day for someone who weighs 80 kg."),
+            ("Can I eat too much protein?", "For healthy adults, intakes in this range are common. If you have kidney disease or another condition, ask your doctor first."),
+            ("Should I use my current weight or my goal weight?", "This calculator uses your current body weight, as the Gym Twins app does."),
+        ],
+        "links": [("calorie-calculator/", "Calorie and macro calculator"), ("body-fat-calculator/", "Body fat calculator"), ("contact.html", "Support and FAQ")],
+    },
+    {
+        "slug": "plate-calculator",
+        "name": "Plate calculator",
+        "title": "Plate Calculator: Which Plates to Load on the Bar",
+        "desc": "Enter the weight you want and your bar, and see which plates go on each side, in kg or lb. Works with standard gym plates from 1.25 kg or 2.5 lb.",
+        "kicker": "Calculator",
+        "h1": "Plate calculator",
+        "twin": ("twin-lv4-idle", "A level 4 twin ready to lift"),
+        "answer": "Take away the bar, halve what is left, and load the largest plates first. Enter your target and your bar and this calculator lists the plates for each side, in kilograms or pounds. If standard plates can't make the exact weight, it shows the closest load under it.",
+        "form": "plates",
+        "sections": [
+            ("How to load a bar", "<ol class=\"ex-steps\"><li>Subtract the bar from your target weight.</li><li>Halve the rest: that is what goes on each side.</li><li>Load the largest plates first, closest to the collar, and the same plates on both sides.</li><li>Lock each side with a collar before you lift.</li></ol>"),
+            ("Standard plates and bars", "<ul><li><strong>Kilogram plates:</strong> 25, 20, 15, 10, 5, 2.5 and 1.25 kg.</li><li><strong>Pound plates:</strong> 45, 35, 25, 10, 5 and 2.5 lb.</li><li><strong>Bars:</strong> a men's Olympic bar is 20 kg (about 44 lb), a women's 15 kg; many US gyms use 45 lb bars. Check yours: some gyms have lighter technique bars.</li></ul>"),
+            ("Plates in Gym Twins", "<p>In Gym Twins you log the weight and reps of each set, and a program day starts from the sets you logged last time. Use your <a href=\"../one-rep-max-calculator/\">one-rep max</a> to pick the weight, then this page to load it.</p>"),
+        ],
+        "faq": [
+            ("Does the target weight include the bar?", "Yes. Enter the total weight you want to lift, bar and plates together."),
+            ("How much does an Olympic bar weigh?", "A men's Olympic bar is 20 kg, about 44 lb, and a women's bar is 15 kg. Many US gyms use 45 lb bars."),
+            ("Why can't I load the exact weight?", "The smallest standard plates are 1.25 kg or 2.5 lb, so loads go up in steps of 2.5 kg or 5 lb. The calculator shows the closest load under your target."),
+        ],
+        "links": [("one-rep-max-calculator/", "One-rep max calculator"), ("workout-app-kg-lbs/", "Switching between kg and lb"), ("contact.html", "Support and FAQ")],
+    },
 ]
 
 
@@ -163,6 +245,9 @@ BRIDGE = {
     "bodyfat": ("Your body fat in Gym Twins", "When you set up Gym Twins, it asks about your body fat. Calculate for me uses the same height and weight method as this page."),
     "calories": ("Track this target in Gym Twins", "The Food tab in Gym Twins sets your daily calorie target with this same formula, from your profile and the training days in your plan, with protein, carbs and fat goals beside it."),
     "onerm": ("Beat your last sets in Gym Twins", "In Gym Twins you log the weight and reps of every set, and a program day starts from the sets you logged last time."),
+    "bmi": ("Your body in Gym Twins", "When you set up Gym Twins, Calculate for me estimates your body fat from your height, weight and age, starting from the same BMI."),
+    "protein": ("Track protein in Gym Twins", "The Food tab in Gym Twins sets your daily protein goal with this same rule, next to your calorie target, carbs and fat."),
+    "plates": ("Log it in Gym Twins", "In Gym Twins you log the weight and reps of each set, and a program day starts from the sets you logged last time."),
 }
 
 
