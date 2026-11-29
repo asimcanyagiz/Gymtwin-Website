@@ -4,7 +4,7 @@
     python3 tools/i18n_export.py --app ../Gymtwin
 
 - ui.json: every chrome string an English build asks layout.ui() for (recorded while rendering the English pages)
-- pages.json: guides, articles, calculators and their hubs (tools/guides.py, articles.py, calculators.py)
+- pages.json: guides, articles, calculators, strength standards and their hubs (tools/guides.py, articles.py, calculators.py, strength.py)
 - html.json: the text segments of index.html and contact.html (tools/html_i18n.py), keyed html.<hash of the English>
 - js.json: the DEFAULTS blocks of js/main.js, js/web3forms.js and js/calculators.mjs
 - slugs.json: every page that needs a translated slug (the exercise and program entries are needed only for ja and ko;
@@ -15,7 +15,7 @@ import argparse, json, pathlib, re, sys, tempfile
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "tools"))
-import i18n, layout, html_i18n, guides, articles, calculators  # noqa: E402
+import i18n, layout, html_i18n, guides, articles, calculators, strength  # noqa: E402
 
 JS_FILES = ["js/main.js", "js/web3forms.js", "js/calculators.mjs"]
 
@@ -38,6 +38,7 @@ def ui_keys(app):
         guides.generate(tmp)
         articles.generate(tmp)
         calculators.generate(tmp)
+        strength.generate(tmp)
         if app:
             import exercises
             exercises.generate(app, tmp)
@@ -54,7 +55,7 @@ def ui_keys(app):
 
 def pages():
     out = {}
-    for p in guides.PAGES + articles.ARTICLES + calculators.CALCS:
+    for p in guides.PAGES + articles.ARTICLES + calculators.CALCS + strength.PAGES:
         out.update(i18n.page_keys(p))
     out.update(articles.hub_keys())
     out.update(calculators.hub_keys())
@@ -71,7 +72,7 @@ def html_segments():
 
 def slugs(app):
     out = {"contact.html": "contact/", "guides/": "guides/", "calculators/": "calculators/", "exercises/": "exercises/", "programs/": "programs/"}
-    for p in guides.PAGES + articles.ARTICLES + calculators.CALCS:
+    for p in guides.PAGES + articles.ARTICLES + calculators.CALCS + strength.PAGES:
         out[p["slug"] + "/"] = p["slug"] + "/"
     if app:
         import exercises

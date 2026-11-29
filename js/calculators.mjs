@@ -39,6 +39,23 @@ const DEFAULTS = {
   "calc.loaded": "On the bar: {total} {unit}",
   "calc.closest": "Closest with standard plates: {total} {unit}, {diff} {unit} under your target.",
   "calc.lighterThanBar": "Enter a weight heavier than the bar.",
+  "calc.rangeUnder": "up to {hi} {unit}",
+  "calc.rangeBetween": "{lo} to {hi} {unit}",
+  "calc.rangeOver": "over {lo} {unit}",
+  "calc.multipleShort": "{n}×",
+  "calc.liftLess": "of competitors lift less than you",
+  "calc.under1": "Under 1%",
+  "calc.over99": "Over 99%",
+  "calc.groupMale": "Raw powerlifting men, {range}",
+  "calc.groupFemale": "Raw powerlifting women, {range}",
+  "calc.oneRmLine": "Your one-rep max: {value}",
+  "calc.estimatedLine": "Estimated one-rep max: {value}, from {reps} reps",
+  "calc.multipleLine": "{n} × your bodyweight",
+  "calc.medianLine": "Median in your range: {value}",
+  "calc.nextLine": "Next mark: {value} beats {pct}% of them",
+  "calc.belowNote": "Most competitors lift more than this. That's normal if you're new to the lift: many of them have trained it for years.",
+  "calc.dataError": "The comparison data didn't load. Reload the page to try again.",
+  "calc.bodyweightRange": "Enter a bodyweight from 30 to 250 kg (66 to 551 lb).",
   "cat.Underweight": "Underweight",
   "cat.Healthy weight": "Healthy weight",
   "cat.Overweight": "Overweight",
@@ -83,7 +100,7 @@ function heightCm(form, units) {
 const kg = (form, name, units) => (units === "imperial" ? calc.kgFromLb(value(form, name)) : value(form, name));
 const cm = (form, name, units) => (units === "imperial" ? calc.cmFromIn(value(form, name)) : value(form, name));
 
-const WEIGHTS = ["weight", "lifted", "target"];
+const WEIGHTS = ["weight", "lifted", "target", "bodyweight"];
 const LENGTHS = ["neck", "waist", "hip"];
 
 /** Keeps what was typed when the Units switch flips: converts every filled field. */
@@ -120,6 +137,30 @@ function layout(form) {
 function bmiLine(h, w) {
   const b = calc.bmi(h, w);
   return Number.isFinite(b) && b > 8 && b < 90 ? [t("calc.bmiLine", { bmi: fmt(b, 1), category: cat(calc.bmiCategory(b)) })] : [];
+}
+
+// Strength standards: data/strength-standards.json (tools/strength_data.py), loaded only on a page with that calculator.
+const STRENGTH = document.querySelector('form[data-calc="strength"]')
+  ? await fetch(new URL("../data/strength-standards.json", import.meta.url)).then((r) => (r.ok ? r.json() : null)).catch(() => null)
+  : null;
+const weightText = (n) => fmt(n, n % 1 ? 1 : 0);
+/** A weight for the strength output and tables: kg to the nearest 2.5, lb to the nearest 5. */
+const plateRound = (kgValue, units) => (units === "imperial" ? Math.round(calc.lbFromKg(kgValue) / 5) * 5 : Math.round(kgValue / 2.5) * 2.5);
+function rangeText(lo, hi, units) {
+  const unit = units === "imperial" ? "lb" : "kg";
+  const show = (v) => fmt(units === "imperial" ? Math.round(calc.lbFromKg(v)) : v);
+  if (lo === null) return t("calc.rangeUnder", { hi: show(hi), unit });
+  if (hi === null) return t("calc.rangeOver", { lo: show(lo), unit });
+  return t("calc.rangeBetween", { lo: show(lo), hi: show(hi), unit });
+}
+/** The standards tables of the page follow the Units switch (they are written in kg by tools/strength.py). */
+function strengthTables(units) {
+  document.querySelectorAll(".std-table [data-kg]").forEach((td) => { td.textContent = weightText(plateRound(Number(td.dataset.kg), units)); });
+  document.querySelectorAll(".std-table [data-range]").forEach((th) => {
+    const edge = (name) => (th.dataset[name] === undefined ? null : Number(th.dataset[name]));
+    th.textContent = rangeText(edge("lo"), edge("hi"), units);
+  });
+  document.querySelectorAll(".std-table [data-unit]").forEach((el) => { el.textContent = units === "imperial" ? "lb" : "kg"; });
 }
 
 const RATE = { loseFat: 2.0, buildMuscle: 1.8, getStronger: 1.8, stayFit: 1.6 };
@@ -198,6 +239,36 @@ const RENDER = {
       `<div class="calc-macros">${[["protein", m.protein], ["carbs", m.carbs], ["fat", m.fat]].map(([k, g]) => `<div><strong>${t("calc.grams", { n: fmt(g) })}</strong><span>${t(`calc.${k}`)}</span></div>`).join("")}</div>` +
       list([t("calc.maintenance", { n: fmt(r.maintenanceKcal) }), t("calc.bmr", { n: fmt(r.bmrKcal) }), ...notes]);
   },
+  strength(form) {
+    const units = choice(form, "units");
+    const unit = units === "imperial" ? "lb" : "kg";
+    const bodyweightKg = kg(form, "bodyweight", units);
+    const lifted = value(form, "lifted");
+    const repsIn = value(form, "reps");
+    if (!Number.isFinite(bodyweightKg) || !Number.isFinite(lifted)) return "";
+    if (Number.isFinite(repsIn) && !(Number.isInteger(repsIn) && repsIn >= 1 && repsIn <= 12)) return hint(t("calc.repsRange"));
+    if (!(bodyweightKg >= 30 && bodyweightKg <= 250)) return hint(t("calc.bodyweightRange"));
+    if (!STRENGTH) return hint(t("calc.dataError"));
+    const reps = Number.isFinite(repsIn) ? repsIn : 1;
+    const max = calc.oneRepMax(lifted, reps);
+    if (!max) return "";
+    const oneRmKg = units === "imperial" ? calc.kgFromLb(max.epley) : max.epley;
+    const sex = choice(form, "sex");
+    const r = calc.strengthLevel(STRENGTH, { sex, lift: form.elements.lift.value, bodyweightKg, oneRmKg });
+    if (!r) return "";
+    const w = (kgValue) => t("calc.weightUnit", { n: weightText(plateRound(kgValue, units)), unit });
+    const amount = r.below ? t("calc.under1") : r.above ? t("calc.over99") : t("calc.percent", { n: fmt(Math.min(99, Math.max(1, Math.round(r.percentile)))) });
+    const group = t(sex === "female" ? "calc.groupFemale" : "calc.groupMale", { range: rangeText(r.range.lo, r.range.hi, units) });
+    const mine = t("calc.weightUnit", { n: weightText(Math.round(max.epley * 10) / 10), unit });
+    const lines = [
+      reps > 1 ? t("calc.estimatedLine", { value: mine, reps }) : t("calc.oneRmLine", { value: mine }),
+      t("calc.multipleLine", { n: fmt(r.multiple, 2) }),
+      t("calc.medianLine", { value: w(r.median) }),
+    ];
+    if (r.next) lines.push(t("calc.nextLine", { value: w(r.next.kg), pct: r.next.pct }));
+    if (r.below) lines.push(t("calc.belowNote"));
+    return big(amount, t("calc.liftLess"), group) + list(lines);
+  },
   onerm(form) {
     const unit = choice(form, "units") === "imperial" ? "lb" : "kg";
     const reps = value(form, "reps");
@@ -224,6 +295,7 @@ for (const form of document.querySelectorAll("form[data-calc]")) {
     const units = choice(form, "units");
     if (units !== form.dataset.units) { convert(form, units); form.dataset.units = units; }
     layout(form);
+    strengthTables(units);
     out.innerHTML = RENDER[form.dataset.calc](form) || empty;
   };
   form.addEventListener("input", update);

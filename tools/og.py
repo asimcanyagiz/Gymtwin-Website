@@ -40,7 +40,7 @@ def twin(sheet, out):
 
 
 def generate(root, d):
-    import guides, articles, calculators, hubs
+    import guides, articles, calculators, strength, hubs
     out = root / "Assets" / "og"
     out.mkdir(parents=True, exist_ok=True)
     img = lambda i: root / "exercises" / "img" / f"{i}.png"
@@ -53,7 +53,7 @@ def generate(root, d):
     for q in hubs.EQUIPMENT:
         first = next(x["id"] for x in d["catalog"] if q in x["equipment"])
         exercise(img(first), out / f"equipment-{q}.jpg"); n += 1
-    for p in guides.PAGES + articles.ARTICLES + calculators.CALCS:
+    for p in guides.PAGES + articles.ARTICLES + calculators.CALCS + strength.PAGES:
         twin(p["twin"][0], out / f"{p['slug']}.jpg"); n += 1
     level = {"beginner": "twin-lv2-flex", "intermediate": "twin-lv4-flex", "allLevels": "twin-lv3-flex"}
     for t in d["templates"]:

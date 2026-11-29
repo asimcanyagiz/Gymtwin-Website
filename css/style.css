@@ -759,6 +759,20 @@ h1, h2, h3, h4 { font-weight: 900; line-height: 1.1; letter-spacing: -0.02em; co
 .calc-table thead th { font-weight: 900; background: #F7F7F7; }
 .calc-table td { white-space: nowrap; }
 .ex-block .calc-table { margin: 12px 0; }
+.calc > h2 { font-size: 1.35rem; }
+/* Strength standards tables (tools/strength.py): a column per percentile, numbers to the right */
+.std-table th, .std-table td { padding: 8px 8px; }
+.std-table td, .std-table thead th:not(:first-child) { text-align: right; font-variant-numeric: tabular-nums; }
+.std-table tbody th { font-weight: 800; white-space: nowrap; }
+.std-table thead th:nth-child(4), .std-table td:nth-child(4) { background: var(--surface-warm); }
+.std-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+.std-wrap + .std-wrap { margin-top: 8px; }
+@media (max-width: 480px) {
+    .std-block { padding: 20px 14px; }
+    .std-table { font-size: .85rem; }
+    .std-table th, .std-table td { padding: 7px 4px; }
+    .std-table tbody th { white-space: normal; }
+}
 
 /* ---------------------------------------------------------------
    20. Languages (tools/i18n.py): the footer's language links, and

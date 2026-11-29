@@ -10,6 +10,13 @@
 - [Protein calculator](https://gymtwins.com/protein-calculator/): Daily protein for your body weight and goal, from 1.6 to 2.0 g per kg, split across your meals. The same rule the Gym Twins app uses for its protein goal.
 - [Plate calculator](https://gymtwins.com/plate-calculator/): Enter the weight you want and your bar, and see which plates go on each side, in kg or lb. Works with standard gym plates from 1.25 kg or 2.5 lb.
 
+## Strength standards
+Percentiles of raw powerlifting competitors by sex and bodyweight, from OpenPowerlifting data (https://www.openpowerlifting.org). Competitors are stronger than most gym members.
+- [Strength standards calculator](https://gymtwins.com/strength-standards/): How strong are you? Compare your squat, bench press and deadlift with raw powerlifters of your sex and bodyweight, with free tables by bodyweight.
+- [Squat standards](https://gymtwins.com/squat-standards/): Squat standards from raw powerlifting meets: the 10th to 90th percentile by bodyweight for men and women, in kg or lb, and a calculator for your squat.
+- [Bench press standards](https://gymtwins.com/bench-press-standards/): Bench press standards from raw powerlifting meets: the 10th to 90th percentile by bodyweight for men and women, in kg or lb, and a calculator for your bench.
+- [Deadlift standards](https://gymtwins.com/deadlift-standards/): Deadlift standards from raw powerlifting meets: the 10th to 90th percentile by bodyweight for men and women, in kg or lb, and a calculator for your deadlift.
+
 ## Exercises and plans
 - [Exercise library](https://gymtwins.com/exercises/): step-by-step form guides, muscles worked and equipment
 - [Workout plans](https://gymtwins.com/programs/): free plans with sets, reps and rest times
