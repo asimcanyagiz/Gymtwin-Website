@@ -120,13 +120,14 @@ def stamp(lang, en):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--stamp")
+    ap.add_argument("--lang", help="check only this language")
     args = ap.parse_args()
     en = load("en")
     if args.stamp:
         print(f"{args.stamp}: stamped {stamp(args.stamp, en)} keys")
         return 0
     errors, warnings = [], []
-    langs = [l for l in i18n.FOREIGN if (I18N / l).is_dir()]
+    langs = [args.lang] if args.lang else [l for l in i18n.FOREIGN if (I18N / l).is_dir()]
     for lang in langs:
         e, w = check(lang, en)
         errors += e
