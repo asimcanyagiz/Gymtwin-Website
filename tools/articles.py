@@ -99,7 +99,7 @@ ARTICLES = [
             ("What happens if Gym Twins closes during a workout?", "Open it again and you pick up the live workout where you left off."),
             ("How do I move my Gym Twins progress to a new iPhone?", "Choose Back up with Apple in Settings first. On the new iPhone, tap I have a backup and sign in with the same Apple ID."),
         ],
-        "links": [("workout-log-app/", "A simple workout log for iPhone"), ("workout-tracker-no-account/", "A workout tracker with no sign-up"), ("contact.html", "Support and FAQ")],
+        "links": [("workout-log-app/", "A simple workout log for iPhone"), ("workout-tracker-no-account/", "A workout tracker with no sign-up"), ("apple-watch-gym-app-sync/", "Why gym apps on Apple Watch fall out of sync")],
     },
     {
         "slug": "workout-plan-for-your-gym-equipment",
@@ -186,6 +186,28 @@ ARTICLES = [
         ],
         "links": [("workout-log-backup/", "How to keep your workout log safe"), ("workout-log-app/", "A simple workout log for iPhone"), ("contact.html", "Support and FAQ")],
     },
+    {
+        "slug": "apple-watch-gym-app-sync",
+        "title": "Gym Apps on Apple Watch: Why Workouts Fall Out of Sync",
+        "desc": "Sets logged on the watch that never reach the phone, timers that stop, workouts that vanish. Why gym apps on Apple Watch fall out of sync, and what helps.",
+        "kicker": "Apple Watch",
+        "h1": "Why gym apps on Apple Watch fall out of sync",
+        "twin": ("twin-lv3-idle", "A level 3 twin checking the time"),
+        "answer": "Most Apple Watch sync problems come from two copies of the same workout: one on the watch, one on the phone, which have to agree after every set. When the connection drops in the middle of a session, they stop agreeing and sets go missing. A watch app that shows the phone's workout and sends each set back to the phone keeps one copy, so there is nothing to merge. That is how Gym Twins works on the watch; the trade-off is that your iPhone has to be nearby.",
+        "sections": [
+            ("What goes wrong", "<ul><li><strong>Sets that never arrive.</strong> You log on the watch, open the phone after the workout, and half the session isn't there.</li><li><strong>Two versions of one workout.</strong> The watch and the phone each think they have the latest state, and one overwrites the other.</li><li><strong>Timers that drift.</strong> The rest timer on the wrist stops or ends at a different moment than the one on the phone.</li><li><strong>An app that needs restarting</strong> on one device or both before it connects again.</li></ul>"),
+            ("Why it happens", "<p>The watch and the phone talk over Bluetooth or Wi-Fi, and a gym is a hard place for that: a phone in a locker or a bag across the room, thick walls, a basement with no signal. watchOS also pauses apps that aren't on screen. An app that keeps its own log on the watch has to catch up with the phone every time the link comes back, and every catch-up is a chance to lose or duplicate a set.</p>"),
+            ("Standalone or companion: pick what you need", "<p>A <strong>standalone</strong> watch app lets you leave the phone in the locker, but it keeps its own copy of the workout and has to sync it later. A <strong>companion</strong> app shows the phone's workout on your wrist and needs the phone in range, but there is only one copy, so nothing has to be merged. If you always train with your phone in your pocket, a companion app is the more reliable choice.</p>"),
+            ("Things that help with any app", "<ul><li>Keep the phone close: in a pocket or on the bench, not in the locker.</li><li>Open the app on the phone before the first set, so both sides start from the same workout.</li><li>Update the phone and the watch app together; mismatched versions are a common cause of sync bugs.</li><li>If sync stalls, finish the workout on the device you started it on, then restart both.</li></ul>"),
+            ("How Gym Twins works on Apple Watch", "<p>The Gym Twins watch app is a companion to the iPhone app. Your phone holds the one and only workout, and the watch shows it:</p><ul><li><strong>On the home screen:</strong> your twin inside its level ring, your streak and what today is about, such as a program day or a rest day.</li><li><strong>During a workout:</strong> the exercise, the set you're on, the weight and reps, the workout time and the rest countdown, which ends at the same moment as the Live Activity on your phone.</li><li><strong>Set done</strong> on the wrist asks the phone to mark the set and start the rest, then shows the phone's answer. If the iPhone can't be reached, the watch buzzes and says so, instead of acting as if the set was saved.</li></ul><p>You start a workout on the iPhone and keep it nearby. The watch has no log of its own, so there is nothing that can fall out of sync.</p>"),
+        ],
+        "faq": [
+            ("Does Gym Twins work on Apple Watch?", "Yes. The watch shows your twin, streak and today's plan, and during a workout the current set, the rest countdown and a Set done button."),
+            ("Does the Gym Twins watch app work without my iPhone?", "No. It's a companion app: your iPhone holds the workout and needs to be nearby. That's why the watch and phone can't disagree about your sets."),
+            ("Does Gym Twins write workouts to Apple Health?", "No. Gym Twins reads Apple Health and never writes to it."),
+        ],
+        "links": [("workout-log-backup/", "How to keep your workout log safe"), ("workout-log-app/", "A simple workout log for iPhone"), ("contact.html", "Support and FAQ")],
+    },
 ]
 
 
@@ -226,7 +248,7 @@ def page(a):
 
 HUB_GROUPS = [
     ("Training habits", ["workout-streak-tracker", "rest-day-streak", "gym-consistency", "missed-workout-day", "gym-app-for-beginners"]),
-    ("Programs and logging", ["structured-workout-program", "workout-plan-for-your-gym-equipment", "workout-log-app", "workout-log-backup"]),
+    ("Programs and logging", ["structured-workout-program", "workout-plan-for-your-gym-equipment", "workout-log-app", "workout-log-backup", "apple-watch-gym-app-sync"]),
     ("Choosing a gym app", ["workout-app-free-trial", "workout-progress-after-subscription", "workout-tracker-no-account"]),
 ]
 
