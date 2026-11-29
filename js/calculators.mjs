@@ -158,7 +158,8 @@ function strengthTables(units) {
   document.querySelectorAll(".std-table [data-kg]").forEach((td) => { td.textContent = weightText(plateRound(Number(td.dataset.kg), units)); });
   document.querySelectorAll(".std-table [data-range]").forEach((th) => {
     const edge = (name) => (th.dataset[name] === undefined ? null : Number(th.dataset[name]));
-    th.textContent = rangeText(edge("lo"), edge("hi"), units);
+    const show = (v) => (v === null || units !== "imperial" ? v : Math.round(calc.lbFromKg(v)));
+    th.textContent = calc.rangeShort(show(edge("lo")), show(edge("hi")));
   });
   document.querySelectorAll(".std-table [data-unit]").forEach((el) => { el.textContent = units === "imperial" ? "lb" : "kg"; });
 }

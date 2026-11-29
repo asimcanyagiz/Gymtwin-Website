@@ -207,3 +207,10 @@ export function strengthLevel(data, { sex, lift, bodyweightKg, oneRmKg }) {
     next: nextPct === undefined ? null : { pct: nextPct, kg: at(nextPct) },
   };
 }
+
+/** A bodyweight range in a table row, the same in every language: "≤60", "60–70", "140+" (the unit is in the column header). */
+export function rangeShort(lo, hi) {
+  if (lo === null) return `≤${hi}`;
+  if (hi === null) return `${lo}+`;
+  return `${lo}–${hi}`;
+}

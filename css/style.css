@@ -770,8 +770,9 @@ h1, h2, h3, h4 { font-weight: 900; line-height: 1.1; letter-spacing: -0.02em; co
 @media (max-width: 480px) {
     .std-block { padding: 20px 14px; }
     .std-table { font-size: .85rem; }
-    .std-table th, .std-table td { padding: 7px 4px; }
-    .std-table tbody th { white-space: normal; }
+    .std-table th, .std-table td { padding: 7px 3px; }
+    .std-table thead th:first-child, .std-ratio tbody th { white-space: normal; hyphens: auto; -webkit-hyphens: auto; }
+    .ex-block:not(.std-block) > .std-wrap { margin-inline: -14px; }
 }
 
 /* ---------------------------------------------------------------
