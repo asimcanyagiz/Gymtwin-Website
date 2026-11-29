@@ -253,3 +253,19 @@ test("strength standards data: the committed file is complete and makes sense", 
   const mid = (sex) => data[sex].bench.ratio[data.percentiles.indexOf(50)];
   assert.ok(mid("male") > mid("female"));
 });
+
+test("short bodyweight range for the tables: the same in every language", () => {
+  assert.equal(c.rangeShort(null, 60), "≤60");
+  assert.equal(c.rangeShort(60, 70), "60–70");
+  assert.equal(c.rangeShort(140, null), "140+");
+});
+
+test("standards tables: the row labels the build writes are the ones the Units switch writes", async () => {
+  const { readFile } = await import("node:fs/promises");
+  for (const page of ["squat-standards", "de/bankdruecken-standards", "ja/deadlift-kijun"]) {
+    const html = await readFile(new URL(`../${page}/index.html`, import.meta.url), "utf8");
+    const rows = [...html.matchAll(/<th scope="row" data-range( data-lo="(\d+)")?( data-hi="(\d+)")?>([^<]*)<\/th>/g)];
+    assert.equal(rows.length, 17, `${page}: 9 ranges for men and 8 for women`);
+    for (const r of rows) assert.equal(r[5], c.rangeShort(r[2] ? Number(r[2]) : null, r[4] ? Number(r[4]) : null), page);
+  }
+});

@@ -190,12 +190,13 @@ def js(lang, key, **kw):
     return re.sub(r"\{(\w+)\}", lambda m: str(kw.get(m.group(1), m.group(0))), _JS_DEFAULTS[key])
 
 
-def range_label(lang, lo, hi, unit="kg"):
+def range_short(lo, hi):
+    """A table row's bodyweight range, the same in every language (js/calc.mjs rangeShort); the unit is in the header."""
     if lo is None:
-        return js(lang, "calc.rangeUnder", hi=hi, unit=unit)
+        return f"≤{hi}"
     if hi is None:
-        return js(lang, "calc.rangeOver", lo=lo, unit=unit)
-    return js(lang, "calc.rangeBetween", lo=lo, hi=hi, unit=unit)
+        return f"{lo}+"
+    return f"{lo}–{hi}"
 
 
 def pct_heads(lang):
@@ -211,12 +212,12 @@ def lift_table(lift, sex, lang):
         lo, hi = b["lo"], b["hi"]
         cells = "".join(f'<td data-kg="{kg_cell(at(b["kg"], p))}">{fmt_weight(lang, kg_cell(at(b["kg"], p)))}</td>' for p in TABLE_PERCENTILES)
         attrs = (f' data-lo="{lo}"' if lo is not None else "") + (f' data-hi="{hi}"' if hi is not None else "")
-        rows.append(f'<tr><th scope="row" data-range{attrs}>{e(range_label(lang, lo, hi))}</th>{cells}</tr>')
+        rows.append(f'<tr><th scope="row" data-range{attrs}>{range_short(lo, hi)}</th>{cells}</tr>')
     caption = e(ui(lang, "ui.std.caption", "One-rep max in {unit} by bodyweight, from {n} lifters"))
     caption = caption.replace("{unit}", '<span data-unit>kg</span>').replace("{n}", fmt(lang, d["lifters"]))
     title = ui(lang, f"ui.std.{lift}.{sex}", f"{LIFT_NAMES[lift]} standards for {'men' if sex == 'male' else 'women'}")
     return (f'<section class="ex-block card std-block"><h2>{e(title)}</h2><div class="std-wrap"><table class="calc-table std-table">'
-            f'<caption>{caption}</caption><thead><tr><th scope="col">{e(ui(lang, "ui.std.bodyweight", "Bodyweight"))}</th>{pct_heads(lang)}</tr></thead>'
+            f'<caption>{caption}</caption><thead><tr><th scope="col">{e(ui(lang, "ui.std.bodyweight", "Bodyweight"))} (<span data-unit>kg</span>)</th>{pct_heads(lang)}</tr></thead>'
             f'<tbody>{"".join(rows)}</tbody></table></div></section>')
 
 
@@ -227,7 +228,7 @@ def ratio_tables(lang):
                        + "".join(f'<td>{e(js(lang, "calc.multipleShort", n=fmt(lang, at(DATA[sex][lift]["ratio"], p), 2)))}</td>' for p in TABLE_PERCENTILES)
                        + "</tr>" for lift in LIFTS)
         caption = ui(lang, f"ui.std.ratio.{sex}", "Men, all bodyweights" if sex == "male" else "Women, all bodyweights")
-        out.append(f'<div class="std-wrap"><table class="calc-table std-table"><caption>{e(caption)}</caption><thead><tr>'
+        out.append(f'<div class="std-wrap"><table class="calc-table std-table std-ratio"><caption>{e(caption)}</caption><thead><tr>'
                    f'<th scope="col">{e(ui(lang, "ui.std.lift", "Lift"))}</th>{pct_heads(lang)}</tr></thead><tbody>{rows}</tbody></table></div>')
     return "".join(out)
 
