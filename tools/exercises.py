@@ -6,7 +6,6 @@ program-templates.json (the 8 plans) and ExerciseArt.xcassets (the drawings). Di
 sources (LearnNames.swift, GymEquipment+Text.swift) so the site says what the app says.
 """
 import hashlib, json, re, shutil
-from PIL import Image
 from layout import e, head, navbar, footer, store_badge, breadcrumbs, link as page_link, ui, SITE
 
 WEIGHTED = {"barbell", "dumbbell", "cable", "machine", "kettlebell"}
@@ -255,6 +254,7 @@ def generate(app, root):
         i = x["id"]
         png = root / "exercises" / "img" / f"{i}.png"
         shutil.copyfile(d["res"] / "ExerciseArt.xcassets" / f"exercise_{i}.imageset" / f"exercise_{i}.png", png)
+        from PIL import Image  # only the build needs Pillow; CI's checks import this module without it
         Image.open(png).save(png.with_suffix(".webp"), "WEBP", lossless=True, method=6)  # pages show the WebP; og:image stays PNG
         (root / "exercises" / i).mkdir()
         (root / "exercises" / i / "index.html").write_text(exercise_page(d, x, by_region, used_in), encoding="utf-8")
