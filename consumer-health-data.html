@@ -57,7 +57,7 @@
         <div class="container">
             <h1>Consumer Health <span class="highlight">Data Policy</span></h1>
             <p>The health and fitness data Gym Twins collects, why, who gets it, and how to use your rights.</p>
-            <span class="updated">Last updated: November 27, 2026</span>
+            <span class="updated">Last updated: December 3, 2026</span>
         </div>
     </section>
 
@@ -69,7 +69,7 @@
                     <h2>The short version</h2>
                     <ul>
                         <li>Gym Twins collects health and fitness data only to run the app: your workouts and rest days, the body values and goals you give it, and, if you use Spot, what you tell it and a meal photo.</li>
-                        <li>Apple Health values (height, weight, body fat, sex, date of birth and workouts) stay on your iPhone. They go to OpenAI, for Spot only, if you turn on a separate switch, "Share Apple Health values".</li>
+                        <li>Apple Health body values (height, weight, body fat, sex and date of birth) stay on your iPhone. They go to OpenAI, for Spot only, if you turn on a separate switch, "Share Apple Health values". Workouts from Apple Health that you save, or that automatic workouts logs for you, are stored with your progress like any other workout.</li>
                         <li>We share this data with Google Firebase, which stores your progress for us; with OpenAI, only when you use Spot and have allowed it; and with a friend you invite to a shared streak, who sees only your twin's name, look, level and last kept day.</li>
                         <li>We never sell this data. We don't use it for ads and we don't give it to data brokers.</li>
                         <li>You can ask what we hold, get a copy, withdraw your consent or have it deleted. "Delete my data" in Settings is the quickest way to delete.</li>
@@ -136,7 +136,7 @@
                                     <td data-label="Category">Apple Health values</td>
                                     <td data-label="What it includes">Height, weight, body fat percentage, biological sex, date of birth and workouts, read from Apple Health only after you tap to allow it. Gym Twins never writes to Apple Health.</td>
                                     <td data-label="Why we collect it">To pre-fill your profile, your body measurements and the time of a workout you log.</td>
-                                    <td data-label="Where it is kept">Only on your iPhone. Never on our servers, in iCloud or in analytics. The one exception: a workout you save that was pre-filled from Health is stored like any other workout (see the first row).</td>
+                                    <td data-label="Where it is kept">Only on your iPhone. Never on our servers, in iCloud or in analytics. The one exception: a workout saved from Health, by you or by automatic workouts, is stored like any other workout (see the first row).</td>
                                 </tr>
                                 <tr>
                                     <td data-label="Category">Meals and calories</td>
@@ -189,7 +189,7 @@
                                 <tr>
                                     <td data-label="Category of third party">Cloud and database provider (our processor)</td>
                                     <td data-label="Who"><a href="https://firebase.google.com/support/privacy">Google Firebase</a> (Google LLC)</td>
-                                    <td data-label="What they receive">Your workouts, rest days, plan, goals and onboarding answers, and the body values you typed in, stored under your random account ID. Never Apple Health values.</td>
+                                    <td data-label="What they receive">Your workouts, rest days, plan, goals and onboarding answers, and the body values you typed in, stored under your random account ID, including workouts saved from Apple Health. Never Apple Health body values.</td>
                                     <td data-label="Why and when">To store your backup and run our server code. Whenever the app syncs, until you use Delete my data. Our server also passes Spot requests through to OpenAI without storing them.</td>
                                 </tr>
                                 <tr>
@@ -243,7 +243,8 @@
                     <h2>Your consent and choices</h2>
                     <p>Most of the data above is collected because you give it to the app so that the app can work for you. For the choices below, you decide, and you can change your mind at any time:</p>
                     <ul>
-                        <li><strong>Apple Health.</strong> Gym Twins reads nothing from Apple Health until you tap "Use Apple Health" and allow it in iOS. You can change access any time in the Health app: tap your profile picture, then Apps, then Gym Twins.</li>
+                        <li><strong>Apple Health.</strong> Gym Twins reads nothing from Apple Health until you allow it in the iOS permission sheet. You can change access any time in the Health app: tap your profile picture, then Apps, then Gym Twins.</li>
+                        <li><strong>Automatic workouts.</strong> If you turn on automatic workouts, Gym Twins reads your Apple Health workouts in the background and logs them as Gym Twins workouts, including whether an Apple Watch recorded them; they are stored like any other workout. You can turn it off in Settings.</li>
                         <li><strong>Spot and OpenAI.</strong> Before Spot's first use, a screen lists what is sent and asks you to tap Allow. Nothing is sent before that. Turn it off any time in Settings, then AI &amp; privacy, then Use Spot; this withdraws your consent and the server refuses new requests.</li>
                         <li><strong>Apple Health values for Spot.</strong> A separate switch, "Share Apple Health values" in Settings, then AI &amp; privacy. It is off by default.</li>
                         <li><strong>Camera.</strong> Meal and Hardmode photos use Gym Twins' own camera, and only after you allow the camera in iOS. Gym scans and gym cover photos can also come from Apple's photo picker, which hands Gym Twins only what you choose.</li>
@@ -280,11 +281,11 @@
                     <h2>How long we keep it and how we protect it</h2>
                     <ul>
                         <li>Your progress records, body values, goals and answers on our servers: as long as your account exists, until you use Delete my data. If an age block starts, we delete them then (see Age below).</li>
-                        <li>Your Spot chat, food log, AI programs and Apple Health values: only on your iPhone, until you delete them in Settings, use Delete my data or delete the app.</li>
+                        <li>Your Spot chat, food log, AI programs and Apple Health body values: only on your iPhone, until you delete them in Settings, use Delete my data or delete the app.</li>
                         <li>Hardmode photos: on your iPhone only, for 90 days or until you delete them.</li>
                         <li>Requests at OpenAI: up to 30 days for abuse monitoring, then deleted.</li>
                     </ul>
-                    <p>The <a href="privacy.html#retention">Privacy Policy</a> has the full retention table. Data travels encrypted between the app and our providers, and Google Cloud encrypts stored data. Each account can only read and write its own records, our server checks that requests come from a genuine copy of the app, and Apple Health values never reach our servers.</p>
+                    <p>The <a href="privacy.html#retention">Privacy Policy</a> has the full retention table. Data travels encrypted between the app and our providers, and Google Cloud encrypts stored data. Each account can only read and write its own records, our server checks that requests come from a genuine copy of the app, and Apple Health body values never reach our servers.</p>
                 </section>
 
                 <section id="age">
