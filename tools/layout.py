@@ -130,7 +130,7 @@ def navbar(depth, active=None, lang="en"):
             </a>
             <div class="navbar-menu" id="navbarMenu">
 {links}
-                <a href="{link(lang, depth, "", "get")}" class="navbar-cta">{ui(lang, "ui.comingSoon", "Coming soon")}</a>
+                <a href="{link(lang, depth, "", "get")}" class="navbar-cta">{store_word(lang)}</a>
             </div>
             <button class="navbar-toggle" id="navbarToggle" aria-label="{ui(lang, "ui.nav.menu", "Open menu")}" aria-expanded="false" aria-controls="navbarMenu">
                 <span class="navbar-toggle-icon"></span>
@@ -172,13 +172,19 @@ def footer(depth, lang="en", page=None, strings=("badge.",)):
 '''
 
 
+def store_word(lang):
+    """The navbar button and the badge's first line: "Download" once the app is live (tools/config.py), "Coming soon" before.
+    main.js swaps both for Apple's badge and the translated "Download" when it runs; this is what crawlers and no-JS see."""
+    return ui(lang, "ui.download", "Download") if config.LIVE else ui(lang, "ui.comingSoon", "Coming soon")
+
+
 def store_badge(depth, lang="en", ct=None):
     """The download badge. ct is the App Store campaign name of the page (page type and language); main.js adds it to
     the store link once the app is live (tools/config.py)."""
     up = "../" * depth if lang == "en" else "/"
     ct_attr = f' data-ct="{ct}"' if ct else ""  # main.js adds the language
     return (f'<a class="store-badge" data-store-badge{ct_attr}><img src="{up}Assets/icon.png" alt="" class="store-badge__icon" width="40" height="40">'
-            f'<span class="store-badge__text"><small>{ui(lang, "ui.comingSoon", "Coming soon")}</small><strong>{ui(lang, "ui.onAppStore", "on the App Store")}</strong></span></a>')
+            f'<span class="store-badge__text"><small>{store_word(lang)}</small><strong>{ui(lang, "ui.onAppStore", "on the App Store")}</strong></span></a>')
 
 
 def breadcrumbs(items):

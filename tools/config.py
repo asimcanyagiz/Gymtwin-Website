@@ -14,7 +14,7 @@ CF_BEACON: the Cloudflare Web Analytics token (cookieless). Empty = no analytics
 "This website" section must say the site uses Cloudflare Web Analytics.
 """
 APP_STORE_ID = "6825569971"
-LIVE = False
+LIVE = True
 PROVIDER_TOKEN = ""
 CF_BEACON = ""
 
