@@ -9,7 +9,7 @@ Beast Mode.
 - **Consumer health data privacy policy:** https://gymtwins.com/consumer-health-data.html
 - **Terms of use:** https://gymtwins.com/terms.html
 - **Support:** https://gymtwins.com/contact.html
-- **App Store:** not live yet (the pages show a "coming soon" badge)
+- **App Store:** https://apps.apple.com/app/id6825569971 (`LIVE = True` in `tools/config.py`: Smart App Banner, Apple's badge in each language with `ct` campaign links, desktop QR)
 
 ## Stack
 
@@ -50,8 +50,9 @@ python3 tools/check_site.py              # CI runs this on every PR
 
 ## Going live on the App Store
 
-Set `APP_STORE_URL` at the top of `js/main.js`. Every element with `data-store-badge` then turns into
-Apple's official "Download on the App Store" badge linking to the app.
+Done on 2026-12-05: `LIVE = True` in `tools/config.py` (see its docstring). Every page then carries the Smart App Banner and
+`<meta name="gt-store">`, and `js/main.js` turns each `data-store-badge` into Apple's badge in the page's language. `PROVIDER_TOKEN`
+(App Store Connect > App Analytics > Campaigns) adds `pt` so the `ct` campaign names show up there.
 
 ## Notes
 
