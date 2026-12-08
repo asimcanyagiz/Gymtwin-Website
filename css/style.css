@@ -196,6 +196,28 @@ h1, h2, h3, h4 { font-weight: 900; line-height: 1.1; letter-spacing: -0.02em; co
     to { background-position: calc(var(--size) * var(--frames) * -1) 0; }
 }
 
+/* Ultra aura (levels 6-10): the app's sheet, nine 64x96 frames, drawn 0.92 times
+   the twin's width (like the app), behind the twin and aligned with its feet.
+   Place it in a box as wide as the twin; set --scale to the twin's scale. */
+.aura {
+    --scale: 2;
+    --aw: calc(64px * var(--scale) * 0.92);
+    position: absolute; left: 50%; bottom: 0; z-index: 0;
+    width: var(--aw);
+    height: calc(var(--aw) * 1.5);
+    transform: translateX(-50%);
+    pointer-events: none;
+    background-repeat: no-repeat;
+    background-size: auto 100%;
+    background-position: 0 0;
+    image-rendering: pixelated;
+    animation: aura-play 1350ms steps(9) infinite;
+}
+.aura[hidden] { display: none; }
+@keyframes aura-play {
+    to { background-position: calc(var(--aw) * 9 * -1) 0; }
+}
+
 /* ---------------------------------------------------------------
    6. NAVBAR
 --------------------------------------------------------------- */
@@ -302,7 +324,8 @@ h1, h2, h3, h4 { font-weight: 900; line-height: 1.1; letter-spacing: -0.02em; co
     content: ''; position: absolute; left: 0; right: 0; top: 72%; height: 4px; background: var(--border-warm);
 }
 .stage-twin { position: absolute; left: 50%; bottom: 10px; transform: translateX(-50%); z-index: 1; }
-.stage-twin .sprite { --scale: 3; }
+.stage-twin .sprite { --scale: 3; position: relative; z-index: 1; }
+.stage-twin .aura { --scale: 3; }
 .stage-tag {
     position: absolute; top: 10px; left: 10px; z-index: 2;
     padding: 2px 10px; border-radius: 10px; background: #fff; border: 2px solid var(--line);
@@ -405,6 +428,15 @@ h1, h2, h3, h4 { font-weight: 900; line-height: 1.1; letter-spacing: -0.02em; co
     background: var(--surface-warm); color: var(--orange-text); font-size: 0.75rem; font-weight: 900;
 }
 .ladder-item--top .ladder-lv { background: #fff; }
+.ladder-xp { display: block; margin-bottom: 2px; color: var(--orange-text); font-size: 0.8rem; font-weight: 900; }
+/* An Ultra twin: the Beast Mode body in an aura. The box is as high as the aura. */
+.ladder-item .twin-stack {
+    --scale: 1.5;
+    position: relative; flex-shrink: 0;
+    width: calc(64px * var(--scale));
+    height: calc(64px * var(--scale) * 0.92 * 1.5);
+}
+.ladder-item .twin-stack .sprite { position: absolute; left: 0; bottom: 0; margin: 0; z-index: 1; }
 .ladder-step h3 { font-size: 1.2rem; }
 .ladder-step p { font-size: 0.92rem; color: var(--ink-2); text-wrap: pretty; }
 
@@ -592,7 +624,7 @@ h1, h2, h3, h4 { font-weight: 900; line-height: 1.1; letter-spacing: -0.02em; co
 @media (prefers-reduced-motion: reduce) {
     html { scroll-behavior: auto; }
     /* Sprites hold their first frame; effects are skipped */
-    .sprite, .stage.is-tired .stage-zzz, .stage.is-evolving .sprite, .stage.is-evolving .stage-flash,
+    .sprite, .aura, .stage.is-tired .stage-zzz, .stage.is-evolving .sprite, .stage.is-evolving .stage-flash,
     .stage.is-shrinking .stage-twin { animation: none; }
     .reveal { opacity: 1; transform: none; transition: none; }
     .btn, .xp-fill, .navbar-menu { transition: none; }
@@ -640,7 +672,7 @@ h1, h2, h3, h4 { font-weight: 900; line-height: 1.1; letter-spacing: -0.02em; co
 
     /* Staircase: the card becomes a step that grows with the level,
        and the twin stands on top of it */
-    .ladder { max-width: none; grid-template-columns: repeat(5, 1fr); align-items: end; gap: 14px; }
+    .ladder { max-width: none; grid-template-columns: repeat(5, 1fr); align-items: end; gap: 28px 14px; }
     .ladder-item {
         display: flex; flex-direction: column; align-items: center; gap: 0;
         padding: 0; background: none; border: 0;
@@ -653,11 +685,13 @@ h1, h2, h3, h4 { font-weight: 900; line-height: 1.1; letter-spacing: -0.02em; co
     }
     .ladder-item--top { background: none; }
     .ladder-item--top .ladder-step { background: var(--surface-warm); border-color: var(--border-warm); }
-    .ladder-item:nth-child(1) { --step: 150px; }
-    .ladder-item:nth-child(2) { --step: 185px; }
-    .ladder-item:nth-child(3) { --step: 220px; }
-    .ladder-item:nth-child(4) { --step: 255px; }
-    .ladder-item:nth-child(5) { --step: 290px; }
+    .ladder-item .twin-stack { --scale: 2.25; margin-bottom: -6px; z-index: 1; }
+    /* Two staircases of five: Lv 1-5, then the Ultra levels 6-10 */
+    .ladder-item:nth-child(5n + 1) { --step: 170px; }
+    .ladder-item:nth-child(5n + 2) { --step: 205px; }
+    .ladder-item:nth-child(5n + 3) { --step: 240px; }
+    .ladder-item:nth-child(5n + 4) { --step: 275px; }
+    .ladder-item:nth-child(5n + 5) { --step: 310px; }
 
     .features-grid { grid-template-columns: repeat(3, 1fr); }
     .feature--wide { grid-column: span 3; }

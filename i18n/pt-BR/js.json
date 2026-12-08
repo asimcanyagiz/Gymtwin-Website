@@ -6,7 +6,12 @@
     "Pump inicial",
     "Dedicação Constante",
     "Modo Ferro",
-    "Modo Fera"
+    "Modo Fera",
+    "Modo Fera Ultra",
+    "Ultra 2",
+    "Ultra 3",
+    "Ultra 4",
+    "Ultra 5"
   ],
   "demo.ariaTwin": "Seu gêmeo no nível {level}, {name}",
   "demo.ariaTwinTired": "Seu gêmeo no nível {level}, {name}, com cara de cansado",

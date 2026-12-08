@@ -6,7 +6,12 @@
     "Starter-Pump",
     "Dauerbrenner",
     "Eisenmodus",
-    "Bestien-Modus"
+    "Bestien-Modus",
+    "Bestien-Modus Ultra",
+    "Ultra 2",
+    "Ultra 3",
+    "Ultra 4",
+    "Ultra 5"
   ],
   "demo.ariaTwin": "Dein Zwilling auf Level {level}, {name}",
   "demo.ariaTwinTired": "Dein Zwilling auf Level {level}, {name}, sieht müde aus",

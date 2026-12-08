@@ -28,7 +28,7 @@ const DEFAULTS = {
     "badge.alt": "Download on the App Store",
     "badge.download": "Download",
     "badge.qrAlt": "QR code: scan with your iPhone camera to get Gym Twins on the App Store",
-    "demo.levels": ["Beginner", "Starter Pump", "Consistent Grinder", "Iron Mode", "Beast Mode"],
+    "demo.levels": ["Beginner", "Starter Pump", "Consistent Grinder", "Iron Mode", "Beast Mode", "Beast Mode Ultra", "Ultra 2", "Ultra 3", "Ultra 4", "Ultra 5"],
     "demo.ariaTwin": "Your twin at level {level}, {name}",
     "demo.ariaTwinTired": "Your twin at level {level}, {name}, looking tired",
     "demo.level": "Lv {level} · {name}",
@@ -243,12 +243,19 @@ function initSmoothScroll() {
    - Fill the XP bar and the twin evolves to the next level.
    - Missing a day with a streak makes the twin tired. A workout within
      3 days brings it back; otherwise it shrinks one level (never below Lv 1).
+   - Levels 1-5 have a body each. Levels 6-10 (Beast Mode Ultra, Ultra 2-5)
+     keep the Beast Mode body and add an aura (yellow, red, blue, green,
+     purple), which is hidden while the twin is tired, like in the app.
    The demo uses 2 workouts per level so visitors can see an evolution
    quickly. Real XP comes from the minutes you train.
 --------------------------------------------------------------- */
 const LEVEL_NAMES = t('demo.levels');
-// Frames per sheet, read from the PNG widths (64px per frame)
+// Frames per sheet, read from the PNG widths (64px per frame); one entry per body (Lv 1-5)
 const SHEET_FRAMES = { idle: [6, 7, 6, 8, 6], flex: [7, 8, 5, 9, 8] };
+const BODY_MAX_LEVEL = 5;
+const MAX_LEVEL = 10;
+// Ultra auras, Lv 6 to Lv 10 (the app's order)
+const AURAS = ['yellow', 'red', 'blue', 'green', 'purple'];
 // Monday first; 2024-01-01 was a Monday
 const WEEK_DAYS = Array.from({ length: 7 }, (_, i) =>
     new Intl.DateTimeFormat(LANG, { weekday: 'long', timeZone: 'UTC' }).format(new Date(Date.UTC(2024, 0, 1 + i))));
@@ -264,6 +271,7 @@ function initTwinDemo() {
     const el = {
         stage: root.querySelector('.stage'),
         sprite: root.querySelector('.stage-twin .sprite'),
+        aura: root.querySelector('[data-demo="aura"]'),
         level: root.querySelector('[data-demo="level"]'),
         streak: root.querySelector('[data-demo="streak"]'),
         tired: root.querySelector('[data-demo="tired"]'),
@@ -281,7 +289,7 @@ function initTwinDemo() {
 
     // The whole demo state
     const state = {
-        level: 1,          // 1..5
+        level: 1,          // 1..10
         xp: 0,             // 0..100 (% of the current level's bar)
         streak: 0,
         tired: false,
@@ -296,8 +304,9 @@ function initTwinDemo() {
     function showSheet(kind) {
         sheetKind = kind;
         const lv = state.level;
-        el.sprite.style.backgroundImage = "url('/Assets/sprites/twin-lv" + lv + '-' + kind + ".png')";
-        el.sprite.style.setProperty('--frames', SHEET_FRAMES[kind][lv - 1]);
+        const body = Math.min(lv, BODY_MAX_LEVEL);
+        el.sprite.style.backgroundImage = "url('/Assets/sprites/twin-lv" + body + '-' + kind + ".png')";
+        el.sprite.style.setProperty('--frames', SHEET_FRAMES[kind][body - 1]);
         el.sprite.setAttribute('aria-label', t(state.tired ? 'demo.ariaTwinTired' : 'demo.ariaTwin', { level: lv, name: LEVEL_NAMES[lv - 1] }));
     }
 
@@ -326,8 +335,13 @@ function initTwinDemo() {
         el.tired.hidden = !state.tired;
         el.tired.textContent = tn('demo.tired', state.daysLeft);
         el.stage.classList.toggle('is-tired', state.tired);
+        const aura = state.level > BODY_MAX_LEVEL && !state.tired ? AURAS[state.level - BODY_MAX_LEVEL - 1] : null;
+        if (el.aura) {
+            el.aura.hidden = !aura;
+            if (aura) el.aura.style.backgroundImage = "url('/Assets/sprites/aura-" + aura + ".png')";
+        }
 
-        const maxed = state.level === 5;
+        const maxed = state.level === MAX_LEVEL;
         el.xpFill.style.width = (maxed ? 100 : state.xp) + '%';
         el.xpBar.setAttribute('aria-valuenow', String(maxed ? 100 : state.xp));
         el.xpLabel.textContent = maxed ? t('demo.maxLevel') : t('demo.next', { name: LEVEL_NAMES[state.level] });
@@ -391,7 +405,7 @@ function initTwinDemo() {
             msg = t('demo.logged', { n: state.streak });
         }
 
-        if (state.level < 5) {
+        if (state.level < MAX_LEVEL) {
             state.xp += XP_PER_WORKOUT;
             if (state.xp >= 100) {
                 state.level += 1;

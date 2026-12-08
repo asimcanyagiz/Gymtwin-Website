@@ -40,7 +40,7 @@
     <meta property="og:site_name" content="Gym Twins">
     <meta property="og:url" content="https://gymtwins.com/nl/">
     <meta property="og:title" content="Gym Twins: kom opdagen en je twin groeit">
-    <meta property="og:description" content="Een sportreeks-tracker met een pixelart-twin die groeit van Beginner tot Beestmodus als je traint en moe wordt als je overslaat. Download het in de App Store.">
+    <meta property="og:description" content="Een sportreeks-tracker met een pixelart-twin die groeit van Beginner tot Beestmodus Ultra als je traint en moe wordt als je overslaat. Download het in de App Store.">
     <meta property="og:image" content="https://gymtwins.com/Assets/og-image.png">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
@@ -66,7 +66,7 @@
     <title>Gym Twins: sportreeks-tracker met een pixeltwin voor iPhone</title>
 
     <!-- Structured data: who publishes the site and what the app is -->
-    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://gymtwins.com/#org","name":"Gym Twins","url":"https://gymtwins.com/","logo":"https://gymtwins.com/Assets/icon.png"},{"@type":"WebSite","@id":"https://gymtwins.com/#site","name":"Gym Twins","url":"https://gymtwins.com/","publisher":{"@id":"https://gymtwins.com/#org"}},{"@type":"MobileApplication","name":"Gym Twins","operatingSystem":"iOS 17 or later","applicationCategory":"HealthApplication","description":"Een reeks-tracker en traininglog voor iPhone. Log een training op sportdagen of een check-in op rustdagen en een pixelart-twin groeit door vijf levels.","image":"https://gymtwins.com/Assets/icon.png","url":"https://gymtwins.com/","publisher":{"@id":"https://gymtwins.com/#org"}}]}</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://gymtwins.com/#org","name":"Gym Twins","url":"https://gymtwins.com/","logo":"https://gymtwins.com/Assets/icon.png"},{"@type":"WebSite","@id":"https://gymtwins.com/#site","name":"Gym Twins","url":"https://gymtwins.com/","publisher":{"@id":"https://gymtwins.com/#org"}},{"@type":"MobileApplication","name":"Gym Twins","operatingSystem":"iOS 17 or later","applicationCategory":"HealthApplication","description":"Een reeks-tracker en traininglog voor iPhone. Log een training op sportdagen of een check-in op rustdagen en een pixelart-twin groeit door tien levels.","image":"https://gymtwins.com/Assets/icon.png","url":"https://gymtwins.com/","publisher":{"@id":"https://gymtwins.com/#org"}}]}</script>
 </head>
 <body>
     <!-- Skip link for keyboard users -->
@@ -102,7 +102,7 @@
                 <span class="hero-eyebrow"><span aria-hidden="true">🔥</span> Sportreeks-tracker voor iPhone</span>
                 <h1 class="hero-title">Kom opdagen.<br><span class="highlight">Je twin groeit.</span></h1>
                 <p class="hero-subtitle">
-                    Gym Twins maakt van je trainingsschema een dagelijkse reeks. Log een training op sportdagen, check in op rustdagen en je pixeltwin gaat van Beginner naar Beestmodus. Sla te vaak over en hij raakt moe en krimpt weer. <strong>Een paar tikken per dag houden hem sterk.</strong>
+                    Gym Twins maakt van je trainingsschema een dagelijkse reeks. Log een training op sportdagen, check in op rustdagen en je pixeltwin gaat van Beginner naar Beestmodus Ultra. Sla te vaak over en hij raakt moe en krimpt weer. <strong>Een paar tikken per dag houden hem sterk.</strong>
                 </p>
                 <div class="hero-cta">
                     <!-- Store badge placeholder: js/main.js turns it into Apple's badge once APP_STORE_URL is set -->
@@ -126,6 +126,7 @@
                     <span class="stage-tag">Jouw twin</span>
                     <span class="stage-zzz" aria-hidden="true">💤</span>
                     <div class="stage-twin">
+                        <span class="aura" data-demo="aura" aria-hidden="true" hidden></span>
                         <div class="sprite" role="img" aria-label="Je twin op level 1, Beginner"
                              style="background-image: url('/Assets/sprites/twin-lv1-idle.png'); --frames: 6;"></div>
                     </div>
@@ -170,8 +171,8 @@
     <section class="section levels" id="levels">
         <div class="container">
             <header class="section-head">
-                <span class="section-kicker">Vijf levels</span>
-                <h2 class="section-title">Eén twin. Vijf vormen.</h2>
+                <span class="section-kicker">Tien levels</span>
+                <h2 class="section-title">Eén twin. Tien vormen.</h2>
                 <p class="section-subtitle">
                     Trainingen leveren XP op voor de minuten die je traint. Vul de balk en je twin evolueert in een scène op volledig scherm. Ervaren sporters kunnen een of twee levels hoger beginnen.
                 </p>
@@ -184,6 +185,7 @@
                     <div class="ladder-step">
                         <span class="ladder-lv">Lv 1</span>
                         <h3>Beginner</h3>
+                        <span class="ladder-xp">0 XP</span>
                         <p>Dag één. Iedereen begint ergens.</p>
                     </div>
                 </li>
@@ -193,6 +195,7 @@
                     <div class="ladder-step">
                         <span class="ladder-lv">Lv 2</span>
                         <h3>Startpomp</h3>
+                        <span class="ladder-xp">300 XP</span>
                         <p>Na de eerste weken begint het opdagen zichtbaar te worden.</p>
                     </div>
                 </li>
@@ -202,6 +205,7 @@
                     <div class="ladder-step">
                         <span class="ladder-lv">Lv 3</span>
                         <h3>Constante doorzetter</h3>
+                        <span class="ladder-xp">1.200 XP</span>
                         <p>Trainen is nu een gewoonte.</p>
                     </div>
                 </li>
@@ -211,20 +215,87 @@
                     <div class="ladder-step">
                         <span class="ladder-lv">Lv 4</span>
                         <h3>IJzermodus</h3>
+                        <span class="ladder-xp">3.000 XP</span>
                         <p>Maanden van gestaag werk.</p>
                     </div>
                 </li>
-                <li class="ladder-item ladder-item--top">
+                <li class="ladder-item">
                     <div class="sprite" role="img" aria-label="Twin van level 5, Beestmodus"
                          style="background-image: url('/Assets/sprites/twin-lv5-idle.png'); --frames: 6;"></div>
                     <div class="ladder-step">
                         <span class="ladder-lv">Lv 5</span>
                         <h3>Beestmodus</h3>
-                        <p>Het lange spel, helemaal uitbetaald.</p>
+                        <span class="ladder-xp">6.000 XP</span>
+                        <p>Het lange spel, uitbetaald.</p>
+                    </div>
+                </li>
+                <li class="ladder-item ladder-item--ultra">
+                    <div class="twin-stack">
+                        <span class="aura" aria-hidden="true" style="background-image: url('/Assets/sprites/aura-yellow.png');"></span>
+                        <div class="sprite" role="img" aria-label="Twin van level 6, Beestmodus Ultra, gele aura"
+                         style="background-image: url('/Assets/sprites/twin-lv5-idle.png'); --frames: 6;"></div>
+                    </div>
+                    <div class="ladder-step">
+                        <span class="ladder-lv">Lv 6</span>
+                        <h3>Beestmodus Ultra</h3>
+                        <span class="ladder-xp">9.000 XP</span>
+                        <p>Beestmodus, nu met een gele aura.</p>
+                    </div>
+                </li>
+                <li class="ladder-item ladder-item--ultra">
+                    <div class="twin-stack">
+                        <span class="aura" aria-hidden="true" style="background-image: url('/Assets/sprites/aura-red.png');"></span>
+                        <div class="sprite" role="img" aria-label="Twin van level 7, Ultra 2, rode aura"
+                         style="background-image: url('/Assets/sprites/twin-lv5-idle.png'); --frames: 6;"></div>
+                    </div>
+                    <div class="ladder-step">
+                        <span class="ladder-lv">Lv 7</span>
+                        <h3>Ultra 2</h3>
+                        <span class="ladder-xp">12.500 XP</span>
+                        <p>De aura wordt rood.</p>
+                    </div>
+                </li>
+                <li class="ladder-item ladder-item--ultra">
+                    <div class="twin-stack">
+                        <span class="aura" aria-hidden="true" style="background-image: url('/Assets/sprites/aura-blue.png');"></span>
+                        <div class="sprite" role="img" aria-label="Twin van level 8, Ultra 3, blauwe aura"
+                         style="background-image: url('/Assets/sprites/twin-lv5-idle.png'); --frames: 6;"></div>
+                    </div>
+                    <div class="ladder-step">
+                        <span class="ladder-lv">Lv 8</span>
+                        <h3>Ultra 3</h3>
+                        <span class="ladder-xp">16.500 XP</span>
+                        <p>De aura wordt blauw.</p>
+                    </div>
+                </li>
+                <li class="ladder-item ladder-item--ultra">
+                    <div class="twin-stack">
+                        <span class="aura" aria-hidden="true" style="background-image: url('/Assets/sprites/aura-green.png');"></span>
+                        <div class="sprite" role="img" aria-label="Twin van level 9, Ultra 4, groene aura"
+                         style="background-image: url('/Assets/sprites/twin-lv5-idle.png'); --frames: 6;"></div>
+                    </div>
+                    <div class="ladder-step">
+                        <span class="ladder-lv">Lv 9</span>
+                        <h3>Ultra 4</h3>
+                        <span class="ladder-xp">21.000 XP</span>
+                        <p>De aura wordt groen.</p>
+                    </div>
+                </li>
+                <li class="ladder-item ladder-item--top ladder-item--ultra">
+                    <div class="twin-stack">
+                        <span class="aura" aria-hidden="true" style="background-image: url('/Assets/sprites/aura-purple.png');"></span>
+                        <div class="sprite" role="img" aria-label="Twin van level 10, Ultra 5, paarse aura"
+                         style="background-image: url('/Assets/sprites/twin-lv5-idle.png'); --frames: 6;"></div>
+                    </div>
+                    <div class="ladder-step">
+                        <span class="ladder-lv">Lv 10</span>
+                        <h3>Ultra 5</h3>
+                        <span class="ladder-xp">26.000 XP</span>
+                        <p>De aura wordt paars. Het hoogste level.</p>
                     </div>
                 </li>
             </ol>
-            <p class="levels-note">Elk level brengt zes nieuwe bewegingen waarmee je twin kan pronken.</p>
+            <p class="levels-note">Tot en met Beestmodus brengt elk level zes nieuwe bewegingen waarmee je twin kan pronken. De Ultra-levels houden het lichaam van Beestmodus en krijgen een aura erbij.</p>
         </div>
     </section>
 
@@ -491,7 +562,7 @@
     </footer>
 
     <!-- Scripts -->
-    <script id="gt-i18n" type="application/json">{"badge.download": "Downloaden", "badge.qrAlt": "QR-code: scan met de camera van je iPhone om Gym Twins in de App Store te halen", "badge.aria": "Download Gym Twins in de App Store", "badge.alt": "Download in de App Store", "demo.levels": ["Beginner", "Startpomp", "Constante doorzetter", "IJzermodus", "Beestmodus"], "demo.ariaTwin": "Je twin op level {level}, {name}", "demo.ariaTwinTired": "Je twin op level {level}, {name}, ziet er moe uit", "demo.level": "Lv {level} · {name}", "demo.streakAria.one": "Reeks: {n} dag", "demo.streakAria.other": "Reeks: {n} dagen", "demo.tired.one": "💤 Moe · nog {n} dag", "demo.tired.other": "💤 Moe · nog {n} dagen", "demo.maxLevel": "Maxlevel", "demo.next": "Volgende: {name}", "demo.today": "Vandaag: {day} · {kind}", "demo.gymDay": "sportdag", "demo.restDay": "rustdag", "demo.noShrink": "Drie dagen zonder training. Je twin is al Beginner, dus hij kan niet verder krimpen.", "demo.shrank": "Drie dagen zonder training. Je twin is gekrompen naar Lv {level} {name}.", "demo.recovered": "Training gelogd. Je twin is hersteld en houdt zijn level. Reeks: {n}.", "demo.logged": "Training gelogd. +XP, en je reeks staat op {n}.", "demo.recoveredEvolved": "Hersteld en geëvolueerd! Je twin is nu Lv {level} {name}.", "demo.evolved": "Evolutie! Je twin is nu Lv {level} {name}.", "demo.checkedIn": "Rustdag ingecheckt. Reeks: {n}.", "demo.checkedInTired": "Rustdag ingecheckt. Reeks: {n}. Nog steeds moe: alleen een training brengt hem terug.", "demo.missedAgain.one": "Weer een gemiste dag. Log binnen {n} dag een training, anders krimpt je twin.", "demo.missedAgain.other": "Weer een gemiste dag. Log binnen {n} dagen een training, anders krimpt je twin.", "demo.broken": "Reeks gebroken. Je twin is moe. Een training in de komende 3 dagen brengt hem terug.", "demo.nothing": "Nog niets te verliezen. Start een reeks met je volgende training of check-in."}</script>
+    <script id="gt-i18n" type="application/json">{"badge.download": "Downloaden", "badge.qrAlt": "QR-code: scan met de camera van je iPhone om Gym Twins in de App Store te halen", "badge.aria": "Download Gym Twins in de App Store", "badge.alt": "Download in de App Store", "demo.levels": ["Beginner", "Startpomp", "Constante doorzetter", "IJzermodus", "Beestmodus", "Beestmodus Ultra", "Ultra 2", "Ultra 3", "Ultra 4", "Ultra 5"], "demo.ariaTwin": "Je twin op level {level}, {name}", "demo.ariaTwinTired": "Je twin op level {level}, {name}, ziet er moe uit", "demo.level": "Lv {level} · {name}", "demo.streakAria.one": "Reeks: {n} dag", "demo.streakAria.other": "Reeks: {n} dagen", "demo.tired.one": "💤 Moe · nog {n} dag", "demo.tired.other": "💤 Moe · nog {n} dagen", "demo.maxLevel": "Maxlevel", "demo.next": "Volgende: {name}", "demo.today": "Vandaag: {day} · {kind}", "demo.gymDay": "sportdag", "demo.restDay": "rustdag", "demo.noShrink": "Drie dagen zonder training. Je twin is al Beginner, dus hij kan niet verder krimpen.", "demo.shrank": "Drie dagen zonder training. Je twin is gekrompen naar Lv {level} {name}.", "demo.recovered": "Training gelogd. Je twin is hersteld en houdt zijn level. Reeks: {n}.", "demo.logged": "Training gelogd. +XP, en je reeks staat op {n}.", "demo.recoveredEvolved": "Hersteld en geëvolueerd! Je twin is nu Lv {level} {name}.", "demo.evolved": "Evolutie! Je twin is nu Lv {level} {name}.", "demo.checkedIn": "Rustdag ingecheckt. Reeks: {n}.", "demo.checkedInTired": "Rustdag ingecheckt. Reeks: {n}. Nog steeds moe: alleen een training brengt hem terug.", "demo.missedAgain.one": "Weer een gemiste dag. Log binnen {n} dag een training, anders krimpt je twin.", "demo.missedAgain.other": "Weer een gemiste dag. Log binnen {n} dagen een training, anders krimpt je twin.", "demo.broken": "Reeks gebroken. Je twin is moe. Een training in de komende 3 dagen brengt hem terug.", "demo.nothing": "Nog niets te verliezen. Start een reeks met je volgende training of check-in."}</script>
     <script src="/js/main.js"></script>
 </body>
 </html>

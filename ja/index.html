@@ -40,7 +40,7 @@
     <meta property="og:site_name" content="Gym Twins">
     <meta property="og:url" content="https://gymtwins.com/ja/">
     <meta property="og:title" content="Gym Twins：通うほど、ツインが育つ">
-    <meta property="og:description" content="トレーニングすると初級からビーストモードまで育ち、サボると疲れてしまうピクセルアートのツインがいる、ジム連続記録トラッカー。App Storeでダウンロード。">
+    <meta property="og:description" content="トレーニングすると初級からビーストモード・ウルトラまで育ち、サボると疲れてしまうピクセルアートのツインがいる、ジム連続記録トラッカー。App Storeでダウンロード。">
     <meta property="og:image" content="https://gymtwins.com/Assets/og-image.png">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
@@ -66,7 +66,7 @@
     <title>Gym Twins：ピクセルツインで続くジム連続記録アプリ</title>
 
     <!-- Structured data: who publishes the site and what the app is -->
-    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://gymtwins.com/#org","name":"Gym Twins","url":"https://gymtwins.com/","logo":"https://gymtwins.com/Assets/icon.png"},{"@type":"WebSite","@id":"https://gymtwins.com/#site","name":"Gym Twins","url":"https://gymtwins.com/","publisher":{"@id":"https://gymtwins.com/#org"}},{"@type":"MobileApplication","name":"Gym Twins","operatingSystem":"iOS 17 or later","applicationCategory":"HealthApplication","description":"iPhone向けのジム連続記録トラッカー兼ワークアウト記録アプリ。ジムの日はワークアウト、休息日はチェックインを記録すると、ピクセルツインが5段階で育ちます。","image":"https://gymtwins.com/Assets/icon.png","url":"https://gymtwins.com/","publisher":{"@id":"https://gymtwins.com/#org"}}]}</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://gymtwins.com/#org","name":"Gym Twins","url":"https://gymtwins.com/","logo":"https://gymtwins.com/Assets/icon.png"},{"@type":"WebSite","@id":"https://gymtwins.com/#site","name":"Gym Twins","url":"https://gymtwins.com/","publisher":{"@id":"https://gymtwins.com/#org"}},{"@type":"MobileApplication","name":"Gym Twins","operatingSystem":"iOS 17 or later","applicationCategory":"HealthApplication","description":"iPhone向けのジム連続記録トラッカー兼ワークアウト記録アプリ。ジムの日はワークアウト、休息日はチェックインを記録すると、ピクセルツインが10段階で育ちます。","image":"https://gymtwins.com/Assets/icon.png","url":"https://gymtwins.com/","publisher":{"@id":"https://gymtwins.com/#org"}}]}</script>
 </head>
 <body>
     <!-- Skip link for keyboard users -->
@@ -102,7 +102,7 @@
                 <span class="hero-eyebrow"><span aria-hidden="true">🔥</span> iPhone向けジム連続記録トラッカー</span>
                 <h1 class="hero-title">通えば、<br><span class="highlight">ツインが育つ。</span></h1>
                 <p class="hero-subtitle">
-                    Gym Twinsは、トレーニング計画を毎日の連続記録に変えます。ジムの日はワークアウトを記録し、休息日はチェックイン。ピクセルツインが初級からビーストモードまで成長します。サボりすぎると疲れて、小さくなってしまいます。<strong>1日数タップで、強さをキープ。</strong>
+                    Gym Twinsは、トレーニング計画を毎日の連続記録に変えます。ジムの日はワークアウトを記録し、休息日はチェックイン。ピクセルツインが初級からビーストモード・ウルトラまで成長します。サボりすぎると疲れて、小さくなってしまいます。<strong>1日数タップで、強さをキープ。</strong>
                 </p>
                 <div class="hero-cta">
                     <!-- Store badge placeholder: js/main.js turns it into Apple's badge once APP_STORE_URL is set -->
@@ -126,6 +126,7 @@
                     <span class="stage-tag">あなたのツイン</span>
                     <span class="stage-zzz" aria-hidden="true">💤</span>
                     <div class="stage-twin">
+                        <span class="aura" data-demo="aura" aria-hidden="true" hidden></span>
                         <div class="sprite" role="img" aria-label="レベル1のツイン、初級"
                              style="background-image: url('/Assets/sprites/twin-lv1-idle.png'); --frames: 6;"></div>
                     </div>
@@ -170,8 +171,8 @@
     <section class="section levels" id="levels">
         <div class="container">
             <header class="section-head">
-                <span class="section-kicker">5つのレベル</span>
-                <h2 class="section-title">1匹のツイン。5つの姿。</h2>
+                <span class="section-kicker">10のレベル</span>
+                <h2 class="section-title">1匹のツイン。10の姿。</h2>
                 <p class="section-subtitle">
                     ワークアウトはトレーニングした時間に応じてXPがたまります。バーが満たされると、ツインがフルスクリーンの演出で進化します。経験者は1〜2レベル上から始められます。
                 </p>
@@ -184,6 +185,7 @@
                     <div class="ladder-step">
                         <span class="ladder-lv">Lv 1</span>
                         <h3>初級</h3>
+                        <span class="ladder-xp">0 XP</span>
                         <p>初日です。誰でも最初はここから。</p>
                     </div>
                 </li>
@@ -193,6 +195,7 @@
                     <div class="ladder-step">
                         <span class="ladder-lv">Lv 2</span>
                         <h3>スターターパンプ</h3>
+                        <span class="ladder-xp">300 XP</span>
                         <p>通い始めて数週間。体に変化が出てきます。</p>
                     </div>
                 </li>
@@ -202,6 +205,7 @@
                     <div class="ladder-step">
                         <span class="ladder-lv">Lv 3</span>
                         <h3>コツコツ継続者</h3>
+                        <span class="ladder-xp">1,200 XP</span>
                         <p>トレーニングはもう習慣です。</p>
                     </div>
                 </li>
@@ -211,20 +215,87 @@
                     <div class="ladder-step">
                         <span class="ladder-lv">Lv 4</span>
                         <h3>アイアンモード</h3>
+                        <span class="ladder-xp">3,000 XP</span>
                         <p>何か月も続けてきた成果です。</p>
                     </div>
                 </li>
-                <li class="ladder-item ladder-item--top">
+                <li class="ladder-item">
                     <div class="sprite" role="img" aria-label="レベル5のツイン、ビーストモード"
                          style="background-image: url('/Assets/sprites/twin-lv5-idle.png'); --frames: 6;"></div>
                     <div class="ladder-step">
                         <span class="ladder-lv">Lv 5</span>
                         <h3>ビーストモード</h3>
-                        <p>長く続けた努力が、ついに実を結びました。</p>
+                        <span class="ladder-xp">6,000 XP</span>
+                        <p>長く続けた努力が、実を結びました。</p>
+                    </div>
+                </li>
+                <li class="ladder-item ladder-item--ultra">
+                    <div class="twin-stack">
+                        <span class="aura" aria-hidden="true" style="background-image: url('/Assets/sprites/aura-yellow.png');"></span>
+                        <div class="sprite" role="img" aria-label="レベル6のツイン、ビーストモード・ウルトラ、イエローのオーラ"
+                         style="background-image: url('/Assets/sprites/twin-lv5-idle.png'); --frames: 6;"></div>
+                    </div>
+                    <div class="ladder-step">
+                        <span class="ladder-lv">Lv 6</span>
+                        <h3>ビーストモード・ウルトラ</h3>
+                        <span class="ladder-xp">9,000 XP</span>
+                        <p>ビーストモードに、イエローのオーラが加わります。</p>
+                    </div>
+                </li>
+                <li class="ladder-item ladder-item--ultra">
+                    <div class="twin-stack">
+                        <span class="aura" aria-hidden="true" style="background-image: url('/Assets/sprites/aura-red.png');"></span>
+                        <div class="sprite" role="img" aria-label="レベル7のツイン、ウルトラ2、レッドのオーラ"
+                         style="background-image: url('/Assets/sprites/twin-lv5-idle.png'); --frames: 6;"></div>
+                    </div>
+                    <div class="ladder-step">
+                        <span class="ladder-lv">Lv 7</span>
+                        <h3>ウルトラ2</h3>
+                        <span class="ladder-xp">12,500 XP</span>
+                        <p>オーラがレッドに変わります。</p>
+                    </div>
+                </li>
+                <li class="ladder-item ladder-item--ultra">
+                    <div class="twin-stack">
+                        <span class="aura" aria-hidden="true" style="background-image: url('/Assets/sprites/aura-blue.png');"></span>
+                        <div class="sprite" role="img" aria-label="レベル8のツイン、ウルトラ3、ブルーのオーラ"
+                         style="background-image: url('/Assets/sprites/twin-lv5-idle.png'); --frames: 6;"></div>
+                    </div>
+                    <div class="ladder-step">
+                        <span class="ladder-lv">Lv 8</span>
+                        <h3>ウルトラ3</h3>
+                        <span class="ladder-xp">16,500 XP</span>
+                        <p>オーラがブルーに変わります。</p>
+                    </div>
+                </li>
+                <li class="ladder-item ladder-item--ultra">
+                    <div class="twin-stack">
+                        <span class="aura" aria-hidden="true" style="background-image: url('/Assets/sprites/aura-green.png');"></span>
+                        <div class="sprite" role="img" aria-label="レベル9のツイン、ウルトラ4、グリーンのオーラ"
+                         style="background-image: url('/Assets/sprites/twin-lv5-idle.png'); --frames: 6;"></div>
+                    </div>
+                    <div class="ladder-step">
+                        <span class="ladder-lv">Lv 9</span>
+                        <h3>ウルトラ4</h3>
+                        <span class="ladder-xp">21,000 XP</span>
+                        <p>オーラがグリーンに変わります。</p>
+                    </div>
+                </li>
+                <li class="ladder-item ladder-item--top ladder-item--ultra">
+                    <div class="twin-stack">
+                        <span class="aura" aria-hidden="true" style="background-image: url('/Assets/sprites/aura-purple.png');"></span>
+                        <div class="sprite" role="img" aria-label="レベル10のツイン、ウルトラ5、パープルのオーラ"
+                         style="background-image: url('/Assets/sprites/twin-lv5-idle.png'); --frames: 6;"></div>
+                    </div>
+                    <div class="ladder-step">
+                        <span class="ladder-lv">Lv 10</span>
+                        <h3>ウルトラ5</h3>
+                        <span class="ladder-xp">26,000 XP</span>
+                        <p>オーラがパープルに変わります。最高レベルです。</p>
                     </div>
                 </li>
             </ol>
-            <p class="levels-note">レベルが上がるたびに、ツインが披露する新しい技が6つ増えます。</p>
+            <p class="levels-note">ビーストモードまでは、レベルが上がるたびにツインが披露する新しい技が6つ増えます。ウルトラのレベルはビーストモードの体のまま、オーラが加わります。</p>
         </div>
     </section>
 
@@ -491,7 +562,7 @@
     </footer>
 
     <!-- Scripts -->
-    <script id="gt-i18n" type="application/json">{"badge.download": "ダウンロード", "badge.qrAlt": "QRコード：iPhoneのカメラで読み取って、App StoreでGym Twinsを入手", "badge.aria": "App StoreでGym Twinsをダウンロード", "badge.alt": "App Storeでダウンロード", "demo.levels": ["初級", "スターターパンプ", "コツコツ継続者", "アイアンモード", "ビーストモード"], "demo.ariaTwin": "レベル{level}のツイン、{name}", "demo.ariaTwinTired": "レベル{level}のツイン、{name}、疲れています", "demo.level": "Lv {level} · {name}", "demo.streakAria.one": "連続記録：{n}日", "demo.streakAria.other": "連続記録：{n}日", "demo.tired.one": "💤 疲れ気味 · 残り{n}日", "demo.tired.other": "💤 疲れ気味 · 残り{n}日", "demo.maxLevel": "最高レベル", "demo.next": "次：{name}", "demo.today": "今日：{day} · {kind}", "demo.gymDay": "ジムの日", "demo.restDay": "休息日", "demo.noShrink": "3日間ワークアウトなし。ツインはすでに初級なので、これ以上は小さくなりません。", "demo.shrank": "3日間ワークアウトなし。ツインはLv {level}の{name}に戻りました。", "demo.recovered": "ワークアウトを記録しました。ツインは元気を取り戻し、レベルもそのままです。連続記録：{n}日。", "demo.logged": "ワークアウトを記録しました。XPを獲得し、連続記録は{n}日です。", "demo.recoveredEvolved": "元気を取り戻して進化しました。ツインはLv {level}の{name}になりました。", "demo.evolved": "進化しました。ツインはLv {level}の{name}になりました。", "demo.checkedIn": "休息日にチェックインしました。連続記録：{n}日。", "demo.checkedInTired": "休息日にチェックインしました。連続記録：{n}日。まだ疲れています。元気になるのはワークアウトだけです。", "demo.missedAgain.one": "また休んでしまいました。{n}日以内にワークアウトを記録しないと、ツインが小さくなります。", "demo.missedAgain.other": "また休んでしまいました。{n}日以内にワークアウトを記録しないと、ツインが小さくなります。", "demo.broken": "連続記録が途切れ、ツインが疲れています。3日以内にワークアウトをすれば元気になります。", "demo.nothing": "まだ失うものはありません。次のワークアウトかチェックインで連続記録を始めましょう。"}</script>
+    <script id="gt-i18n" type="application/json">{"badge.download": "ダウンロード", "badge.qrAlt": "QRコード：iPhoneのカメラで読み取って、App StoreでGym Twinsを入手", "badge.aria": "App StoreでGym Twinsをダウンロード", "badge.alt": "App Storeでダウンロード", "demo.levels": ["初級", "スターターパンプ", "コツコツ継続者", "アイアンモード", "ビーストモード", "ビーストモード・ウルトラ", "ウルトラ2", "ウルトラ3", "ウルトラ4", "ウルトラ5"], "demo.ariaTwin": "レベル{level}のツイン、{name}", "demo.ariaTwinTired": "レベル{level}のツイン、{name}、疲れています", "demo.level": "Lv {level} · {name}", "demo.streakAria.one": "連続記録：{n}日", "demo.streakAria.other": "連続記録：{n}日", "demo.tired.one": "💤 疲れ気味 · 残り{n}日", "demo.tired.other": "💤 疲れ気味 · 残り{n}日", "demo.maxLevel": "最高レベル", "demo.next": "次：{name}", "demo.today": "今日：{day} · {kind}", "demo.gymDay": "ジムの日", "demo.restDay": "休息日", "demo.noShrink": "3日間ワークアウトなし。ツインはすでに初級なので、これ以上は小さくなりません。", "demo.shrank": "3日間ワークアウトなし。ツインはLv {level}の{name}に戻りました。", "demo.recovered": "ワークアウトを記録しました。ツインは元気を取り戻し、レベルもそのままです。連続記録：{n}日。", "demo.logged": "ワークアウトを記録しました。XPを獲得し、連続記録は{n}日です。", "demo.recoveredEvolved": "元気を取り戻して進化しました。ツインはLv {level}の{name}になりました。", "demo.evolved": "進化しました。ツインはLv {level}の{name}になりました。", "demo.checkedIn": "休息日にチェックインしました。連続記録：{n}日。", "demo.checkedInTired": "休息日にチェックインしました。連続記録：{n}日。まだ疲れています。元気になるのはワークアウトだけです。", "demo.missedAgain.one": "また休んでしまいました。{n}日以内にワークアウトを記録しないと、ツインが小さくなります。", "demo.missedAgain.other": "また休んでしまいました。{n}日以内にワークアウトを記録しないと、ツインが小さくなります。", "demo.broken": "連続記録が途切れ、ツインが疲れています。3日以内にワークアウトをすれば元気になります。", "demo.nothing": "まだ失うものはありません。次のワークアウトかチェックインで連続記録を始めましょう。"}</script>
     <script src="/js/main.js"></script>
 </body>
 </html>

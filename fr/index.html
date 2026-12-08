@@ -40,7 +40,7 @@
     <meta property="og:site_name" content="Gym Twins">
     <meta property="og:url" content="https://gymtwins.com/fr/">
     <meta property="og:title" content="Gym Twins : tu t’entraînes, ton jumeau grandit">
-    <meta property="og:description" content="Un suivi de série avec un jumeau en pixel art qui grandit de Débutant à Beast Mode quand tu t’entraînes et se fatigue si tu sautes. Télécharge-le sur l’App Store.">
+    <meta property="og:description" content="Un suivi de série avec un jumeau en pixel art qui grandit de Débutant à Beast Mode Ultra quand tu t’entraînes et se fatigue si tu sautes. Télécharge-le sur l’App Store.">
     <meta property="og:image" content="https://gymtwins.com/Assets/og-image.png">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
@@ -66,7 +66,7 @@
     <title>Gym Twins : suivi de série de salle avec jumeau pixel</title>
 
     <!-- Structured data: who publishes the site and what the app is -->
-    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://gymtwins.com/#org","name":"Gym Twins","url":"https://gymtwins.com/","logo":"https://gymtwins.com/Assets/icon.png"},{"@type":"WebSite","@id":"https://gymtwins.com/#site","name":"Gym Twins","url":"https://gymtwins.com/","publisher":{"@id":"https://gymtwins.com/#org"}},{"@type":"MobileApplication","name":"Gym Twins","operatingSystem":"iOS 17 or later","applicationCategory":"HealthApplication","description":"Suivi de série et carnet d’entraînement pour iPhone. Une séance les jours de salle, un check-in les jours de repos : ton jumeau pixel évolue sur cinq niveaux.","image":"https://gymtwins.com/Assets/icon.png","url":"https://gymtwins.com/","publisher":{"@id":"https://gymtwins.com/#org"}}]}</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://gymtwins.com/#org","name":"Gym Twins","url":"https://gymtwins.com/","logo":"https://gymtwins.com/Assets/icon.png"},{"@type":"WebSite","@id":"https://gymtwins.com/#site","name":"Gym Twins","url":"https://gymtwins.com/","publisher":{"@id":"https://gymtwins.com/#org"}},{"@type":"MobileApplication","name":"Gym Twins","operatingSystem":"iOS 17 or later","applicationCategory":"HealthApplication","description":"Suivi de série et carnet d’entraînement pour iPhone. Une séance les jours de salle, un check-in les jours de repos : ton jumeau pixel évolue sur dix niveaux.","image":"https://gymtwins.com/Assets/icon.png","url":"https://gymtwins.com/","publisher":{"@id":"https://gymtwins.com/#org"}}]}</script>
 </head>
 <body>
     <!-- Skip link for keyboard users -->
@@ -102,7 +102,7 @@
                 <span class="hero-eyebrow"><span aria-hidden="true">🔥</span> Suivi de série de salle pour iPhone</span>
                 <h1 class="hero-title">Viens t’entraîner.<br><span class="highlight">Ton jumeau grandit.</span></h1>
                 <p class="hero-subtitle">
-                    Gym Twins transforme ton programme en série de jours quotidienne. Note une séance les jours de salle, fais un check-in les jours de repos, et ton jumeau pixel monte de niveau, de Débutant à Beast Mode. Si tu sautes trop de séances, il se fatigue, puis rétrécit. <strong>Quelques touches par jour pour le garder en forme.</strong>
+                    Gym Twins transforme ton programme en série de jours quotidienne. Note une séance les jours de salle, fais un check-in les jours de repos, et ton jumeau pixel monte de niveau, de Débutant à Beast Mode Ultra. Si tu sautes trop de séances, il se fatigue, puis rétrécit. <strong>Quelques touches par jour pour le garder en forme.</strong>
                 </p>
                 <div class="hero-cta">
                     <!-- Store badge placeholder: js/main.js turns it into Apple's badge once APP_STORE_URL is set -->
@@ -126,6 +126,7 @@
                     <span class="stage-tag">Ton jumeau</span>
                     <span class="stage-zzz" aria-hidden="true">💤</span>
                     <div class="stage-twin">
+                        <span class="aura" data-demo="aura" aria-hidden="true" hidden></span>
                         <div class="sprite" role="img" aria-label="Ton jumeau au niveau 1, Débutant"
                              style="background-image: url('/Assets/sprites/twin-lv1-idle.png'); --frames: 6;"></div>
                     </div>
@@ -170,8 +171,8 @@
     <section class="section levels" id="levels">
         <div class="container">
             <header class="section-head">
-                <span class="section-kicker">Cinq niveaux</span>
-                <h2 class="section-title">Un jumeau. Cinq formes.</h2>
+                <span class="section-kicker">Dix niveaux</span>
+                <h2 class="section-title">Un jumeau. Dix formes.</h2>
                 <p class="section-subtitle">
                     Tes séances rapportent de l’XP selon les minutes d’entraînement. Remplis la barre et ton jumeau évolue dans une scène plein écran. Les sportifs expérimentés peuvent démarrer un ou deux niveaux plus haut.
                 </p>
@@ -184,6 +185,7 @@
                     <div class="ladder-step">
                         <span class="ladder-lv">Niv. 1</span>
                         <h3>Débutant</h3>
+                        <span class="ladder-xp">0 XP</span>
                         <p>Jour un. Tout le monde commence quelque part.</p>
                     </div>
                 </li>
@@ -193,6 +195,7 @@
                     <div class="ladder-step">
                         <span class="ladder-lv">Niv. 2</span>
                         <h3>Premier pump</h3>
+                        <span class="ladder-xp">300 XP</span>
                         <p>Les premières semaines de régularité commencent à se voir.</p>
                     </div>
                 </li>
@@ -202,6 +205,7 @@
                     <div class="ladder-step">
                         <span class="ladder-lv">Niv. 3</span>
                         <h3>Bosseur régulier</h3>
+                        <span class="ladder-xp">1 200 XP</span>
                         <p>S’entraîner est devenu une habitude.</p>
                     </div>
                 </li>
@@ -211,20 +215,87 @@
                     <div class="ladder-step">
                         <span class="ladder-lv">Niv. 4</span>
                         <h3>Iron Mode</h3>
+                        <span class="ladder-xp">3 000 XP</span>
                         <p>Des mois de travail régulier.</p>
                     </div>
                 </li>
-                <li class="ladder-item ladder-item--top">
+                <li class="ladder-item">
                     <div class="sprite" role="img" aria-label="Jumeau niveau 5, Beast Mode"
                          style="background-image: url('/Assets/sprites/twin-lv5-idle.png'); --frames: 6;"></div>
                     <div class="ladder-step">
                         <span class="ladder-lv">Niv. 5</span>
                         <h3>Beast Mode</h3>
-                        <p>Le long terme, enfin récompensé.</p>
+                        <span class="ladder-xp">6 000 XP</span>
+                        <p>Le long terme, récompensé.</p>
+                    </div>
+                </li>
+                <li class="ladder-item ladder-item--ultra">
+                    <div class="twin-stack">
+                        <span class="aura" aria-hidden="true" style="background-image: url('/Assets/sprites/aura-yellow.png');"></span>
+                        <div class="sprite" role="img" aria-label="Jumeau niveau 6, Beast Mode Ultra, aura jaune"
+                         style="background-image: url('/Assets/sprites/twin-lv5-idle.png'); --frames: 6;"></div>
+                    </div>
+                    <div class="ladder-step">
+                        <span class="ladder-lv">Niv. 6</span>
+                        <h3>Beast Mode Ultra</h3>
+                        <span class="ladder-xp">9 000 XP</span>
+                        <p>Beast Mode, maintenant avec une aura jaune.</p>
+                    </div>
+                </li>
+                <li class="ladder-item ladder-item--ultra">
+                    <div class="twin-stack">
+                        <span class="aura" aria-hidden="true" style="background-image: url('/Assets/sprites/aura-red.png');"></span>
+                        <div class="sprite" role="img" aria-label="Jumeau niveau 7, Ultra 2, aura rouge"
+                         style="background-image: url('/Assets/sprites/twin-lv5-idle.png'); --frames: 6;"></div>
+                    </div>
+                    <div class="ladder-step">
+                        <span class="ladder-lv">Niv. 7</span>
+                        <h3>Ultra 2</h3>
+                        <span class="ladder-xp">12 500 XP</span>
+                        <p>L’aura devient rouge.</p>
+                    </div>
+                </li>
+                <li class="ladder-item ladder-item--ultra">
+                    <div class="twin-stack">
+                        <span class="aura" aria-hidden="true" style="background-image: url('/Assets/sprites/aura-blue.png');"></span>
+                        <div class="sprite" role="img" aria-label="Jumeau niveau 8, Ultra 3, aura bleue"
+                         style="background-image: url('/Assets/sprites/twin-lv5-idle.png'); --frames: 6;"></div>
+                    </div>
+                    <div class="ladder-step">
+                        <span class="ladder-lv">Niv. 8</span>
+                        <h3>Ultra 3</h3>
+                        <span class="ladder-xp">16 500 XP</span>
+                        <p>L’aura devient bleue.</p>
+                    </div>
+                </li>
+                <li class="ladder-item ladder-item--ultra">
+                    <div class="twin-stack">
+                        <span class="aura" aria-hidden="true" style="background-image: url('/Assets/sprites/aura-green.png');"></span>
+                        <div class="sprite" role="img" aria-label="Jumeau niveau 9, Ultra 4, aura verte"
+                         style="background-image: url('/Assets/sprites/twin-lv5-idle.png'); --frames: 6;"></div>
+                    </div>
+                    <div class="ladder-step">
+                        <span class="ladder-lv">Niv. 9</span>
+                        <h3>Ultra 4</h3>
+                        <span class="ladder-xp">21 000 XP</span>
+                        <p>L’aura devient verte.</p>
+                    </div>
+                </li>
+                <li class="ladder-item ladder-item--top ladder-item--ultra">
+                    <div class="twin-stack">
+                        <span class="aura" aria-hidden="true" style="background-image: url('/Assets/sprites/aura-purple.png');"></span>
+                        <div class="sprite" role="img" aria-label="Jumeau niveau 10, Ultra 5, aura violette"
+                         style="background-image: url('/Assets/sprites/twin-lv5-idle.png'); --frames: 6;"></div>
+                    </div>
+                    <div class="ladder-step">
+                        <span class="ladder-lv">Niv. 10</span>
+                        <h3>Ultra 5</h3>
+                        <span class="ladder-xp">26 000 XP</span>
+                        <p>L’aura devient violette. Le niveau maximal.</p>
                     </div>
                 </li>
             </ol>
-            <p class="levels-note">Chaque niveau apporte six nouveaux mouvements à ton jumeau.</p>
+            <p class="levels-note">Jusqu’au Beast Mode, chaque niveau apporte six nouveaux mouvements à ton jumeau. Les niveaux Ultra gardent le corps du Beast Mode et ajoutent une aura.</p>
         </div>
     </section>
 
@@ -491,7 +562,7 @@
     </footer>
 
     <!-- Scripts -->
-    <script id="gt-i18n" type="application/json">{"badge.download": "Télécharger", "badge.qrAlt": "QR code : scanne-le avec l’appareil photo de ton iPhone pour obtenir Gym Twins sur l’App Store", "badge.aria": "Télécharger Gym Twins sur l’App Store", "badge.alt": "Télécharger sur l’App Store", "demo.levels": ["Débutant", "Premier pump", "Bosseur régulier", "Iron Mode", "Beast Mode"], "demo.ariaTwin": "Ton jumeau au niveau {level}, {name}", "demo.ariaTwinTired": "Ton jumeau au niveau {level}, {name}, l’air fatigué", "demo.level": "Niv. {level} · {name}", "demo.streakAria.one": "Série de jours : {n} jour", "demo.streakAria.other": "Série de jours : {n} jours", "demo.tired.one": "💤 Fatigué · encore {n} jour", "demo.tired.other": "💤 Fatigué · encore {n} jours", "demo.maxLevel": "Niveau max", "demo.next": "Suivant : {name}", "demo.today": "Aujourd’hui : {day} · {kind}", "demo.gymDay": "jour de salle", "demo.restDay": "jour de repos", "demo.noShrink": "Trois jours sans séance. Ton jumeau est déjà Débutant, il ne peut pas rétrécir davantage.", "demo.shrank": "Trois jours sans séance. Ton jumeau est redescendu au niveau {level}, {name}.", "demo.recovered": "Séance enregistrée. Ton jumeau a récupéré et garde son niveau. Série de jours : {n}.", "demo.logged": "Séance enregistrée. +XP, et ta série de jours est à {n}.", "demo.recoveredEvolved": "Ton jumeau a récupéré et il a évolué ! Il est maintenant niveau {level}, {name}.", "demo.evolved": "Évolution ! Ton jumeau est maintenant niveau {level}, {name}.", "demo.checkedIn": "Check-in de repos fait. Série de jours : {n}.", "demo.checkedInTired": "Check-in de repos fait. Série de jours : {n}. Toujours fatigué : seule une séance le remet d’aplomb.", "demo.missedAgain.one": "Encore un jour manqué. Enregistre une séance d’ici {n} jour, sinon ton jumeau rétrécit.", "demo.missedAgain.other": "Encore un jour manqué. Enregistre une séance d’ici {n} jours, sinon ton jumeau rétrécit.", "demo.broken": "Série de jours perdue. Ton jumeau est fatigué. Une séance dans les 3 prochains jours le remet d’aplomb.", "demo.nothing": "Rien à perdre pour l’instant. Lance une série de jours avec ta prochaine séance ou ton prochain check-in."}</script>
+    <script id="gt-i18n" type="application/json">{"badge.download": "Télécharger", "badge.qrAlt": "QR code : scanne-le avec l’appareil photo de ton iPhone pour obtenir Gym Twins sur l’App Store", "badge.aria": "Télécharger Gym Twins sur l’App Store", "badge.alt": "Télécharger sur l’App Store", "demo.levels": ["Débutant", "Premier pump", "Bosseur régulier", "Iron Mode", "Beast Mode", "Beast Mode Ultra", "Ultra 2", "Ultra 3", "Ultra 4", "Ultra 5"], "demo.ariaTwin": "Ton jumeau au niveau {level}, {name}", "demo.ariaTwinTired": "Ton jumeau au niveau {level}, {name}, l’air fatigué", "demo.level": "Niv. {level} · {name}", "demo.streakAria.one": "Série de jours : {n} jour", "demo.streakAria.other": "Série de jours : {n} jours", "demo.tired.one": "💤 Fatigué · encore {n} jour", "demo.tired.other": "💤 Fatigué · encore {n} jours", "demo.maxLevel": "Niveau max", "demo.next": "Suivant : {name}", "demo.today": "Aujourd’hui : {day} · {kind}", "demo.gymDay": "jour de salle", "demo.restDay": "jour de repos", "demo.noShrink": "Trois jours sans séance. Ton jumeau est déjà Débutant, il ne peut pas rétrécir davantage.", "demo.shrank": "Trois jours sans séance. Ton jumeau est redescendu au niveau {level}, {name}.", "demo.recovered": "Séance enregistrée. Ton jumeau a récupéré et garde son niveau. Série de jours : {n}.", "demo.logged": "Séance enregistrée. +XP, et ta série de jours est à {n}.", "demo.recoveredEvolved": "Ton jumeau a récupéré et il a évolué ! Il est maintenant niveau {level}, {name}.", "demo.evolved": "Évolution ! Ton jumeau est maintenant niveau {level}, {name}.", "demo.checkedIn": "Check-in de repos fait. Série de jours : {n}.", "demo.checkedInTired": "Check-in de repos fait. Série de jours : {n}. Toujours fatigué : seule une séance le remet d’aplomb.", "demo.missedAgain.one": "Encore un jour manqué. Enregistre une séance d’ici {n} jour, sinon ton jumeau rétrécit.", "demo.missedAgain.other": "Encore un jour manqué. Enregistre une séance d’ici {n} jours, sinon ton jumeau rétrécit.", "demo.broken": "Série de jours perdue. Ton jumeau est fatigué. Une séance dans les 3 prochains jours le remet d’aplomb.", "demo.nothing": "Rien à perdre pour l’instant. Lance une série de jours avec ta prochaine séance ou ton prochain check-in."}</script>
     <script src="/js/main.js"></script>
 </body>
 </html>
