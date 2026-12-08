@@ -40,7 +40,7 @@
     <meta property="og:site_name" content="Gym Twins">
     <meta property="og:url" content="https://gymtwins.com/de/">
     <meta property="og:title" content="Gym Twins: Komm zum Training, und dein Zwilling wächst">
-    <meta property="og:description" content="Ein Gym-Serien-Tracker mit einem Pixel-Art-Zwilling, der durch dein Training vom Einsteiger zum Bestien-Modus wächst und müde wird, wenn du ausfällst. Lade es im App Store.">
+    <meta property="og:description" content="Ein Gym-Serien-Tracker mit einem Pixel-Art-Zwilling, der durch dein Training vom Einsteiger zum Bestien-Modus Ultra wächst und müde wird, wenn du ausfällst. Lade es im App Store.">
     <meta property="og:image" content="https://gymtwins.com/Assets/og-image.png">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
@@ -66,7 +66,7 @@
     <title>Gym Twins: Gym-Serien-Tracker mit Pixel-Zwilling für iPhone</title>
 
     <!-- Structured data: who publishes the site and what the app is -->
-    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://gymtwins.com/#org","name":"Gym Twins","url":"https://gymtwins.com/","logo":"https://gymtwins.com/Assets/icon.png"},{"@type":"WebSite","@id":"https://gymtwins.com/#site","name":"Gym Twins","url":"https://gymtwins.com/","publisher":{"@id":"https://gymtwins.com/#org"}},{"@type":"MobileApplication","name":"Gym Twins","operatingSystem":"iOS 17 or later","applicationCategory":"HealthApplication","description":"Ein Gym-Serien-Tracker und Workout-Log für iPhone. Trag an Trainingstagen ein Workout ein und an Ruhetagen einen Check-in, und ein Pixel-Art-Zwilling wächst durch fünf Level.","image":"https://gymtwins.com/Assets/icon.png","url":"https://gymtwins.com/","publisher":{"@id":"https://gymtwins.com/#org"}}]}</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://gymtwins.com/#org","name":"Gym Twins","url":"https://gymtwins.com/","logo":"https://gymtwins.com/Assets/icon.png"},{"@type":"WebSite","@id":"https://gymtwins.com/#site","name":"Gym Twins","url":"https://gymtwins.com/","publisher":{"@id":"https://gymtwins.com/#org"}},{"@type":"MobileApplication","name":"Gym Twins","operatingSystem":"iOS 17 or later","applicationCategory":"HealthApplication","description":"Ein Gym-Serien-Tracker und Workout-Log für iPhone. Trag an Trainingstagen ein Workout ein und an Ruhetagen einen Check-in, und ein Pixel-Art-Zwilling wächst durch zehn Level.","image":"https://gymtwins.com/Assets/icon.png","url":"https://gymtwins.com/","publisher":{"@id":"https://gymtwins.com/#org"}}]}</script>
 </head>
 <body>
     <!-- Skip link for keyboard users -->
@@ -102,7 +102,7 @@
                 <span class="hero-eyebrow"><span aria-hidden="true">🔥</span> Gym-Serien-Tracker für iPhone</span>
                 <h1 class="hero-title">Komm zum Training.<br><span class="highlight">Dein Zwilling wächst.</span></h1>
                 <p class="hero-subtitle">
-                    Gym Twins macht aus deinem Trainingsplan eine tägliche Serie. Trag an Trainingstagen ein Workout ein, check an Ruhetagen ein, und dein Pixel-Zwilling steigt vom Einsteiger bis zum Bestien-Modus auf. Fällst du zu oft aus, wird er müde und schrumpft wieder. <strong>Ein paar Taps am Tag halten ihn stark.</strong>
+                    Gym Twins macht aus deinem Trainingsplan eine tägliche Serie. Trag an Trainingstagen ein Workout ein, check an Ruhetagen ein, und dein Pixel-Zwilling steigt vom Einsteiger bis zum Bestien-Modus Ultra auf. Fällst du zu oft aus, wird er müde und schrumpft wieder. <strong>Ein paar Taps am Tag halten ihn stark.</strong>
                 </p>
                 <div class="hero-cta">
                     <!-- Store badge placeholder: js/main.js turns it into Apple's badge once APP_STORE_URL is set -->
@@ -126,6 +126,7 @@
                     <span class="stage-tag">Dein Zwilling</span>
                     <span class="stage-zzz" aria-hidden="true">💤</span>
                     <div class="stage-twin">
+                        <span class="aura" data-demo="aura" aria-hidden="true" hidden></span>
                         <div class="sprite" role="img" aria-label="Dein Zwilling auf Level 1, Einsteiger"
                              style="background-image: url('/Assets/sprites/twin-lv1-idle.png'); --frames: 6;"></div>
                     </div>
@@ -170,8 +171,8 @@
     <section class="section levels" id="levels">
         <div class="container">
             <header class="section-head">
-                <span class="section-kicker">Fünf Level</span>
-                <h2 class="section-title">Ein Zwilling. Fünf Formen.</h2>
+                <span class="section-kicker">Zehn Level</span>
+                <h2 class="section-title">Ein Zwilling. Zehn Formen.</h2>
                 <p class="section-subtitle">
                     Workouts bringen XP für die Minuten, die du trainierst. Füll den Balken, und dein Zwilling entwickelt sich in einer Vollbild-Szene weiter. Erfahrene Trainierende können ein oder zwei Level höher starten.
                 </p>
@@ -184,6 +185,7 @@
                     <div class="ladder-step">
                         <span class="ladder-lv">Lv 1</span>
                         <h3>Einsteiger</h3>
+                        <span class="ladder-xp">0 XP</span>
                         <p>Tag eins. Jeder fängt mal an.</p>
                     </div>
                 </li>
@@ -193,6 +195,7 @@
                     <div class="ladder-step">
                         <span class="ladder-lv">Lv 2</span>
                         <h3>Starter-Pump</h3>
+                        <span class="ladder-xp">300 XP</span>
                         <p>Die ersten Wochen Dranbleiben sieht man schon.</p>
                     </div>
                 </li>
@@ -202,6 +205,7 @@
                     <div class="ladder-step">
                         <span class="ladder-lv">Lv 3</span>
                         <h3>Dauerbrenner</h3>
+                        <span class="ladder-xp">1.200 XP</span>
                         <p>Training ist jetzt Gewohnheit.</p>
                     </div>
                 </li>
@@ -211,20 +215,87 @@
                     <div class="ladder-step">
                         <span class="ladder-lv">Lv 4</span>
                         <h3>Eisenmodus</h3>
+                        <span class="ladder-xp">3.000 XP</span>
                         <p>Monatelange, stetige Arbeit.</p>
                     </div>
                 </li>
-                <li class="ladder-item ladder-item--top">
+                <li class="ladder-item">
                     <div class="sprite" role="img" aria-label="Zwilling auf Level 5, Bestien-Modus"
                          style="background-image: url('/Assets/sprites/twin-lv5-idle.png'); --frames: 6;"></div>
                     <div class="ladder-step">
                         <span class="ladder-lv">Lv 5</span>
                         <h3>Bestien-Modus</h3>
-                        <p>Die lange Strecke hat sich voll ausgezahlt.</p>
+                        <span class="ladder-xp">6.000 XP</span>
+                        <p>Die lange Strecke hat sich ausgezahlt.</p>
+                    </div>
+                </li>
+                <li class="ladder-item ladder-item--ultra">
+                    <div class="twin-stack">
+                        <span class="aura" aria-hidden="true" style="background-image: url('/Assets/sprites/aura-yellow.png');"></span>
+                        <div class="sprite" role="img" aria-label="Zwilling auf Level 6, Bestien-Modus Ultra, gelbe Aura"
+                         style="background-image: url('/Assets/sprites/twin-lv5-idle.png'); --frames: 6;"></div>
+                    </div>
+                    <div class="ladder-step">
+                        <span class="ladder-lv">Lv 6</span>
+                        <h3>Bestien-Modus Ultra</h3>
+                        <span class="ladder-xp">9.000 XP</span>
+                        <p>Bestien-Modus, jetzt mit gelber Aura.</p>
+                    </div>
+                </li>
+                <li class="ladder-item ladder-item--ultra">
+                    <div class="twin-stack">
+                        <span class="aura" aria-hidden="true" style="background-image: url('/Assets/sprites/aura-red.png');"></span>
+                        <div class="sprite" role="img" aria-label="Zwilling auf Level 7, Ultra 2, rote Aura"
+                         style="background-image: url('/Assets/sprites/twin-lv5-idle.png'); --frames: 6;"></div>
+                    </div>
+                    <div class="ladder-step">
+                        <span class="ladder-lv">Lv 7</span>
+                        <h3>Ultra 2</h3>
+                        <span class="ladder-xp">12.500 XP</span>
+                        <p>Die Aura wird rot.</p>
+                    </div>
+                </li>
+                <li class="ladder-item ladder-item--ultra">
+                    <div class="twin-stack">
+                        <span class="aura" aria-hidden="true" style="background-image: url('/Assets/sprites/aura-blue.png');"></span>
+                        <div class="sprite" role="img" aria-label="Zwilling auf Level 8, Ultra 3, blaue Aura"
+                         style="background-image: url('/Assets/sprites/twin-lv5-idle.png'); --frames: 6;"></div>
+                    </div>
+                    <div class="ladder-step">
+                        <span class="ladder-lv">Lv 8</span>
+                        <h3>Ultra 3</h3>
+                        <span class="ladder-xp">16.500 XP</span>
+                        <p>Die Aura wird blau.</p>
+                    </div>
+                </li>
+                <li class="ladder-item ladder-item--ultra">
+                    <div class="twin-stack">
+                        <span class="aura" aria-hidden="true" style="background-image: url('/Assets/sprites/aura-green.png');"></span>
+                        <div class="sprite" role="img" aria-label="Zwilling auf Level 9, Ultra 4, grüne Aura"
+                         style="background-image: url('/Assets/sprites/twin-lv5-idle.png'); --frames: 6;"></div>
+                    </div>
+                    <div class="ladder-step">
+                        <span class="ladder-lv">Lv 9</span>
+                        <h3>Ultra 4</h3>
+                        <span class="ladder-xp">21.000 XP</span>
+                        <p>Die Aura wird grün.</p>
+                    </div>
+                </li>
+                <li class="ladder-item ladder-item--top ladder-item--ultra">
+                    <div class="twin-stack">
+                        <span class="aura" aria-hidden="true" style="background-image: url('/Assets/sprites/aura-purple.png');"></span>
+                        <div class="sprite" role="img" aria-label="Zwilling auf Level 10, Ultra 5, lila Aura"
+                         style="background-image: url('/Assets/sprites/twin-lv5-idle.png'); --frames: 6;"></div>
+                    </div>
+                    <div class="ladder-step">
+                        <span class="ladder-lv">Lv 10</span>
+                        <h3>Ultra 5</h3>
+                        <span class="ladder-xp">26.000 XP</span>
+                        <p>Die Aura wird lila. Das höchste Level.</p>
                     </div>
                 </li>
             </ol>
-            <p class="levels-note">Mit jedem Level lernt dein Zwilling sechs neue Moves zum Angeben.</p>
+            <p class="levels-note">Bis zum Bestien-Modus lernt dein Zwilling mit jedem Level sechs neue Moves zum Angeben. Die Ultra-Level behalten den Körper des Bestien-Modus und bekommen eine Aura dazu.</p>
         </div>
     </section>
 
@@ -491,7 +562,7 @@
     </footer>
 
     <!-- Scripts -->
-    <script id="gt-i18n" type="application/json">{"badge.download": "Laden", "badge.qrAlt": "QR-Code: Scanne ihn mit der iPhone-Kamera, um Gym Twins im App Store zu laden", "badge.aria": "Gym Twins im App Store laden", "badge.alt": "Laden im App Store", "demo.levels": ["Einsteiger", "Starter-Pump", "Dauerbrenner", "Eisenmodus", "Bestien-Modus"], "demo.ariaTwin": "Dein Zwilling auf Level {level}, {name}", "demo.ariaTwinTired": "Dein Zwilling auf Level {level}, {name}, sieht müde aus", "demo.level": "Lv {level} · {name}", "demo.streakAria.one": "Serie: {n} Tag", "demo.streakAria.other": "Serie: {n} Tage", "demo.tired.one": "💤 Müde · noch {n} Tag", "demo.tired.other": "💤 Müde · noch {n} Tage", "demo.maxLevel": "Höchstes Level", "demo.next": "Als Nächstes: {name}", "demo.today": "Heute: {day} · {kind}", "demo.gymDay": "Trainingstag", "demo.restDay": "Ruhetag", "demo.noShrink": "Drei Tage ohne Workout. Dein Zwilling ist schon Einsteiger und kann nicht weiter schrumpfen.", "demo.shrank": "Drei Tage ohne Workout. Dein Zwilling ist auf Lv {level} {name} geschrumpft.", "demo.recovered": "Workout eingetragen. Dein Zwilling hat sich erholt und sein Level behalten. Serie: {n}.", "demo.logged": "Workout eingetragen. +XP, und deine Serie steht bei {n}.", "demo.recoveredEvolved": "Erholt und weiterentwickelt! Dein Zwilling ist jetzt Lv {level} {name}.", "demo.evolved": "Entwicklung! Dein Zwilling ist jetzt Lv {level} {name}.", "demo.checkedIn": "Ruhetag eingecheckt. Serie: {n}.", "demo.checkedInTired": "Ruhetag eingecheckt. Serie: {n}. Noch müde: Nur ein Workout bringt ihn zurück.", "demo.missedAgain.one": "Wieder ein verpasster Tag. Trag innerhalb von {n} Tag ein Workout ein, sonst schrumpft dein Zwilling.", "demo.missedAgain.other": "Wieder ein verpasster Tag. Trag innerhalb von {n} Tagen ein Workout ein, sonst schrumpft dein Zwilling.", "demo.broken": "Serie unterbrochen. Dein Zwilling ist müde. Ein Workout in den nächsten 3 Tagen bringt ihn zurück.", "demo.nothing": "Noch nichts zu verlieren. Starte mit deinem nächsten Workout oder Check-in eine Serie."}</script>
+    <script id="gt-i18n" type="application/json">{"badge.download": "Laden", "badge.qrAlt": "QR-Code: Scanne ihn mit der iPhone-Kamera, um Gym Twins im App Store zu laden", "badge.aria": "Gym Twins im App Store laden", "badge.alt": "Laden im App Store", "demo.levels": ["Einsteiger", "Starter-Pump", "Dauerbrenner", "Eisenmodus", "Bestien-Modus", "Bestien-Modus Ultra", "Ultra 2", "Ultra 3", "Ultra 4", "Ultra 5"], "demo.ariaTwin": "Dein Zwilling auf Level {level}, {name}", "demo.ariaTwinTired": "Dein Zwilling auf Level {level}, {name}, sieht müde aus", "demo.level": "Lv {level} · {name}", "demo.streakAria.one": "Serie: {n} Tag", "demo.streakAria.other": "Serie: {n} Tage", "demo.tired.one": "💤 Müde · noch {n} Tag", "demo.tired.other": "💤 Müde · noch {n} Tage", "demo.maxLevel": "Höchstes Level", "demo.next": "Als Nächstes: {name}", "demo.today": "Heute: {day} · {kind}", "demo.gymDay": "Trainingstag", "demo.restDay": "Ruhetag", "demo.noShrink": "Drei Tage ohne Workout. Dein Zwilling ist schon Einsteiger und kann nicht weiter schrumpfen.", "demo.shrank": "Drei Tage ohne Workout. Dein Zwilling ist auf Lv {level} {name} geschrumpft.", "demo.recovered": "Workout eingetragen. Dein Zwilling hat sich erholt und sein Level behalten. Serie: {n}.", "demo.logged": "Workout eingetragen. +XP, und deine Serie steht bei {n}.", "demo.recoveredEvolved": "Erholt und weiterentwickelt! Dein Zwilling ist jetzt Lv {level} {name}.", "demo.evolved": "Entwicklung! Dein Zwilling ist jetzt Lv {level} {name}.", "demo.checkedIn": "Ruhetag eingecheckt. Serie: {n}.", "demo.checkedInTired": "Ruhetag eingecheckt. Serie: {n}. Noch müde: Nur ein Workout bringt ihn zurück.", "demo.missedAgain.one": "Wieder ein verpasster Tag. Trag innerhalb von {n} Tag ein Workout ein, sonst schrumpft dein Zwilling.", "demo.missedAgain.other": "Wieder ein verpasster Tag. Trag innerhalb von {n} Tagen ein Workout ein, sonst schrumpft dein Zwilling.", "demo.broken": "Serie unterbrochen. Dein Zwilling ist müde. Ein Workout in den nächsten 3 Tagen bringt ihn zurück.", "demo.nothing": "Noch nichts zu verlieren. Starte mit deinem nächsten Workout oder Check-in eine Serie."}</script>
     <script src="/js/main.js"></script>
 </body>
 </html>

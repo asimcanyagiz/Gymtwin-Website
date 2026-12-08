@@ -8,7 +8,12 @@
     "Starter Pump",
     "Consistent Grinder",
     "Iron Mode",
-    "Beast Mode"
+    "Beast Mode",
+    "Beast Mode Ultra",
+    "Ultra 2",
+    "Ultra 3",
+    "Ultra 4",
+    "Ultra 5"
   ],
   "demo.ariaTwin": "Your twin at level {level}, {name}",
   "demo.ariaTwinTired": "Your twin at level {level}, {name}, looking tired",

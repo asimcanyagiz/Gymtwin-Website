@@ -40,7 +40,7 @@
     <meta property="og:site_name" content="Gym Twins">
     <meta property="og:url" content="https://gymtwins.com/es/">
     <meta property="og:title" content="Gym Twins: tú entrenas y tu gemelo crece">
-    <meta property="og:description" content="Un contador de racha de gimnasio con un gemelo en pixel art que crece de Principiante a Modo bestia cuando entrenas y se cansa cuando faltas. Descárgalo en el App Store.">
+    <meta property="og:description" content="Un contador de racha de gimnasio con un gemelo en pixel art que crece de Principiante a Modo bestia Ultra cuando entrenas y se cansa cuando faltas. Descárgalo en el App Store.">
     <meta property="og:image" content="https://gymtwins.com/Assets/og-image.png">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
@@ -66,7 +66,7 @@
     <title>Gym Twins: contador de racha de gimnasio con gemelo pixelado</title>
 
     <!-- Structured data: who publishes the site and what the app is -->
-    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://gymtwins.com/#org","name":"Gym Twins","url":"https://gymtwins.com/","logo":"https://gymtwins.com/Assets/icon.png"},{"@type":"WebSite","@id":"https://gymtwins.com/#site","name":"Gym Twins","url":"https://gymtwins.com/","publisher":{"@id":"https://gymtwins.com/#org"}},{"@type":"MobileApplication","name":"Gym Twins","operatingSystem":"iOS 17 or later","applicationCategory":"HealthApplication","description":"Un contador de racha de gimnasio y registro de entrenamientos para iPhone. Anota un entrenamiento en tus días de gimnasio o un check-in en los de descanso, y un gemelo en pixel art sube por cinco niveles.","image":"https://gymtwins.com/Assets/icon.png","url":"https://gymtwins.com/","publisher":{"@id":"https://gymtwins.com/#org"}}]}</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://gymtwins.com/#org","name":"Gym Twins","url":"https://gymtwins.com/","logo":"https://gymtwins.com/Assets/icon.png"},{"@type":"WebSite","@id":"https://gymtwins.com/#site","name":"Gym Twins","url":"https://gymtwins.com/","publisher":{"@id":"https://gymtwins.com/#org"}},{"@type":"MobileApplication","name":"Gym Twins","operatingSystem":"iOS 17 or later","applicationCategory":"HealthApplication","description":"Un contador de racha de gimnasio y registro de entrenamientos para iPhone. Anota un entrenamiento en tus días de gimnasio o un check-in en los de descanso, y un gemelo en pixel art sube por diez niveles.","image":"https://gymtwins.com/Assets/icon.png","url":"https://gymtwins.com/","publisher":{"@id":"https://gymtwins.com/#org"}}]}</script>
 </head>
 <body>
     <!-- Skip link for keyboard users -->
@@ -102,7 +102,7 @@
                 <span class="hero-eyebrow"><span aria-hidden="true">🔥</span> Contador de racha de gimnasio para iPhone</span>
                 <h1 class="hero-title">Tú entrenas.<br><span class="highlight">Tu gemelo crece.</span></h1>
                 <p class="hero-subtitle">
-                    Gym Twins convierte tu plan de entrenamiento en una racha diaria. Anota un entrenamiento en tus días de gimnasio, haz check-in en los de descanso y tu gemelo pixelado sube de Principiante a Modo bestia. Si faltas demasiado, se cansa y luego encoge. <strong>Unos pocos toques al día lo mantienen fuerte.</strong>
+                    Gym Twins convierte tu plan de entrenamiento en una racha diaria. Anota un entrenamiento en tus días de gimnasio, haz check-in en los de descanso y tu gemelo pixelado sube de Principiante a Modo bestia Ultra. Si faltas demasiado, se cansa y luego encoge. <strong>Unos pocos toques al día lo mantienen fuerte.</strong>
                 </p>
                 <div class="hero-cta">
                     <!-- Store badge placeholder: js/main.js turns it into Apple's badge once APP_STORE_URL is set -->
@@ -126,6 +126,7 @@
                     <span class="stage-tag">Tu gemelo</span>
                     <span class="stage-zzz" aria-hidden="true">💤</span>
                     <div class="stage-twin">
+                        <span class="aura" data-demo="aura" aria-hidden="true" hidden></span>
                         <div class="sprite" role="img" aria-label="Tu gemelo en el nivel 1, Principiante"
                              style="background-image: url('/Assets/sprites/twin-lv1-idle.png'); --frames: 6;"></div>
                     </div>
@@ -170,8 +171,8 @@
     <section class="section levels" id="levels">
         <div class="container">
             <header class="section-head">
-                <span class="section-kicker">Cinco niveles</span>
-                <h2 class="section-title">Un gemelo. Cinco formas.</h2>
+                <span class="section-kicker">Diez niveles</span>
+                <h2 class="section-title">Un gemelo. Diez formas.</h2>
                 <p class="section-subtitle">
                     Los entrenamientos dan XP según los minutos que entrenas. Llena la barra y tu gemelo evoluciona en una escena a pantalla completa. Si ya levantas con experiencia, puedes empezar uno o dos niveles más arriba.
                 </p>
@@ -184,6 +185,7 @@
                     <div class="ladder-step">
                         <span class="ladder-lv">Nv 1</span>
                         <h3>Principiante</h3>
+                        <span class="ladder-xp">0 XP</span>
                         <p>Primer día. Todos empezamos en alguna parte.</p>
                     </div>
                 </li>
@@ -193,6 +195,7 @@
                     <div class="ladder-step">
                         <span class="ladder-lv">Nv 2</span>
                         <h3>Primer pump</h3>
+                        <span class="ladder-xp">300 XP</span>
                         <p>Las primeras semanas de constancia ya se notan.</p>
                     </div>
                 </li>
@@ -202,6 +205,7 @@
                     <div class="ladder-step">
                         <span class="ladder-lv">Nv 3</span>
                         <h3>Constante a tope</h3>
+                        <span class="ladder-xp">1200 XP</span>
                         <p>Entrenar ya es un hábito.</p>
                     </div>
                 </li>
@@ -211,20 +215,87 @@
                     <div class="ladder-step">
                         <span class="ladder-lv">Nv 4</span>
                         <h3>Modo Hierro</h3>
+                        <span class="ladder-xp">3000 XP</span>
                         <p>Meses de trabajo constante.</p>
                     </div>
                 </li>
-                <li class="ladder-item ladder-item--top">
+                <li class="ladder-item">
                     <div class="sprite" role="img" aria-label="Gemelo de nivel 5, Modo bestia"
                          style="background-image: url('/Assets/sprites/twin-lv5-idle.png'); --frames: 6;"></div>
                     <div class="ladder-step">
                         <span class="ladder-lv">Nv 5</span>
                         <h3>Modo bestia</h3>
-                        <p>El largo plazo, con toda su recompensa.</p>
+                        <span class="ladder-xp">6000 XP</span>
+                        <p>El largo plazo, con su recompensa.</p>
+                    </div>
+                </li>
+                <li class="ladder-item ladder-item--ultra">
+                    <div class="twin-stack">
+                        <span class="aura" aria-hidden="true" style="background-image: url('/Assets/sprites/aura-yellow.png');"></span>
+                        <div class="sprite" role="img" aria-label="Gemelo de nivel 6, Modo bestia Ultra, aura amarilla"
+                         style="background-image: url('/Assets/sprites/twin-lv5-idle.png'); --frames: 6;"></div>
+                    </div>
+                    <div class="ladder-step">
+                        <span class="ladder-lv">Nv 6</span>
+                        <h3>Modo bestia Ultra</h3>
+                        <span class="ladder-xp">9000 XP</span>
+                        <p>Modo bestia, ahora con un aura amarilla.</p>
+                    </div>
+                </li>
+                <li class="ladder-item ladder-item--ultra">
+                    <div class="twin-stack">
+                        <span class="aura" aria-hidden="true" style="background-image: url('/Assets/sprites/aura-red.png');"></span>
+                        <div class="sprite" role="img" aria-label="Gemelo de nivel 7, Ultra 2, aura roja"
+                         style="background-image: url('/Assets/sprites/twin-lv5-idle.png'); --frames: 6;"></div>
+                    </div>
+                    <div class="ladder-step">
+                        <span class="ladder-lv">Nv 7</span>
+                        <h3>Ultra 2</h3>
+                        <span class="ladder-xp">12.500 XP</span>
+                        <p>El aura se vuelve roja.</p>
+                    </div>
+                </li>
+                <li class="ladder-item ladder-item--ultra">
+                    <div class="twin-stack">
+                        <span class="aura" aria-hidden="true" style="background-image: url('/Assets/sprites/aura-blue.png');"></span>
+                        <div class="sprite" role="img" aria-label="Gemelo de nivel 8, Ultra 3, aura azul"
+                         style="background-image: url('/Assets/sprites/twin-lv5-idle.png'); --frames: 6;"></div>
+                    </div>
+                    <div class="ladder-step">
+                        <span class="ladder-lv">Nv 8</span>
+                        <h3>Ultra 3</h3>
+                        <span class="ladder-xp">16.500 XP</span>
+                        <p>El aura se vuelve azul.</p>
+                    </div>
+                </li>
+                <li class="ladder-item ladder-item--ultra">
+                    <div class="twin-stack">
+                        <span class="aura" aria-hidden="true" style="background-image: url('/Assets/sprites/aura-green.png');"></span>
+                        <div class="sprite" role="img" aria-label="Gemelo de nivel 9, Ultra 4, aura verde"
+                         style="background-image: url('/Assets/sprites/twin-lv5-idle.png'); --frames: 6;"></div>
+                    </div>
+                    <div class="ladder-step">
+                        <span class="ladder-lv">Nv 9</span>
+                        <h3>Ultra 4</h3>
+                        <span class="ladder-xp">21.000 XP</span>
+                        <p>El aura se vuelve verde.</p>
+                    </div>
+                </li>
+                <li class="ladder-item ladder-item--top ladder-item--ultra">
+                    <div class="twin-stack">
+                        <span class="aura" aria-hidden="true" style="background-image: url('/Assets/sprites/aura-purple.png');"></span>
+                        <div class="sprite" role="img" aria-label="Gemelo de nivel 10, Ultra 5, aura morada"
+                         style="background-image: url('/Assets/sprites/twin-lv5-idle.png'); --frames: 6;"></div>
+                    </div>
+                    <div class="ladder-step">
+                        <span class="ladder-lv">Nv 10</span>
+                        <h3>Ultra 5</h3>
+                        <span class="ladder-xp">26.000 XP</span>
+                        <p>El aura se vuelve morada. El nivel máximo.</p>
                     </div>
                 </li>
             </ol>
-            <p class="levels-note">Cada nivel trae seis movimientos nuevos para que tu gemelo presuma.</p>
+            <p class="levels-note">Hasta el Modo bestia, cada nivel trae seis movimientos nuevos para que tu gemelo presuma. Los niveles Ultra mantienen el cuerpo del Modo bestia y suman un aura.</p>
         </div>
     </section>
 
@@ -491,7 +562,7 @@
     </footer>
 
     <!-- Scripts -->
-    <script id="gt-i18n" type="application/json">{"badge.download": "Descargar", "badge.qrAlt": "Código QR: escanéalo con la cámara de tu iPhone para conseguir Gym Twins en la App Store", "badge.aria": "Descarga Gym Twins en el App Store", "badge.alt": "Descargar en el App Store", "demo.levels": ["Principiante", "Primer pump", "Constante a tope", "Modo Hierro", "Modo bestia"], "demo.ariaTwin": "Tu gemelo en el nivel {level}, {name}", "demo.ariaTwinTired": "Tu gemelo en el nivel {level}, {name}, con aspecto cansado", "demo.level": "Nv {level} · {name}", "demo.streakAria.one": "Racha: {n} día", "demo.streakAria.other": "Racha: {n} días", "demo.tired.one": "💤 Cansado · queda {n} día", "demo.tired.other": "💤 Cansado · quedan {n} días", "demo.maxLevel": "Nivel máximo", "demo.next": "Siguiente: {name}", "demo.today": "Hoy: {day} · {kind}", "demo.gymDay": "día de gimnasio", "demo.restDay": "día de descanso", "demo.noShrink": "Tres días sin entrenar. Tu gemelo ya es Principiante, así que no puede bajar más.", "demo.shrank": "Tres días sin entrenar. Tu gemelo bajó al nivel {level}, {name}.", "demo.recovered": "Entrenamiento anotado. Tu gemelo se recuperó y mantuvo su nivel. Racha: {n}.", "demo.logged": "Entrenamiento anotado. Suma XP y tu racha es de {n}.", "demo.recoveredEvolved": "¡Recuperado y evolucionado! Tu gemelo ya es nivel {level}, {name}.", "demo.evolved": "Evolución. Tu gemelo ya es nivel {level}, {name}.", "demo.checkedIn": "Check-in de descanso hecho. Racha: {n}.", "demo.checkedInTired": "Check-in de descanso hecho. Racha: {n}. Sigue cansado: solo un entrenamiento lo recupera.", "demo.missedAgain.one": "Otro día sin entrenar. Anota un entrenamiento en {n} día o tu gemelo bajará de nivel.", "demo.missedAgain.other": "Otro día sin entrenar. Anota un entrenamiento en {n} días o tu gemelo bajará de nivel.", "demo.broken": "Racha rota. Tu gemelo está cansado. Un entrenamiento en los próximos 3 días lo recupera.", "demo.nothing": "Aún no hay nada que perder. Empieza una racha con tu próximo entrenamiento o check-in."}</script>
+    <script id="gt-i18n" type="application/json">{"badge.download": "Descargar", "badge.qrAlt": "Código QR: escanéalo con la cámara de tu iPhone para conseguir Gym Twins en la App Store", "badge.aria": "Descarga Gym Twins en el App Store", "badge.alt": "Descargar en el App Store", "demo.levels": ["Principiante", "Primer pump", "Constante a tope", "Modo Hierro", "Modo bestia", "Modo bestia Ultra", "Ultra 2", "Ultra 3", "Ultra 4", "Ultra 5"], "demo.ariaTwin": "Tu gemelo en el nivel {level}, {name}", "demo.ariaTwinTired": "Tu gemelo en el nivel {level}, {name}, con aspecto cansado", "demo.level": "Nv {level} · {name}", "demo.streakAria.one": "Racha: {n} día", "demo.streakAria.other": "Racha: {n} días", "demo.tired.one": "💤 Cansado · queda {n} día", "demo.tired.other": "💤 Cansado · quedan {n} días", "demo.maxLevel": "Nivel máximo", "demo.next": "Siguiente: {name}", "demo.today": "Hoy: {day} · {kind}", "demo.gymDay": "día de gimnasio", "demo.restDay": "día de descanso", "demo.noShrink": "Tres días sin entrenar. Tu gemelo ya es Principiante, así que no puede bajar más.", "demo.shrank": "Tres días sin entrenar. Tu gemelo bajó al nivel {level}, {name}.", "demo.recovered": "Entrenamiento anotado. Tu gemelo se recuperó y mantuvo su nivel. Racha: {n}.", "demo.logged": "Entrenamiento anotado. Suma XP y tu racha es de {n}.", "demo.recoveredEvolved": "¡Recuperado y evolucionado! Tu gemelo ya es nivel {level}, {name}.", "demo.evolved": "Evolución. Tu gemelo ya es nivel {level}, {name}.", "demo.checkedIn": "Check-in de descanso hecho. Racha: {n}.", "demo.checkedInTired": "Check-in de descanso hecho. Racha: {n}. Sigue cansado: solo un entrenamiento lo recupera.", "demo.missedAgain.one": "Otro día sin entrenar. Anota un entrenamiento en {n} día o tu gemelo bajará de nivel.", "demo.missedAgain.other": "Otro día sin entrenar. Anota un entrenamiento en {n} días o tu gemelo bajará de nivel.", "demo.broken": "Racha rota. Tu gemelo está cansado. Un entrenamiento en los próximos 3 días lo recupera.", "demo.nothing": "Aún no hay nada que perder. Empieza una racha con tu próximo entrenamiento o check-in."}</script>
     <script src="/js/main.js"></script>
 </body>
 </html>

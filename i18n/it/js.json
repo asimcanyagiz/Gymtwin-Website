@@ -6,7 +6,12 @@
     "Pump iniziale",
     "Costante e tenace",
     "Iron Mode",
-    "Beast Mode"
+    "Beast Mode",
+    "Beast Mode Ultra",
+    "Ultra 2",
+    "Ultra 3",
+    "Ultra 4",
+    "Ultra 5"
   ],
   "demo.ariaTwin": "Il tuo gemello al livello {level}, {name}",
   "demo.ariaTwinTired": "Il tuo gemello al livello {level}, {name}, con aria stanca",

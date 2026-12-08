@@ -6,7 +6,12 @@
     "Primer pump",
     "Constante a tope",
     "Modo Hierro",
-    "Modo bestia"
+    "Modo bestia",
+    "Modo bestia Ultra",
+    "Ultra 2",
+    "Ultra 3",
+    "Ultra 4",
+    "Ultra 5"
   ],
   "demo.ariaTwin": "Tu gemelo en el nivel {level}, {name}",
   "demo.ariaTwinTired": "Tu gemelo en el nivel {level}, {name}, con aspecto cansado",

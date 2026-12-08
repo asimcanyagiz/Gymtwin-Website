@@ -6,7 +6,12 @@
     "Startpomp",
     "Constante doorzetter",
     "IJzermodus",
-    "Beestmodus"
+    "Beestmodus",
+    "Beestmodus Ultra",
+    "Ultra 2",
+    "Ultra 3",
+    "Ultra 4",
+    "Ultra 5"
   ],
   "demo.ariaTwin": "Je twin op level {level}, {name}",
   "demo.ariaTwinTired": "Je twin op level {level}, {name}, ziet er moe uit",

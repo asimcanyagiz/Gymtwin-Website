@@ -16,7 +16,7 @@ def twin(sheet, label, lang):
 
 def cta(lang, depth=1, ct="guide"):
     return (f'<aside class="ex-cta card"><div><h2>{ui(lang, "ui.cta.title", "Try it in Gym Twins")}</h2><p>'
-            f'{ui(lang, "ui.cta.body", "Plan your gym days, keep the streak and watch your pixel twin grow, from Beginner to Beast Mode.")}'
+            f'{ui(lang, "ui.cta.body", "Plan your gym days, keep the streak and watch your pixel twin grow, from Beginner to Beast Mode Ultra.")}'
             f'</p></div>{store_badge(depth, lang, ct)}</aside>')
 
 
@@ -38,7 +38,7 @@ PAGES = [
         "sections": [
             ("How the streak works", "<ul><li><strong>Gym days:</strong> pick the weekdays you train. On those days, log a workout of 10 minutes or more.</li><li><strong>Rest days:</strong> every other day, one tap on Rest check-in keeps the day. A workout counts too.</li><li><strong>Late sessions:</strong> your day ends at 3:00 AM, not midnight, and a workout counts for the day it started.</li></ul>"),
             ("What happens when you miss a day", "<p>The streak resets and your pixel twin gets tired. You then have 3 days: log a workout of 10 minutes or more and your twin recovers at the same level. If you don't, it shrinks back one level. A Level 1 twin can't shrink further.</p><p>Gems you earn from workouts buy a streak freeze or a level shield in the Shop, for the weeks life gets in the way.</p>"),
-            ("Why a twin instead of a number", "<p>A streak counter is easy to ignore once it resets. In Gym Twins the streak feeds a pixel-art twin that grows through five levels, from Beginner to Beast Mode, as you earn XP from the minutes you train. Seeing it tired is a nudge that a plain number never gives you.</p>"),
+            ("Why a twin instead of a number", "<p>A streak counter is easy to ignore once it resets. In Gym Twins the streak feeds a pixel-art twin that grows through ten levels, from Beginner to Beast Mode Ultra, as you earn XP from the minutes you train. Seeing it tired is a nudge that a plain number never gives you.</p>"),
             ("Keep it in view", "<p>A streak widget on your Lock Screen, a heat map of your training on the Home Screen, and a Live Activity with your rest timer while you work out. Invite a friend with a link and you can keep a shared streak together.</p>"),
         ],
         "faq": [
@@ -106,7 +106,7 @@ PAGES = [
             ("Live workouts", "<p>Start a session from a <a href=\"../programs/\">plan</a> or from scratch and log sets, weight and reps as you lift. A rest timer runs between sets and shows on your Lock Screen and Dynamic Island as a Live Activity. If the app closes mid-workout, you pick up where you left off.</p>"),
             ("Quick logs", "<p>Trained somewhere you don't want to tap through every set? Log the session in about 10 seconds: body regions, minutes and how hard it felt.</p>"),
             ("An exercise library that works offline", "<p>More than 90 exercises with step-by-step form guides, sorted by body region and equipment. The same guides are on this site in the <a href=\"../exercises/\">exercise library</a>.</p>"),
-            ("A log that keeps you coming back", "<p>Every workout feeds your streak and your pixel twin, which grows through five levels as you earn XP from the minutes you train. A Home Screen heat map shows the weeks you trained.</p>"),
+            ("A log that keeps you coming back", "<p>Every workout feeds your streak and your pixel twin, which grows through ten levels as you earn XP from the minutes you train. A Home Screen heat map shows the weeks you trained.</p>"),
         ],
         "faq": [
             ("Can I log sets, reps and weight?", "Yes. A live workout logs each set's weight and reps, with a rest timer between sets."),

@@ -6,7 +6,12 @@
     "Premier pump",
     "Bosseur régulier",
     "Iron Mode",
-    "Beast Mode"
+    "Beast Mode",
+    "Beast Mode Ultra",
+    "Ultra 2",
+    "Ultra 3",
+    "Ultra 4",
+    "Ultra 5"
   ],
   "demo.ariaTwin": "Ton jumeau au niveau {level}, {name}",
   "demo.ariaTwinTired": "Ton jumeau au niveau {level}, {name}, l’air fatigué",
