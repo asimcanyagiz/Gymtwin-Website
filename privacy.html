@@ -57,7 +57,7 @@
         <div class="container">
             <h1>Privacy <span class="highlight">Policy</span></h1>
             <p>What Gym Twins collects, what stays on your iPhone, and how to delete it.</p>
-            <span class="updated">Last updated: December 3, 2026</span>
+            <span class="updated">Last updated: December 8, 2026</span>
         </div>
     </section>
 
@@ -74,6 +74,7 @@
                         <li>Hardmode gym photos never leave your phone. A meal photo, or the photos from a gym scan, are sent once for analysis and are never stored.</li>
                         <li>Your gyms, their equipment, cover photos, places and programs are kept on your phone. Location is used only while you use the app, it is read on your phone, and it is never sent to us.</li>
                         <li>Weekly leagues are optional and for ages 18 and up. Other players in your league see your twin's name, look, level, medals, achievements, League XP and rank, never your workouts, weight or body data. League notifications use Apple's push service.</li>
+                        <li>To keep your twin in sync across your own iPhone and iPad, Gym Twins stores a device token and a device record with your account ID, so our server can quietly tell your other devices that your twin changed. They are deleted when a device signs out, when you delete your account, when Apple says the token is no longer valid, or after 60 days without a refresh.</li>
                         <li>Gym Twins counts which screens people reach with Google Analytics for Firebase. It is anonymous: no name, no health values, no age and no advertising ID. It is on by default, and you can turn it off in Settings, under Usage data, once you are in the app.</li>
                         <li>No ads, no tracking across apps and websites, no advertising identifier (IDFA), no attribution software, and we never sell your data.</li>
                         <li>Delete account in Settings erases your account and progress from our servers and everything Gym Twins keeps on your phone.</li>
@@ -206,6 +207,12 @@
                                     <td data-label="Anyone else">Apple, which delivers the notifications</td>
                                 </tr>
                                 <tr>
+                                    <td data-label="Data">Sync token and device record (keeping your twin in sync across your devices)</td>
+                                    <td data-label="On your iPhone">Yes, on every device where you are signed in</td>
+                                    <td data-label="Our servers">Yes, with your account ID</td>
+                                    <td data-label="Anyone else">Apple, which delivers the silent notification</td>
+                                </tr>
+                                <tr>
                                     <td data-label="Data">Subscription status</td>
                                     <td data-label="On your iPhone">Yes</td>
                                     <td data-label="Our servers">A copy, to check access</td>
@@ -312,7 +319,8 @@
                         <li><strong>Widgets and Live Activities</strong> show information stored on your device. The app keeps a small snapshot (your twin's name and level, your streak, whether today is kept, and how much XP you earned each day) in a file shared between the app and its widgets on your phone. It is excluded from backups and is never uploaded. It holds no body measurements.</li>
                         <li><strong>On the Lock Screen,</strong> a workout Live Activity can show your twin's name, level and streak, timers, the current exercise name and the set's weight and reps. Anyone who can see your Lock Screen can see it. The "Always Show" option is off unless you switch it on, and you can switch Live Activities off in iOS Settings.</li>
                         <li><strong>Apple Watch.</strong> If you use the Gym Twins watch app, your iPhone sends it your twin's name and level, your streak and, during a workout, the exercise, weight and reps. It travels over Apple's iPhone-to-watch connection only, nothing is sent to our servers, and Delete account or an age block clears it.</li>
-                        <li><strong>Reminders</strong> (streak reminders, the rest timer, the backup reminder, Hardmode warnings and shared-streak reminders) are scheduled on your phone as local notifications. League notifications are the only push notifications; see Weekly leagues below.</li>
+                        <li><strong>Reminders</strong> (streak reminders, the rest timer, the backup reminder, Hardmode warnings and shared-streak reminders) are scheduled on your phone as local notifications. The only push notifications are the league notifications (see Weekly leagues below) and the silent notifications that keep your devices in sync (see the next item), which show nothing.</li>
+                        <li><strong>Syncing your twin between your devices.</strong> Your progress is already backed up under your account ID, so a second device that signs in to the same account can show the same twin. To keep your devices current, each device where you are signed in gives our server the token Apple creates for it, and we store it with your account ID, a random ID for that device and whether it is an iPhone or an iPad (the token goes into a separate store that the league notifications never read). We also keep a small record of each device: its type, when it last connected and the app version. No location and no device name. When you log a workout or a check-in on one device, our server notes the event ID, the time and which device wrote it, and sends a silent notification, through Apple's push notification service, to your other devices so they can fetch the change. It carries no text or health data, shows nothing and needs no permission, and iOS may delay or skip it. We don't use Firebase Cloud Messaging. A device's token and record are deleted when that device signs out of your account or switches to another account, when you delete your account, when Apple says the token is no longer valid, or after 60 days without a refresh; our server also removes tokens that have gone stale each day.</li>
                     </ul>
 
                     <h3>Sharing cards</h3>
@@ -511,7 +519,7 @@
                                 </tr>
                                 <tr>
                                     <td data-label="Provider"><a href="https://www.apple.com/legal/privacy/">Apple</a></td>
-                                    <td data-label="What they do for Gym Twins">Sign in with Apple, App Store payments and subscriptions (StoreKit), App Attest, Apple Health on your device, Apple Maps (MapKit) for gym and address search and map previews, the photo picker, the iOS share sheet and notifications, and the Apple Push Notification service that delivers league notifications.</td>
+                                    <td data-label="What they do for Gym Twins">Sign in with Apple, App Store payments and subscriptions (StoreKit), App Attest, Apple Health on your device, Apple Maps (MapKit) for gym and address search and map previews, the photo picker, the iOS share sheet and notifications, and the Apple Push Notification service that delivers league notifications and the silent notifications that keep your devices in sync.</td>
                                 </tr>
                             </tbody>
                         </table>
@@ -549,6 +557,7 @@
                                 <tr><td data-label="Data">League results (your rank, outcome and gems for each week)</td><td data-label="How long">As long as your account exists.</td></tr>
                                 <tr><td data-label="Data">League cheating-review records</td><td data-label="How long">90 days.</td></tr>
                                 <tr><td data-label="Data">Push notification token</td><td data-label="How long">Until you leave leagues or delete your data, 60 days after the last refresh, or until Apple says it is no longer valid.</td></tr>
+                                <tr><td data-label="Data">Sync token and device record (keeping your twin in sync across your devices)</td><td data-label="How long">Until that device signs out of your account or switches account, until you delete your account, 60 days after the last refresh, or until Apple says the token is no longer valid. The sync notes (event ID, time and writing device) are deleted with your account.</td></tr>
                                 <tr><td data-label="Data">Your league after you leave</td><td data-label="How long">8 weeks, so you can rejoin where you were.</td></tr>
                                 <tr><td data-label="Data">League member record (the rules version you accepted and when, your block list, moderation flags, the youngest birth year you typed in, your tier and your time zone)</td><td data-label="How long">Until you delete your data.</td></tr>
                                 <tr><td data-label="Data">Spot chat and food log (on your phone)</td><td data-label="How long">Until you delete them in Settings, use Delete account, or delete the app.</td></tr>
