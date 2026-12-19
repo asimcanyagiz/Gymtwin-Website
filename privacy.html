@@ -57,7 +57,7 @@
         <div class="container">
             <h1>Privacy <span class="highlight">Policy</span></h1>
             <p>What Gym Twins collects, what stays on your iPhone, and how to delete it.</p>
-            <span class="updated">Last updated: December 16, 2026</span>
+            <span class="updated">Last updated: December 19, 2026</span>
         </div>
     </section>
 
@@ -70,6 +70,7 @@
                     <ul>
                         <li>Height, weight, body fat, sex and date of birth read from Apple Health stay on your iPhone. They go to the Spot AI coach only if you turn on a separate switch, "Share Apple Health values".</li>
                         <li>Your workouts, check-ins, plan, gems and any body values you type in are backed up under a random account ID. We don't ask for your name or email address. A feedback message you send from Settings is stored without your account ID, with an email address only if you add one for a reply, and is deleted automatically about 24 months after you send it.</li>
+                        <li>Body Score is worked out on your phone from your workouts. When it shows you a score, the app sends that one number (0 to 100) to our server at most once a day, under your account ID, so everyone's scores can be compared anonymously. Nothing else about your training is sent for it.</li>
                         <li>Spot, Food and AI programs send data to OpenAI only after you allow it, only when you ask, and only for adults on a free trial or subscription. Your chats and meals are kept on your phone.</li>
                         <li>Hardmode gym photos never leave your phone. A meal photo, the photos from a gym scan or a program PDF you import are sent once for analysis, and we never store them.</li>
                         <li>Your gyms, their equipment, cover photos, places and programs are kept on your phone. Location is used only while you use the app, it is read on your phone, and it is never sent to us.</li>
@@ -135,6 +136,12 @@
                                     <td data-label="On your iPhone">Yes</td>
                                     <td data-label="Our servers">Yes</td>
                                     <td data-label="Anyone else">A short summary goes to OpenAI when you use Spot</td>
+                                </tr>
+                                <tr>
+                                    <td data-label="Data">Body Score (one number from 0 to 100)</td>
+                                    <td data-label="On your iPhone">Yes, worked out here from your workouts</td>
+                                    <td data-label="Our servers">Your latest score and when it arrived, under your account ID</td>
+                                    <td data-label="Anyone else">No one sees your score. The app shows everyone one anonymous chart of all scores from the last 28 days</td>
                                 </tr>
                                 <tr>
                                     <td data-label="Data">Body values you type in yourself</td>
@@ -307,6 +314,9 @@
                         <li>Your time zone and the day each record belongs to, plus when your account was created and last synced.</li>
                     </ul>
                     <p>Without Back up with Apple, these records are tied to the anonymous account on this phone and can't be moved to a new phone.</p>
+
+                    <h3 id="body-score">Body Score</h3>
+                    <p>Body Score is a balance score from 0 to 100 that the app works out on your phone from the workouts you logged in the last four weeks. When the Body Score page shows you a score, the app sends that one number to our server, at most once a day, under your account ID. The server keeps only your latest score and when it arrived, and replaces it with the next one. Every six hours it counts the scores that arrived in the last 28 days into one anonymous chart (how many people scored 0 to 4, 5 to 9 and so on), and the app downloads that chart to show where your score stands. No one else can see your score, and nothing else about your training is sent for it: no muscles, sets or programs. The score is not sent while you are signed out or while the app is blocked by the age check, and Delete account removes it.</p>
 
                     <h3>Body values you enter yourself</h3>
                     <p>If you type in your height, weight, body fat percentage (or accept a body-fat range or estimate in onboarding), sex or birth year in Gym Twins instead of reading them from Apple Health, those values are stored with your progress. We use them for your starting level, bonuses and calorie target. We use your birth year, together with the age range Apple shares where your iPhone supports it (see Children and age), to check whether you are 18 or older, which decides whether Spot, Food and AI programs are available and whether Gym Twins works out a calorie target for you.</p>
@@ -564,6 +574,7 @@
                             </thead>
                             <tbody>
                                 <tr><td data-label="Data">Account, progress records, body values you typed in, gem and shop records, Hardmode records and verdicts, block list</td><td data-label="How long">As long as your account exists, until you use Delete account.</td></tr>
+                                <tr><td data-label="Data">Your Body Score (your latest score and when it arrived)</td><td data-label="How long">As long as your account exists, replaced by each new score. The anonymous chart counts a score only for 28 days after it arrives. Delete account removes it.</td></tr>
                                 <tr><td data-label="Data">Shared streak records and member cards</td><td data-label="How long">While the streak exists. Your card is removed when you leave or delete your account. A streak with no members left is deleted.</td></tr>
                                 <tr><td data-label="Data">Invites</td><td data-label="How long">An invite works for 7 days. Used and expired invites are removed 30 days after they expire. A used invite no longer holds your card.</td></tr>
                                 <tr><td data-label="Data">Reports</td><td data-label="How long">180 days. A report you filed is also erased when you delete your account. If you are the person reported, the twin name saved in the report is erased when you delete your account, and the rest of the report expires after 180 days.</td></tr>
