@@ -154,7 +154,7 @@ def footer(depth, lang="en", page=None, strings=("badge.",)):
                     <img src="{up}Assets/icon.png" alt="" class="footer-logo" width="44" height="44">
                     <div>
                         <span class="footer-name">Gym Twins</span>
-                        <span class="footer-tag">{ui(lang, "ui.footer.tag", "Gym streak tracker for iPhone")}</span>
+                        <span class="footer-tag">{ui(lang, "ui.footer.tag", "Gym streak tracker for iPhone and iPad")}</span>
                     </div>
                 </div>
                 <nav class="footer-links" aria-label="{ui(lang, "ui.footer.aria", "Footer")}">

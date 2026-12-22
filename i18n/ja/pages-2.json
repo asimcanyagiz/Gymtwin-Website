@@ -62,7 +62,7 @@
   "page.workout-plan-for-your-gym-equipment.s2.h": "複数の場所でトレーニングする場合",
   "page.workout-plan-for-your-gym-equipment.s2.body": "<p>1週間をジムと自宅に分けるなら、どちらにも合わないプラン1つより、2つのバージョンを使いましょう。メインの種目は、できるだけ同じにします。</p>",
   "page.workout-plan-for-your-gym-equipment.s3.h": "Gym Twinsがプランをジムに合わせるしくみ",
-  "page.workout-plan-for-your-gym-equipment.s3.body": "<ul><li><strong>ジムを登録</strong>して、一般的な27種類の器具リストから設備を選べます。成人は、数枚の写真や短い動画でジムをスキャンすることもでき、Spotが器具を見つけます。写真は器具の検出にのみ使われ、保存されません。</li><li><strong>テンプレートが自動で合わせます。</strong>用意された8つのプログラムは、ジムに足りない器具があると、種目を自動で入れ替えます。</li><li><strong>Spotのプログラム</strong>（18歳以上）は、ジムにある実際の器具、トレーニング日、使える時間に合わせて作られます。</li><li><strong>最大5つのジム</strong>を登録でき、それぞれに専用のプログラムを持てます。有効なプログラムは1つで、今日のワークアウトを決めます。</li></ul>",
+  "page.workout-plan-for-your-gym-equipment.s3.body": "<ul><li><strong>ジムを登録</strong>して、一般的な45種類の器具リストから設備を選べます。成人は、数枚の写真や短い動画でジムをスキャンすることもでき、Spotが器具を見つけます。写真は器具の検出にのみ使われ、保存されません。</li><li><strong>テンプレートが自動で合わせます。</strong>用意された8つのプログラムは、ジムに足りない器具があると、種目を自動で入れ替えます。</li><li><strong>Spotのプログラム</strong>（18歳以上）は、ジムにある実際の器具、トレーニング日、使える時間に合わせて作られます。</li><li><strong>最大5つのジム</strong>を登録でき、それぞれに専用のプログラムを持てます。有効なプログラムは1つで、今日のワークアウトを決めます。</li></ul>",
   "page.workout-plan-for-your-gym-equipment.faq0.q": "プランにあるマシンがジムにないときは？",
   "page.workout-plan-for-your-gym-equipment.faq0.a": "同じ筋肉を同じ動きで鍛える種目に入れ替え、セット数と回数はそのままにして、プログラムの最後までその入れ替えを続けましょう。",
   "page.workout-plan-for-your-gym-equipment.faq1.q": "Gym Twinsはジムの器具に合わせてワークアウトを計画できますか？",
