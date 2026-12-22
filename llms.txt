@@ -1,6 +1,22 @@
 # Gym Twins
 
-> Gym Twins is an iPhone gym streak tracker and workout log with a pixel-art twin that grows when you train. This site has free gym calculators, an exercise library with form guides, free workout plans and practical gym guides, in English and in German, French, Japanese, Korean, Portuguese (Brazil), Spanish, Italian and Dutch (see the hreflang links of each page).
+> Gym Twins is an iPhone and iPad workout tracker and gym streak app where a pixel-art twin grows with your real workouts. This site has free gym calculators, an exercise library with form guides, free workout plans and practical gym guides, in English and in German, French, Japanese, Korean, Portuguese (Brazil), Spanish, Italian and Dutch (see the hreflang links of each page).
+
+## The app
+- [Gym Twins on the App Store](https://apps.apple.com/app/id6825569971): iPhone and iPad, iOS 17 or later, with an Apple Watch companion. No Android version
+- Price in the US: $49.99 a year or $7.99 a week, with a 3-day free trial on the weekly plan. No ads
+- [Home](https://gymtwins.com/): what Gym Twins does
+- [What is Gym Twins?](https://gymtwins.com/what-is-gym-twins/): Gym Twins is an iPhone and iPad workout tracker and gym streak app where a pixel-art twin grows with your real workouts. Features, price, devices and who makes it.
+- [Support and FAQ](https://gymtwins.com/contact.html)
+- [Privacy Policy](https://gymtwins.com/privacy.html)
+- [Terms of Use](https://gymtwins.com/terms.html)
+
+## Comparisons
+- [Best gym tracker apps for iPhone: which one fits you?](https://gymtwins.com/best-gym-tracker-apps/): Six gym tracker apps for iPhone compared: Hevy, Strong, Boostcamp, StrengthLog, Fitbod and Gym Twins. Who each one is for, what's free and what it costs.
+- [Gamified workout apps where your character levels up](https://gymtwins.com/gamified-workout-apps/): Workout apps that turn training into a game: Gym Twins, Liftoff, GYM RPG, RPGFitness, LEVELING, Habitica and Zombies, Run! What levels up, and who each is for.
+- [Gym Twins vs Hevy: which one should you use?](https://gymtwins.com/hevy-alternative/): Gym Twins or Hevy? Hevy is a free social workout log. Gym Twins is a gym streak app with a twin that grows as you train. Features, prices and who each one suits.
+- [Gym Twins vs Strong: logbook or motivation?](https://gymtwins.com/strong-app-alternative/): Gym Twins or Strong? Strong is a fast, plain workout logbook. Gym Twins adds a daily streak and a pixel twin that grows as you train. Features and prices.
+- [Gym Twins vs Fitbod: a plan or a reason to go?](https://gymtwins.com/fitbod-alternative/): Gym Twins or Fitbod? Fitbod generates each workout for you. Gym Twins keeps you going with a daily streak and a twin that grows. Features, prices, who each suits.
 
 ## Calculators
 - [Body fat calculator](https://gymtwins.com/body-fat-calculator/): Free body fat calculator with two methods: the US Navy tape measure method and a height-and-weight estimate. Also shows your BMI and what the numbers mean.
@@ -38,9 +54,3 @@ Percentiles of raw powerlifting competitors by sex and bodyweight, from OpenPowe
 - [How to switch between kg and lb without scrambling your workout history](https://gymtwins.com/workout-app-kg-lbs/): Why switching a workout app from kg to lb can scramble old sets, how to log in a gym that mixes kg and lb equipment, and how Gym Twins handles units.
 - [A rest timer between sets that keeps running when your phone locks](https://gymtwins.com/gym-rest-timer/): Why gym rest timers stop when the screen locks, how long to rest between sets, and how the Gym Twins rest timer runs on the Lock Screen and Dynamic Island.
 - [Why workout apps fill up with ads and upsells, and what to check before you pay](https://gymtwins.com/workout-app-no-ads/): Why workout apps fill up with ads, upgrade pop-ups and extra tiers, what to check before you pay, and how Gym Twins keeps to one subscription and no ads.
-
-## The app
-- [Home](https://gymtwins.com/): what Gym Twins does
-- [Support and FAQ](https://gymtwins.com/contact.html)
-- [Privacy Policy](https://gymtwins.com/privacy.html)
-- [Terms of Use](https://gymtwins.com/terms.html)

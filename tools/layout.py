@@ -183,7 +183,8 @@ def store_badge(depth, lang="en", ct=None):
     the store link once the app is live (tools/config.py)."""
     up = "../" * depth if lang == "en" else "/"
     ct_attr = f' data-ct="{ct}"' if ct else ""  # main.js adds the language
-    return (f'<a class="store-badge" data-store-badge{ct_attr}><img src="{up}Assets/icon.png" alt="" class="store-badge__icon" width="40" height="40">'
+    href = f' href="{e(config.store_link(f"{ct or 'site'}-{lang}"))}"' if config.LIVE else ""
+    return (f'<a class="store-badge" data-store-badge{ct_attr}{href}><img src="{up}Assets/icon.png" alt="" class="store-badge__icon" width="40" height="40">'
             f'<span class="store-badge__text"><small>{store_word(lang)}</small><strong>{ui(lang, "ui.onAppStore", "on the App Store")}</strong></span></a>')
 
 

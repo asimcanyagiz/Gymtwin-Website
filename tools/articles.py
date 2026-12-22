@@ -352,6 +352,9 @@ def hub(lang="en"):
         + "".join(f'<li><a href="{link(lang, 1, s + "/")}">{e(pages[s]["h1"])}</a><br><span class="hub-desc">{e(pages[s]["desc"])}</span></li>' for s in slugs)
         + "</ul></section>"
         for i, (name, slugs) in enumerate(HUB_GROUPS))
+    if lang == "en":  # the comparison pages exist only in English
+        import compare
+        groups += compare.hub_group()
     page_url = (lambda s: i18n.url(s, lang)) if lang != "en" else (lambda s: f"{SITE}{s}")
     items = [{"@type": "ListItem", "position": i + 1, "url": page_url(f"{s}/"), "name": pages[s]["h1"]} for i, s in enumerate(listed)]
     home = ui(lang, "ui.home", "Home")

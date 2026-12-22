@@ -19,6 +19,9 @@ PROVIDER_TOKEN = ""
 CF_BEACON = ""
 
 STORE = f"https://apps.apple.com/app/id{APP_STORE_ID}"
+# The one sentence that says what the app is, the same wherever it is described (llms.txt, the facts page, structured data)
+DEFINITION = ("Gym Twins is an iPhone and iPad workout tracker and gym streak app where a pixel-art twin grows with your real "
+              "workouts.")
 BADGE_LOCALE = {"en": "en-us", "de": "de-de", "fr": "fr-fr", "ja": "ja-jp", "ko": "ko-kr", "pt-BR": "pt-br", "es": "es-es",
                 "it": "it-it", "nl": "nl-nl"}
 
@@ -27,6 +30,11 @@ def store_base():
     """The App Store URL without ct (main.js adds it per badge)."""
     params = ["mt=8"] + ([f"pt={PROVIDER_TOKEN}"] if PROVIDER_TOKEN else [])
     return STORE + "?" + "&".join(params)
+
+
+def store_link(ct):
+    """The App Store link in the served HTML, for crawlers and visitors without JavaScript; main.js swaps in its own."""
+    return f"{store_base()}&ct={ct}"
 
 
 def head_tags():
