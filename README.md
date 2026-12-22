@@ -48,6 +48,17 @@ python3 tools/check_site.py              # CI runs this on every PR
 - Add a new page to the sitemap by running the build; `check_site.py` fails when the sitemap and the pages disagree.
 - Search Console: property `sc-domain:gymtwins.com` on meycasim@gmail.com.
 
+### Search engines and AI assistants
+
+- `tools/compare.py` holds the comparison pages (best gym tracker apps, gamified workout apps, vs Hevy, Strong and Fitbod) and
+  "What is Gym Twins?". They are English only. Other apps are named only there. Every fact about another app comes from its own US
+  App Store page: check them all again before changing `CHECKED`, and keep ratings and review counts off the pages.
+- `config.DEFINITION` is the one sentence that describes the app in llms.txt, the facts page and the structured data.
+- `robots.txt` names the AI crawlers. Each named group repeats `Disallow: /i18n/`, because a crawler reads only its own group.
+- Store badges carry a real App Store link in the HTML, since AI crawlers don't run `js/main.js`.
+- After a merge is live, run `python3 tools/indexnow.py --since <last published commit>` to tell Bing what changed.
+- `tools/test_geo.py` checks all of this.
+
 ## Going live on the App Store
 
 Done on 2026-12-05: `LIVE = True` in `tools/config.py` (see its docstring). Every page then carries the Smart App Banner and
