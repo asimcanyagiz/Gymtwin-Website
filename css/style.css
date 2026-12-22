@@ -290,7 +290,10 @@ h1, h2, h3, h4 { font-weight: 900; line-height: 1.1; letter-spacing: -0.02em; co
     padding: 6px 12px; border-radius: 999px;
     background: var(--surface-warm); color: var(--orange-text);
     font-size: 0.8rem; font-weight: 900; letter-spacing: 0.06em; text-transform: uppercase;
+    text-wrap: balance;
 }
+/* one line on a phone: "for iPhone and iPad" left "iPad" alone on a second line */
+@media (max-width: 480px) { .hero-eyebrow { gap: 6px; font-size: 0.72rem; letter-spacing: 0.02em; } }
 
 .hero-title { margin: 18px 0 16px; font-size: clamp(2.5rem, 9vw, 4.4rem); }
 .hero-title .line-2 { display: block; color: var(--ink-2); }

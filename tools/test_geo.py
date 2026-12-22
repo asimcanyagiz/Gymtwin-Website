@@ -34,6 +34,17 @@ class Robots(unittest.TestCase):
             self.assertIn("Disallow: /i18n/", g)
 
 
+class HomeFacts(unittest.TestCase):
+    def test_home_page_says_what_the_app_has_today(self):
+        """The home page kept the 1.0 numbers (90 exercises, 27 pieces, iPhone only) after 1.1 had shipped."""
+        src = read("index.html")
+        for text in ("Gym streak tracker for iPhone and iPad", "For iPhone and iPad · Subscription", "more than 3,000 exercises",
+                     "list of 45 common pieces", "on the App Store for iPhone and iPad."):
+            self.assertIn(text, src)
+        for text in ("more than 90 exercises", "27 common pieces", "For iPhone · "):
+            self.assertNotIn(text, src)
+
+
 class StoreLink(unittest.TestCase):
     def test_every_badge_links_to_the_store_without_javascript(self):
         self.assertTrue(config.LIVE)
